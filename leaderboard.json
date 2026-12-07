@@ -617,8 +617,8 @@
       }
     },
     {
-      "id": "minimax-m4",
-      "name": "MiniMax-M4",
+      "id": "minimax-m4-max",
+      "name": "MiniMax-M4 (Max)",
       "org": "MiniMax",
       "color": "#EB3568",
       "votes": 0,
@@ -965,6 +965,23 @@
       }
     },
     {
+      "id": "glm-5-4-high",
+      "name": "GLM-5.4 (High)",
+      "org": "Z AI",
+      "color": "#1c7ff8",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 35.9
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1.4,
+        "completion": 4.4
+      }
+    },
+    {
       "id": "grok-4-7-xhigh",
       "name": "Grok 4.7 (Xhigh)",
       "org": "SpaceXAI",
@@ -1155,6 +1172,23 @@
       },
       "alts": {
         "code": 25.8
+      }
+    },
+    {
+      "id": "glm-5-4-low",
+      "name": "GLM-5.4 (Low)",
+      "org": "Z AI",
+      "color": "#1c7ff8",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 31
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1.4,
+        "completion": 4.4
       }
     },
     {
@@ -7962,36 +7996,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1796636341646
+      "updatedAt": 1796686540077
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1796636341646
+      "updatedAt": 1796686540077
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1796636341646
+      "updatedAt": 1796686540077
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1796636341646
+      "updatedAt": 1796686540077
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "openrouter": "ok (464)",
-    "arena_video": "err: http 403",
-    "arena_image": "err: http 403",
+    "openrouter": "ok (470)",
     "arena_code": "err: http 403",
+    "arena_image": "err: http 403",
+    "arena_video": "err: http 403",
     "arena_text": "err: http 403",
-    "aa_llm": "ok (128)",
+    "aa_llm": "ok (130)",
     "aa_code": "ok (27)",
     "aa_image": "ok (120)",
     "aa_video": "ok (39)"
   },
-  "updatedAt": 1796636341646,
+  "updatedAt": 1796686540077,
   "errors": []
 }
