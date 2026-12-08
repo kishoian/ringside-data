@@ -1112,7 +1112,11 @@
         "chat": 32.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
-      "context": 1048576
+      "context": 1048576,
+      "pricing": {
+        "prompt": 0.075,
+        "completion": 0.22
+      }
     },
     {
       "id": "deepseek-v4-1-flash-1017-max",
@@ -1149,9 +1153,6 @@
       "pricing": {
         "prompt": 0.28,
         "completion": 1.13
-      },
-      "alts": {
-        "code": 30.3
       }
     },
     {
@@ -2590,6 +2591,23 @@
       }
     },
     {
+      "id": "gpt-6-1-sol-max",
+      "name": "GPT-6.1 Sol (Max)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "code": 56.1
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "releaseDate": "2026-09-29",
+      "pricing": {
+        "prompt": 2,
+        "completion": 10
+      }
+    },
+    {
       "id": "gpt-6-1-terra-max",
       "name": "GPT-6.1 Terra (Max)",
       "org": "OpenAI",
@@ -2748,26 +2766,6 @@
       },
       "alts": {
         "chat": 36.5
-      }
-    },
-    {
-      "id": "ernie-5-5-flash-preview",
-      "name": "ERNIE 5.5 Flash Preview",
-      "org": "Baidu",
-      "color": "#2436d8",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "code": 30.3
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/baidu.svg",
-      "releaseDate": "2026-11-23",
-      "pricing": {
-        "prompt": 0.28,
-        "completion": 1.13
-      },
-      "alts": {
-        "chat": 31.3
       }
     },
     {
@@ -4920,7 +4918,7 @@
       },
       "ranks": {
         "chat": 24,
-        "code": 18
+        "code": 19
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
       "releaseDate": "2026-10-17",
@@ -4963,15 +4961,12 @@
       "org": "Baidu",
       "color": "#2436d8",
       "scores": {
-        "chat": 31.3,
-        "code": 30.3
+        "chat": 31.3
       },
       "ranks": {
-        "chat": 25,
-        "code": 20
+        "chat": 25
       },
-      "logo": "https://artificialanalysis.ai/img/logos/baidu.svg",
-      "releaseDate": "2026-11-23"
+      "logo": "https://artificialanalysis.ai/img/logos/baidu.svg"
     },
     {
       "key": "k2-horizon-mova-36b-a4b",
@@ -5685,7 +5680,7 @@
       },
       "ranks": {
         "chat": 8,
-        "code": 13
+        "code": 14
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "releaseDate": "2026-11-12",
@@ -5860,7 +5855,7 @@
       },
       "ranks": {
         "chat": 19,
-        "code": 19
+        "code": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-10-07",
@@ -6560,7 +6555,7 @@
       },
       "ranks": {
         "chat": 9,
-        "code": 12
+        "code": 13
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "releaseDate": "2026-10-26",
@@ -7184,7 +7179,7 @@
       },
       "ranks": {
         "chat": 14,
-        "code": 14
+        "code": 15
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "releaseDate": "2026-10-12"
@@ -7213,7 +7208,7 @@
       },
       "ranks": {
         "chat": 22,
-        "code": 17
+        "code": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "releaseDate": "2026-11-03"
@@ -7275,6 +7270,24 @@
       "releaseDate": "2026-09-03",
       "aliases": [
         "GPT 6 Astra"
+      ]
+    },
+    {
+      "key": "gpt-6-1-sol",
+      "name": "GPT-6.1 Sol",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "scores": {
+        "code": 56.1
+      },
+      "ranks": {
+        "code": 12
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "releaseDate": "2026-09-29",
+      "aliases": [
+        "GPT 6.1 Sol",
+        "GPT6.1 Sol"
       ]
     },
     {
@@ -7506,7 +7519,7 @@
       },
       "ranks": {
         "chat": 20,
-        "code": 16
+        "code": 17
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "releaseDate": "2026-11-09"
@@ -7669,7 +7682,7 @@
       },
       "ranks": {
         "chat": 15,
-        "code": 15
+        "code": 16
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "releaseDate": "2026-11-16"
@@ -7996,36 +8009,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1796686540077
+      "updatedAt": 1796723575744
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1796686540077
+      "updatedAt": 1796723575744
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1796686540077
+      "updatedAt": 1796723575744
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1796686540077
+      "updatedAt": 1796723575744
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "openrouter": "ok (470)",
-    "arena_code": "err: http 403",
+    "openrouter": "ok (471)",
     "arena_image": "err: http 403",
-    "arena_video": "err: http 403",
     "arena_text": "err: http 403",
+    "arena_code": "err: http 403",
+    "arena_video": "err: http 403",
     "aa_llm": "ok (130)",
     "aa_code": "ok (27)",
     "aa_image": "ok (120)",
     "aa_video": "ok (39)"
   },
-  "updatedAt": 1796686540077,
+  "updatedAt": 1796723575744,
   "errors": []
 }
