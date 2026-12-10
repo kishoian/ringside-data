@@ -33,6 +33,21 @@ export function extractObjects(html, markerKey) {
   return result;
 }
 
+// The dedicated evaluation now provides a benchmark-scoped list with a
+// generic score. Keep support for older responses with a named metric.
+export function extractTerminalBench40(html) {
+  const validScore = score => Number.isFinite(score) && score >= 0 && score <= 1;
+  const scoped = extractObjects(html, 'initialModels')
+    .find(p => p.slug === 'terminalbench-4-0' && Array.isArray(p.initialModels));
+  if (scoped) {
+    return scoped.initialModels
+      .filter(row => (row?.name || row?.shortName) && validScore(row.score))
+      .map(row => ({ ...row, terminalBench40: row.score }));
+  }
+  return extractObjects(html, 'terminalBench40')
+    .filter(row => (row.name || row.shortName) && validScore(row.terminalBench40));
+}
+
 export function extractBoard(html, dataKey) {
   const props = extractObjects(html, dataKey).find(p => typeof p[dataKey] === 'string' && p[dataKey].startsWith('$Q'));
   if (!props) throw new Error(`Missing board data: ${dataKey}`);

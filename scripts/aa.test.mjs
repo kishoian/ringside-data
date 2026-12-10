@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { extractObjects, extractBoard, validateCategories } from './aa.mjs';
+import { extractObjects, extractBoard, extractTerminalBench40, validateCategories } from './aa.mjs';
 
 function flight(...chunks) {
   return chunks.map(s => `<script>self.__next_f.push([1,${JSON.stringify(s)}])</script>`).join('');
@@ -21,6 +21,22 @@ test('selects overall audio pool without mixing other categories or silent ratin
     '4a:' + JSON.stringify([[null, [{ values: { name: 'Wan 3.0', elo: 1135 } }]]]) + '\n';
   assert.deepEqual(extractBoard(flight(stream), 'withAudioData'), [row]);
   assert.throws(() => extractBoard(flight(stream), 'initialData'), /Missing board/);
+});
+
+test('reads Terminal-Bench 4.0 scores only from the matching evaluation', () => {
+  const row = { name: 'Model', score: 0.672, creator: { name: 'Org' } };
+  const page = JSON.stringify([
+    { slug: 'terminalbench-4-1', initialModels: [{ name: 'Wrong', score: 0.99 }] },
+    { slug: 'terminalbench-4-0', initialModels: [row, { name: 'Unscored', score: null }, { name: 'Zero', score: 0 }, { name: 'Bad scale', score: 67.2 }] },
+    { name: 'Unrelated', score: 0.9 },
+  ]);
+  assert.deepEqual(extractTerminalBench40(flight(page.slice(0, 100), page.slice(100))), [
+    { ...row, terminalBench40: 0.672 },
+    { name: 'Zero', score: 0, terminalBench40: 0 },
+  ]);
+  assert.deepEqual(extractTerminalBench40(flight(JSON.stringify({ name: 'Wrong', score: 0.9 }))), []);
+  const legacy = { name: 'Legacy', terminalBench40: 0.5 };
+  assert.deepEqual(extractTerminalBench40(flight(JSON.stringify(legacy))), [legacy]);
 });
 
 test('rejects missing categories, invalid scores and catastrophic row loss', () => {

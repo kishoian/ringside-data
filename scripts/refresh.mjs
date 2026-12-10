@@ -8,7 +8,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import yaml from 'js-yaml';
-import { extractObjects, extractBoard, CATEGORY_META, validateCategories } from './aa.mjs';
+import { extractObjects, extractBoard, extractTerminalBench40, CATEGORY_META, validateCategories } from './aa.mjs';
 
 const ORG_COLOR = {
   'OpenAI': '#10a37f', 'Anthropic': '#c96442', 'Google': '#4285f4',
@@ -88,7 +88,7 @@ async function fetchAider() {
 // Scales are intentionally different per page. We surface them as-is rather
 // than normalizing so you can trust the numbers against AA's site directly.
 
-async function fetchAA(url, markerKey) {
+async function fetchAA(url, extract) {
   const res = await fetchTimed(url, {
     headers: {
       // Some Cloudflare-fronted sites 403 a generic Mozilla UA. Use a real
@@ -101,7 +101,7 @@ async function fetchAA(url, markerKey) {
   const html = await res.text();
   if (!res.ok) throw new Error(`http ${res.status} (size ${html.length})`);
   if (!html || html.length < 50000) throw new Error('html too small: ' + html.length);
-  const models = extractObjects(html, markerKey);
+  const models = extract(html);
   if (!models.length) throw new Error('no models extracted');
   return models;
 }
@@ -155,13 +155,11 @@ async function fetchArenaAll() {
 
 async function fetchAAAll() {
   const [llm, code, image, video] = await Promise.all([
-    fetchAA(CATEGORY_META.chat.url, 'intelligenceIndex')
+    fetchAA(CATEGORY_META.chat.url, html => extractObjects(html, 'intelligenceIndex'))
       .then(models => models.filter(m => Number.isFinite(m.intelligenceIndex)))
       .then(models => { if (!models.length) throw new Error('no Intelligence Index scores'); return models; })
       .catch(e => (sources.aa_llm = 'err: ' + e.message, null)),
-    fetchAA(CATEGORY_META.code.url, 'terminalBench40')
-      .then(models => models.filter(m => Number.isFinite(m.terminalBench40)))
-      .then(models => { if (!models.length) throw new Error('no Terminal-Bench 4.0 scores'); return models; })
+    fetchAA(CATEGORY_META.code.url, extractTerminalBench40)
       .catch(e => (sources.aa_code = 'err: ' + e.message, null)),
     fetchMediaBoard(CATEGORY_META.image.url, 'initialData').catch(e => (sources.aa_image = 'err: ' + e.message, null)),
     fetchMediaBoard(CATEGORY_META.video.url, 'withAudioData').catch(e => (sources.aa_video = 'err: ' + e.message, null)),
