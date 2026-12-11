@@ -2712,8 +2712,8 @@
       "releaseDate": "2026-11-03",
       "context": 1048576,
       "pricing": {
-        "prompt": 0.834,
-        "completion": 2.501
+        "prompt": 0.417,
+        "completion": 1.2505
       },
       "alts": {
         "chat": 34.6
@@ -2885,7 +2885,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 1227
+        "image": 1228
       },
       "releaseDate": "2026-11-04"
     },
@@ -2895,9 +2895,21 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1227
+      },
+      "releaseDate": "2026-09-08"
+    },
+    {
+      "id": "gpt-image-2-5-flare-max",
+      "name": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 1213
       },
       "releaseDate": "2026-09-08"
     },
@@ -2914,24 +2926,12 @@
       "releaseDate": "2026-12-08"
     },
     {
-      "id": "gpt-image-2-5-flare-max",
-      "name": "GPT Image 2.5 Flare (max)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 1211
-      },
-      "releaseDate": "2026-09-08"
-    },
-    {
       "id": "mai-image-2-7",
       "name": "MAI-Image-2.7",
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": -9,
+      "delta": 0,
       "scores": {
         "image": 1206
       },
@@ -2943,7 +2943,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 3,
+      "delta": 0,
       "scores": {
         "image": 1198
       },
@@ -2979,9 +2979,9 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1178
+        "image": 1177
       },
       "releaseDate": "2026-11-17"
     },
@@ -2991,23 +2991,11 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1171
       },
       "releaseDate": "2026-10-06"
-    },
-    {
-      "id": "grok-imagine-image-2-0",
-      "name": "Grok Imagine Image 2.0",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 1167
-      },
-      "releaseDate": "2026-08-07"
     },
     {
       "id": "mai-image-2-6",
@@ -3022,14 +3010,26 @@
       "releaseDate": "2026-08-10"
     },
     {
+      "id": "grok-imagine-image-2-0",
+      "name": "Grok Imagine Image 2.0",
+      "org": "SpaceXAI",
+      "color": "#736cd3",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 1167
+      },
+      "releaseDate": "2026-08-07"
+    },
+    {
       "id": "mai-image-2-7-flash",
       "name": "MAI-Image-2.7-Flash",
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1160
+        "image": 1161
       },
       "releaseDate": "2026-11-17"
     },
@@ -3051,9 +3051,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1144
+        "image": 1145
       },
       "releaseDate": "2026-02-26"
     },
@@ -3075,9 +3075,9 @@
       "org": "Meta",
       "color": "#0089f4",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1125
+        "image": 1126
       },
       "releaseDate": "2026-07-07"
     },
@@ -3087,23 +3087,11 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1122
       },
       "releaseDate": "2026-09-04"
-    },
-    {
-      "id": "gpt-image-1-5-high",
-      "name": "GPT Image 1.5 (high)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": -2,
-      "scores": {
-        "image": 1122
-      },
-      "releaseDate": "2025-12-16"
     },
     {
       "id": "mai-image-2-5",
@@ -3118,28 +3106,28 @@
       "releaseDate": "2026-06-02"
     },
     {
-      "id": "flux-3-image",
-      "name": "FLUX 3 Image",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "votes": 0,
-      "delta": 2,
-      "scores": {
-        "image": 1116
-      },
-      "releaseDate": "2026-10-01"
-    },
-    {
       "id": "nano-banana-pro-gemini-3-pro-image",
       "name": "Nano Banana Pro (Gemini 3 Pro Image)",
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
+      "scores": {
+        "image": 1117
+      },
+      "releaseDate": "2025-11-20"
+    },
+    {
+      "id": "flux-3-image",
+      "name": "FLUX 3 Image",
+      "org": "Black Forest Labs",
+      "color": "#272727",
+      "votes": 0,
+      "delta": 0,
       "scores": {
         "image": 1116
       },
-      "releaseDate": "2025-11-20"
+      "releaseDate": "2026-10-01"
     },
     {
       "id": "mai-image-2-5-pro",
@@ -3147,9 +3135,9 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "image": 1113
+        "image": 1114
       },
       "releaseDate": "2026-07-23"
     },
@@ -3159,7 +3147,7 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "image": 1108
       },
@@ -3171,7 +3159,7 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1102
       },
@@ -3183,7 +3171,7 @@
       "org": "InclusionAI",
       "color": "#4fb5ff",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
         "image": 1094
       },
@@ -3195,9 +3183,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1090
+        "image": 1091
       },
       "releaseDate": "2026-07-21"
     },
@@ -3219,9 +3207,9 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "image": 1068
+        "image": 1069
       },
       "releaseDate": "2026-11-10"
     },
@@ -3231,9 +3219,9 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
-        "image": 1066
+        "image": 1065
       },
       "releaseDate": "2026-11-10"
     },
@@ -3245,7 +3233,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 1058
+        "image": 1057
       },
       "releaseDate": "2026-10-09"
     },
@@ -3255,9 +3243,9 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1049
+        "image": 1050
       },
       "releaseDate": "2026-05-06"
     },
@@ -3267,7 +3255,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1046
       },
@@ -3279,23 +3267,11 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1038
       },
       "releaseDate": "2026-10-15"
-    },
-    {
-      "id": "fibo-2-0",
-      "name": "Fibo 2.0",
-      "org": "Bria",
-      "color": "#5200c8",
-      "votes": 0,
-      "delta": -2,
-      "scores": {
-        "image": 1035
-      },
-      "releaseDate": "2026-10-20"
     },
     {
       "id": "mai-image-2-5-flash",
@@ -3305,9 +3281,21 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 1035
+        "image": 1036
       },
       "releaseDate": "2026-06-02"
+    },
+    {
+      "id": "fibo-2-0",
+      "name": "Fibo 2.0",
+      "org": "Bria",
+      "color": "#5200c8",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 1035
+      },
+      "releaseDate": "2026-10-20"
     },
     {
       "id": "krea-2-large",
@@ -3315,7 +3303,7 @@
       "org": "Krea",
       "color": "#000000",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1034
       },
@@ -3327,7 +3315,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1031
       },
@@ -3341,7 +3329,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 1031
+        "image": 1030
       },
       "releaseDate": "2025-12-05"
     },
@@ -3351,7 +3339,7 @@
       "org": "Recraft",
       "color": "#000000",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
         "image": 1026
       },
@@ -3363,11 +3351,23 @@
       "org": "Luma Labs",
       "color": "#3face6",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
         "image": 1026
       },
       "releaseDate": "2026-05-05"
+    },
+    {
+      "id": "qwen-image-2-1-turbo",
+      "name": "Qwen-Image-2.1-Turbo",
+      "org": "Alibaba",
+      "color": "#ff7018",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 1026
+      },
+      "releaseDate": "2026-10-09"
     },
     {
       "id": "wan-2-6-image",
@@ -3375,7 +3375,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1025
       },
@@ -3387,23 +3387,11 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 1025
-      },
-      "releaseDate": "2025-11-25"
-    },
-    {
-      "id": "qwen-image-2-1-turbo",
-      "name": "Qwen-Image-2.1-Turbo",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
       "delta": 0,
       "scores": {
         "image": 1024
       },
-      "releaseDate": "2026-10-09"
+      "releaseDate": "2025-11-25"
     },
     {
       "id": "ideogram-4-0-quality",
@@ -3411,9 +3399,9 @@
       "org": "Ideogram",
       "color": "#18181B",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1023
+        "image": 1024
       },
       "releaseDate": "2026-06-03"
     },
@@ -3423,7 +3411,7 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1022
       },
@@ -3437,7 +3425,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 1020
+        "image": 1021
       },
       "releaseDate": "2026-06-04"
     },
@@ -3447,7 +3435,7 @@
       "org": "Recraft",
       "color": "#000000",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1019
       },
@@ -3459,9 +3447,9 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "image": 1019
+        "image": 1018
       },
       "releaseDate": "2025-12-16"
     },
@@ -3483,23 +3471,23 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
-        "image": 1018
+        "image": 1017
       },
       "releaseDate": "2026-02-13"
     },
     {
-      "id": "gpt-image-1-high",
-      "name": "GPT Image 1 (high)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
+      "id": "wan2-6-text-to-image",
+      "name": "Wan2.6 Text to Image",
+      "org": "Alibaba",
+      "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1017
+        "image": 1016
       },
-      "releaseDate": "2025-04-23"
+      "releaseDate": "2026-01-19"
     },
     {
       "id": "ideogram-4-5-high",
@@ -3514,24 +3502,12 @@
       "releaseDate": "2026-09-30"
     },
     {
-      "id": "wan2-6-text-to-image",
-      "name": "Wan2.6 Text to Image",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": -2,
-      "scores": {
-        "image": 1014
-      },
-      "releaseDate": "2026-01-19"
-    },
-    {
       "id": "krea-2-medium",
       "name": "Krea 2 Medium",
       "org": "Krea",
       "color": "#000000",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
         "image": 1013
       },
@@ -3543,7 +3519,7 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1002
       },
@@ -3555,7 +3531,7 @@
       "org": "Ideogram",
       "color": "#18181B",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 1001
       },
@@ -3579,9 +3555,9 @@
       "org": "InclusionAI",
       "color": "#4fb5ff",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 999
+        "image": 1000
       },
       "releaseDate": "2026-09-22"
     },
@@ -3605,7 +3581,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 997
+        "image": 996
       },
       "releaseDate": "2025-12-21"
     },
@@ -3615,11 +3591,23 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "image": 995
       },
       "releaseDate": "2026-05-31"
+    },
+    {
+      "id": "p-image-ideogram-very-high",
+      "name": "P-Image-Ideogram (Very High)",
+      "org": "Pruna AI",
+      "color": "#9334E9",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 993
+      },
+      "releaseDate": "2026-07-30"
     },
     {
       "id": "p-image-ideogram-high",
@@ -3629,33 +3617,9 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 994
-      },
-      "releaseDate": "2026-07-30"
-    },
-    {
-      "id": "p-image-ideogram-very-high",
-      "name": "P-Image-Ideogram (Very High)",
-      "org": "Pruna AI",
-      "color": "#9334E9",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
         "image": 993
       },
       "releaseDate": "2026-07-30"
-    },
-    {
-      "id": "hunyuanimage-3-0-tencent-cloud",
-      "name": "HunyuanImage 3.0 (Tencent Cloud)",
-      "org": "Tencent",
-      "color": "#5CB9FF",
-      "votes": 0,
-      "delta": 1,
-      "scores": {
-        "image": 992
-      },
-      "releaseDate": "2025-09-28"
     },
     {
       "id": "wan-2-7",
@@ -3663,7 +3627,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": 2,
+      "delta": 0,
       "scores": {
         "image": 991
       },
@@ -3675,7 +3639,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 988
       },
@@ -3699,23 +3663,11 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 986
+        "image": 985
       },
       "releaseDate": "2026-05-31"
-    },
-    {
-      "id": "ideogram-4-0-instant",
-      "name": "Ideogram 4.0 Instant",
-      "org": "Fal",
-      "color": "#FF6B35",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 984
-      },
-      "releaseDate": "2026-07-13"
     },
     {
       "id": "ideogram-4-0-fast-quality",
@@ -3723,23 +3675,35 @@
       "org": "Fal",
       "color": "#FF6B35",
       "votes": 0,
-      "delta": 2,
+      "delta": 0,
       "scores": {
         "image": 984
       },
       "releaseDate": "2026-07-13"
     },
     {
-      "id": "hunyuanimage-3-0-instruct",
-      "name": "HunyuanImage 3.0 Instruct",
-      "org": "Tencent",
-      "color": "#5CB9FF",
+      "id": "ideogram-4-0-instant",
+      "name": "Ideogram 4.0 Instant",
+      "org": "Fal",
+      "color": "#FF6B35",
       "votes": 0,
       "delta": 0,
       "scores": {
         "image": 983
       },
-      "releaseDate": "2026-01-26"
+      "releaseDate": "2026-07-13"
+    },
+    {
+      "id": "ideogram-4-6-high",
+      "name": "Ideogram 4.6 (High)",
+      "org": "Ideogram",
+      "color": "#18181B",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 982
+      },
+      "releaseDate": "2026-11-19"
     },
     {
       "id": "wan-2-7-pro",
@@ -3747,7 +3711,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 982
       },
@@ -3759,23 +3723,11 @@
       "org": "Fal",
       "color": "#FF6B35",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "image": 982
+        "image": 981
       },
       "releaseDate": "2025-12-21"
-    },
-    {
-      "id": "ideogram-4-6-high",
-      "name": "Ideogram 4.6 (High)",
-      "org": "Ideogram",
-      "color": "#18181B",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 982
-      },
-      "releaseDate": "2026-11-19"
     },
     {
       "id": "hidream-o1-image",
@@ -3783,7 +3735,7 @@
       "org": "HiDream",
       "color": "#1d8eff",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
         "image": 979
       },
@@ -3795,7 +3747,7 @@
       "org": "Pruna AI",
       "color": "#9334E9",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "image": 974
       },
@@ -3807,7 +3759,7 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 971
       },
@@ -3819,7 +3771,7 @@
       "org": "Tencent",
       "color": "#5CB9FF",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "image": 969
       },
@@ -3843,23 +3795,11 @@
       "org": "Pruna AI",
       "color": "#9334E9",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 963
       },
       "releaseDate": "2026-07-30"
-    },
-    {
-      "id": "qwen-image-plus-2601",
-      "name": "Qwen Image Plus 2601",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 959
-      },
-      "releaseDate": "2026-01-16"
     },
     {
       "id": "recraft-v4-1-flash",
@@ -3874,40 +3814,16 @@
       "releaseDate": "2026-09-23"
     },
     {
-      "id": "gpt-image-1-mini-medium",
-      "name": "GPT Image 1 Mini (medium)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 943
-      },
-      "releaseDate": "2025-10-06"
-    },
-    {
       "id": "z-image-turbo",
       "name": "Z-Image Turbo",
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 935
       },
       "releaseDate": "2025-12-02"
-    },
-    {
-      "id": "hunyuanimage-3-0",
-      "name": "HunyuanImage 3.0",
-      "org": "Tencent",
-      "color": "#5CB9FF",
-      "votes": 0,
-      "delta": 1,
-      "scores": {
-        "image": 934
-      },
-      "releaseDate": "2025-09-28"
     },
     {
       "id": "flux-2-klein-9b",
@@ -3915,59 +3831,11 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "image": 930
       },
       "releaseDate": "2026-01-15"
-    },
-    {
-      "id": "flux-1-kontext-max",
-      "name": "FLUX.1 Kontext [max]",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "votes": 0,
-      "delta": -3,
-      "scores": {
-        "image": 928
-      },
-      "releaseDate": "2025-05-29"
-    },
-    {
-      "id": "flux-1-kontext-pro",
-      "name": "FLUX.1 Kontext [pro]",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 926
-      },
-      "releaseDate": "2025-05-20"
-    },
-    {
-      "id": "dreamina-3-1",
-      "name": "Dreamina 3.1",
-      "org": "Bytedance",
-      "color": "#3c8bff",
-      "votes": 0,
-      "delta": -2,
-      "scores": {
-        "image": 925
-      },
-      "releaseDate": "2025-08-01"
-    },
-    {
-      "id": "kling-image-3-0-omni",
-      "name": "Kling Image 3.0 Omni",
-      "org": "KlingAI",
-      "color": "#ff3417",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 925
-      },
-      "releaseDate": "2026-02-04"
     },
     {
       "id": "p-image-ideogram-very-low",
@@ -3977,21 +3845,9 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "image": 913
+        "image": 914
       },
       "releaseDate": "2026-07-30"
-    },
-    {
-      "id": "ernie-image-turbo",
-      "name": "ERNIE Image Turbo",
-      "org": "Baidu",
-      "color": "#2436d8",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 913
-      },
-      "releaseDate": "2026-04-15"
     },
     {
       "id": "qwen-image",
@@ -3999,9 +3855,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
-        "image": 912
+        "image": 911
       },
       "releaseDate": "2025-08-04"
     },
@@ -4011,167 +3867,11 @@
       "org": "Apple",
       "color": "#080808",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
-        "image": 909
+        "image": 910
       },
       "releaseDate": "2026-09-14"
-    },
-    {
-      "id": "ernie-image",
-      "name": "ERNIE Image",
-      "org": "Baidu",
-      "color": "#2436d8",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 906
-      },
-      "releaseDate": "2026-04-15"
-    },
-    {
-      "id": "ideogram-3-0",
-      "name": "Ideogram 3.0",
-      "org": "Ideogram",
-      "color": "#18181B",
-      "votes": 0,
-      "delta": -2,
-      "scores": {
-        "image": 900
-      },
-      "releaseDate": "2025-03-26"
-    },
-    {
-      "id": "vidu-q2",
-      "name": "Vidu Q2",
-      "org": "Vidu",
-      "color": "#1fcfff",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 898
-      },
-      "releaseDate": "2025-11-28"
-    },
-    {
-      "id": "z-image-base",
-      "name": "Z-Image Base",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": 2,
-      "scores": {
-        "image": 894
-      },
-      "releaseDate": "2026-01-27"
-    },
-    {
-      "id": "p-image",
-      "name": "P-Image",
-      "org": "Pruna AI",
-      "color": "#9334E9",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 890
-      },
-      "releaseDate": "2025-12-02"
-    },
-    {
-      "id": "glm-image",
-      "name": "GLM-Image",
-      "org": "Z AI",
-      "color": "#1c7ff8",
-      "votes": 0,
-      "delta": -5,
-      "scores": {
-        "image": 884
-      },
-      "releaseDate": "2026-01-13"
-    },
-    {
-      "id": "flux-1-krea-dev",
-      "name": "FLUX.1 Krea [dev]",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "votes": 0,
-      "delta": 8,
-      "scores": {
-        "image": 878
-      },
-      "releaseDate": "2025-07-31"
-    },
-    {
-      "id": "flux1-1-pro",
-      "name": "FLUX1.1 [pro]",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "votes": 0,
-      "delta": 1,
-      "scores": {
-        "image": 872
-      },
-      "releaseDate": "2024-10-02"
-    },
-    {
-      "id": "lucid-origin-ultra",
-      "name": "Lucid Origin Ultra",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "votes": 0,
-      "delta": -3,
-      "scores": {
-        "image": 872
-      },
-      "releaseDate": "2025-08-05"
-    },
-    {
-      "id": "lucid-origin-fast",
-      "name": "Lucid Origin Fast",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 864
-      },
-      "releaseDate": "2025-08-05"
-    },
-    {
-      "id": "longcat-image",
-      "name": "LongCat Image",
-      "org": "Meituan",
-      "color": "#f8d103",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 861
-      },
-      "releaseDate": "2025-12-05"
-    },
-    {
-      "id": "flux1-1-pro-ultra",
-      "name": "FLUX1.1 [pro] Ultra",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "votes": 0,
-      "delta": 1,
-      "scores": {
-        "image": 856
-      },
-      "releaseDate": "2024-11-06"
-    },
-    {
-      "id": "fibo",
-      "name": "FIBO",
-      "org": "Bria",
-      "color": "#5200c8",
-      "votes": 0,
-      "delta": 2,
-      "scores": {
-        "image": 856
-      },
-      "releaseDate": "2025-10-30"
     },
     {
       "id": "flux-2-klein-4b",
@@ -4179,71 +3879,11 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "image": 836
       },
       "releaseDate": "2026-01-15"
-    },
-    {
-      "id": "phoenix-0-9-ultra",
-      "name": "Phoenix 0.9 Ultra",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 836
-      },
-      "releaseDate": "2024-06-13"
-    },
-    {
-      "id": "luma-photon",
-      "name": "Luma Photon",
-      "org": "Luma Labs",
-      "color": "#3face6",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 835
-      },
-      "releaseDate": "2024-12-02"
-    },
-    {
-      "id": "srpo",
-      "name": "SRPO",
-      "org": "Tencent",
-      "color": "#5CB9FF",
-      "votes": 0,
-      "delta": -3,
-      "scores": {
-        "image": 831
-      },
-      "releaseDate": "2025-09-11"
-    },
-    {
-      "id": "phoenix-1-0-fast",
-      "name": "Phoenix 1.0 Fast",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "votes": 0,
-      "delta": -2,
-      "scores": {
-        "image": 820
-      },
-      "releaseDate": "2024-12-18"
-    },
-    {
-      "id": "fibo-lite",
-      "name": "FIBO Lite",
-      "org": "Bria",
-      "color": "#5200c8",
-      "votes": 0,
-      "delta": -1,
-      "scores": {
-        "image": 815
-      },
-      "releaseDate": "2025-11-27"
     },
     {
       "id": "flux-1-dev",
@@ -4251,35 +3891,11 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -4,
+      "delta": 0,
       "scores": {
-        "image": 811
+        "image": 809
       },
       "releaseDate": "2024-08-01"
-    },
-    {
-      "id": "hidream-o1-image-dev",
-      "name": "HiDream-O1-Image-Dev",
-      "org": "HiDream",
-      "color": "#1d8eff",
-      "votes": 0,
-      "delta": 2,
-      "scores": {
-        "image": 807
-      },
-      "releaseDate": "2026-05-08"
-    },
-    {
-      "id": "luma-photon-flash",
-      "name": "Luma Photon Flash",
-      "org": "Luma Labs",
-      "color": "#3face6",
-      "votes": 0,
-      "delta": -4,
-      "scores": {
-        "image": 768
-      },
-      "releaseDate": "2024-12-02"
     },
     {
       "id": "flux-1-schnell",
@@ -4287,35 +3903,11 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": 2,
+      "delta": 0,
       "scores": {
         "image": 743
       },
       "releaseDate": "2024-08-02"
-    },
-    {
-      "id": "omnigen-v2",
-      "name": "OmniGen V2",
-      "org": "VectorSpaceLab",
-      "color": "#000000",
-      "votes": 0,
-      "delta": -2,
-      "scores": {
-        "image": 699
-      },
-      "releaseDate": "2025-06-16"
-    },
-    {
-      "id": "bagel",
-      "name": "Bagel",
-      "org": "Bytedance",
-      "color": "#3c8bff",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 606
-      },
-      "releaseDate": "2025-05-20"
     }
   ],
   "video": [
@@ -4327,7 +3919,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "video": 1177
+        "video": 1176
       }
     },
     {
@@ -4336,7 +3928,7 @@
       "org": "Utopai Studios",
       "color": "#111111",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "video": 1173
       },
@@ -4348,7 +3940,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -4,
+      "delta": 0,
       "scores": {
         "video": 1171
       },
@@ -4360,9 +3952,9 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "video": 1163
+        "video": 1162
       },
       "releaseDate": "2026-07-30"
     },
@@ -4372,7 +3964,7 @@
       "org": "Video Rebirth",
       "color": "#000000",
       "votes": 0,
-      "delta": -3,
+      "delta": 0,
       "scores": {
         "video": 1156
       },
@@ -4384,23 +3976,11 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": -3,
-      "scores": {
-        "video": 1151
-      },
-      "releaseDate": "2026-07-31"
-    },
-    {
-      "id": "flux-3-max",
-      "name": "FLUX 3 Max",
-      "org": "Fal",
-      "color": "#FF6B35",
-      "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "video": 1150
       },
-      "releaseDate": "2026-10-19"
+      "releaseDate": "2026-07-31"
     },
     {
       "id": "magi-2",
@@ -4408,11 +3988,23 @@
       "org": "Sand.ai",
       "color": "#FFBC3E",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "video": 1150
       },
       "releaseDate": "2026-11-24"
+    },
+    {
+      "id": "flux-3-max",
+      "name": "FLUX 3 Max",
+      "org": "Fal",
+      "color": "#FF6B35",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "video": 1150
+      },
+      "releaseDate": "2026-10-19"
     },
     {
       "id": "gemini-omni-flash-1-2",
@@ -4420,7 +4012,7 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -4,
+      "delta": 0,
       "scores": {
         "video": 1149
       },
@@ -4432,9 +4024,9 @@
       "org": "HeyGen",
       "color": "#00C3FF",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "video": 1149
+        "video": 1148
       },
       "releaseDate": "2026-10-13"
     },
@@ -4444,7 +4036,7 @@
       "org": "Fal",
       "color": "#FF6B35",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "video": 1147
       },
@@ -4456,9 +4048,9 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "video": 1145
+        "video": 1144
       },
       "releaseDate": "2026-10-15"
     },
@@ -4468,9 +4060,9 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
-        "video": 1139
+        "video": 1138
       },
       "releaseDate": "2026-07-23"
     },
@@ -4480,7 +4072,7 @@
       "org": "Skywork AI",
       "color": "#4d5eff",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "video": 1134
       },
@@ -4492,7 +4084,7 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": -4,
+      "delta": 0,
       "scores": {
         "video": 1133
       },
@@ -4504,9 +4096,9 @@
       "org": "Pruna AI",
       "color": "#9334E9",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "video": 1129
+        "video": 1128
       },
       "releaseDate": "2026-09-17"
     },
@@ -4516,7 +4108,7 @@
       "org": "Pika Art",
       "color": "#feedd1",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "video": 1121
       },
@@ -4528,9 +4120,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -4,
+      "delta": 0,
       "scores": {
-        "video": 1121
+        "video": 1120
       },
       "releaseDate": "2026-08-28"
     },
@@ -4540,9 +4132,9 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": -3,
+      "delta": 0,
       "scores": {
-        "video": 1120
+        "video": 1119
       },
       "releaseDate": "2026-11-12"
     },
@@ -4552,7 +4144,7 @@
       "org": "Sapiens AI",
       "color": "#1521a9",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "video": 1067
       },
@@ -4564,7 +4156,7 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "video": 1050
       },
@@ -4576,9 +4168,9 @@
       "org": "Alibaba-ATH",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "video": 1047
+        "video": 1046
       },
       "releaseDate": "2026-06-22"
     },
@@ -4588,9 +4180,9 @@
       "org": "PixVerse",
       "color": "#000000",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "video": 1042
+        "video": 1041
       },
       "releaseDate": "2026-10-22"
     },
@@ -4600,9 +4192,9 @@
       "org": "Sand.ai",
       "color": "#FFBC3E",
       "votes": 0,
-      "delta": -5,
+      "delta": 0,
       "scores": {
-        "video": 1037
+        "video": 1036
       },
       "releaseDate": "2026-09-12"
     },
@@ -4612,7 +4204,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "video": 1032
       },
@@ -4624,9 +4216,9 @@
       "org": "Alibaba-ATH",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "video": 1031
+        "video": 1030
       },
       "releaseDate": "2026-04-07"
     },
@@ -4636,9 +4228,9 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "votes": 0,
-      "delta": -3,
+      "delta": 0,
       "scores": {
-        "video": 1013
+        "video": 1012
       },
       "releaseDate": "2026-02-04"
     },
@@ -4660,7 +4252,7 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "video": 989
       },
@@ -4672,9 +4264,9 @@
       "org": "PixVerse",
       "color": "#000000",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
-        "video": 977
+        "video": 976
       },
       "releaseDate": "2026-03-23"
     },
@@ -4684,9 +4276,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "video": 964
+        "video": 963
       },
       "releaseDate": "2026-01-30"
     },
@@ -4696,7 +4288,7 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "video": 954
       },
@@ -4708,7 +4300,7 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -3,
+      "delta": 0,
       "scores": {
         "video": 952
       },
@@ -4720,9 +4312,9 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": -3,
+      "delta": 0,
       "scores": {
-        "video": 936
+        "video": 935
       },
       "releaseDate": "2026-08-11"
     },
@@ -4732,7 +4324,7 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
         "video": 932
       },
@@ -4744,7 +4336,7 @@
       "org": "Vidu",
       "color": "#1fcfff",
       "votes": 0,
-      "delta": -3,
+      "delta": 0,
       "scores": {
         "video": 931
       },
@@ -4756,7 +4348,7 @@
       "org": "Vidu",
       "color": "#1fcfff",
       "votes": 0,
-      "delta": -3,
+      "delta": 0,
       "scores": {
         "video": 904
       },
@@ -4768,7 +4360,7 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": -4,
+      "delta": 0,
       "scores": {
         "video": 881
       },
@@ -4780,9 +4372,9 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "video": 829
+        "video": 828
       },
       "releaseDate": "2026-03-05"
     },
@@ -4792,7 +4384,7 @@
       "org": "Creatify",
       "color": "#5C50F4",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
         "video": 827
       },
@@ -4809,7 +4401,7 @@
         "image": 971
       },
       "ranks": {
-        "image": 68
+        "image": 64
       },
       "releaseDate": "2026-07-20",
       "aliases": [
@@ -4823,7 +4415,7 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "video": 1120
+        "video": 1119
       },
       "ranks": {
         "video": 19
@@ -4870,22 +4462,6 @@
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg"
     },
     {
-      "key": "hunyuanimage-3-0-instruct",
-      "name": "HunyuanImage 3.0 Instruct",
-      "org": "Tencent",
-      "color": "#5CB9FF",
-      "scores": {
-        "image": 983
-      },
-      "ranks": {
-        "image": 63
-      },
-      "releaseDate": "2026-01-26",
-      "aliases": [
-        "HunyuanImage Instruct 3.0"
-      ]
-    },
-    {
       "key": "deepseek-v4-1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "org": "DeepSeek",
@@ -4913,7 +4489,7 @@
         "image": 1019
       },
       "ranks": {
-        "image": 46
+        "image": 45
       },
       "releaseDate": "2026-05-14",
       "aliases": [
@@ -4929,7 +4505,7 @@
         "image": 995
       },
       "ranks": {
-        "image": 56
+        "image": 54
       },
       "releaseDate": "2026-05-31"
     },
@@ -4965,7 +4541,7 @@
       "org": "Sapiens AI",
       "color": "#1521a9",
       "scores": {
-        "video": 1177
+        "video": 1176
       },
       "ranks": {
         "video": 1
@@ -5039,7 +4615,7 @@
         "image": 1167
       },
       "ranks": {
-        "image": 11
+        "image": 12
       },
       "releaseDate": "2026-08-07"
     },
@@ -5094,7 +4670,7 @@
         "image": 1094
       },
       "ranks": {
-        "image": 26
+        "image": 25
       },
       "releaseDate": "2026-11-25",
       "aliases": [
@@ -5108,10 +4684,10 @@
       "org": "InclusionAI",
       "color": "#4fb5ff",
       "scores": {
-        "image": 999
+        "image": 1000
       },
       "ranks": {
-        "image": 53
+        "image": 51
       },
       "releaseDate": "2026-09-22",
       "aliases": [
@@ -5125,7 +4701,7 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "video": 1151
+        "video": 1150
       },
       "ranks": {
         "video": 6
@@ -5170,7 +4746,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "video": 1121
+        "video": 1120
       },
       "ranks": {
         "video": 18
@@ -5218,7 +4794,7 @@
         "image": 1026
       },
       "ranks": {
-        "image": 39
+        "image": 38
       },
       "releaseDate": "2026-05-14",
       "aliases": [
@@ -5232,10 +4808,10 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 1024
+        "image": 1026
       },
       "ranks": {
-        "image": 43
+        "image": 40
       },
       "releaseDate": "2026-10-09",
       "aliases": [
@@ -5249,10 +4825,10 @@
       "org": "HiDream",
       "color": "#1d8eff",
       "scores": {
-        "image": 1020
+        "image": 1021
       },
       "ranks": {
-        "image": 45
+        "image": 44
       },
       "releaseDate": "2026-06-04",
       "aliases": [
@@ -5266,10 +4842,10 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 1014
+        "image": 1016
       },
       "ranks": {
-        "image": 51
+        "image": 48
       },
       "releaseDate": "2026-01-19"
     },
@@ -5279,10 +4855,10 @@
       "org": "Fal",
       "color": "#FF6B35",
       "scores": {
-        "image": 984
+        "image": 983
       },
       "ranks": {
-        "image": 61
+        "image": 59
       },
       "releaseDate": "2026-07-13",
       "aliases": [
@@ -5291,54 +4867,12 @@
       ]
     },
     {
-      "key": "qwen-image-plus-2601",
-      "name": "Qwen Image Plus 2601",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "scores": {
-        "image": 959
-      },
-      "ranks": {
-        "image": 70
-      },
-      "releaseDate": "2026-01-16",
-      "aliases": [
-        "Image Plus 2601"
-      ]
-    },
-    {
-      "key": "kling-image-3-0-omni",
-      "name": "Kling Image 3.0 Omni",
-      "org": "KlingAI",
-      "color": "#ff3417",
-      "scores": {
-        "image": 925
-      },
-      "ranks": {
-        "image": 77
-      },
-      "releaseDate": "2026-02-04"
-    },
-    {
-      "key": "hidream-o1-image-dev",
-      "name": "HiDream-O1-Image-Dev",
-      "org": "HiDream",
-      "color": "#1d8eff",
-      "scores": {
-        "image": 807
-      },
-      "ranks": {
-        "image": 97
-      },
-      "releaseDate": "2026-05-08"
-    },
-    {
       "key": "kling-3-0-omni-1080p",
       "name": "Kling 3.0 Omni 1080p",
       "org": "KlingAI",
       "color": "#ff3417",
       "scores": {
-        "video": 1013
+        "video": 1012
       },
       "ranks": {
         "video": 27
@@ -5364,7 +4898,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "image": 1227
+        "image": 1228
       },
       "ranks": {
         "image": 2
@@ -5377,10 +4911,10 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "image": 1211
+        "image": 1213
       },
       "ranks": {
-        "image": 5
+        "image": 4
       },
       "releaseDate": "2026-09-08"
     },
@@ -5390,7 +4924,7 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1160
+        "image": 1161
       },
       "ranks": {
         "image": 13
@@ -5424,10 +4958,10 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1035
+        "image": 1036
       },
       "ranks": {
-        "image": 35
+        "image": 33
       },
       "releaseDate": "2026-06-02",
       "aliases": [
@@ -5444,7 +4978,7 @@
         "image": 1018
       },
       "ranks": {
-        "image": 47
+        "image": 46
       },
       "releaseDate": "2026-06-03"
     },
@@ -5517,7 +5051,7 @@
         "image": 1108
       },
       "ranks": {
-        "image": 24
+        "image": 23
       },
       "releaseDate": "2026-06-30"
     },
@@ -5527,10 +5061,10 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 1090
+        "image": 1091
       },
       "ranks": {
-        "image": 27
+        "image": 26
       },
       "releaseDate": "2026-07-21",
       "aliases": [
@@ -5544,10 +5078,10 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "scores": {
-        "image": 1068
+        "image": 1069
       },
       "ranks": {
-        "image": 29
+        "image": 28
       },
       "releaseDate": "2026-11-10"
     },
@@ -5557,10 +5091,10 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 1058
+        "image": 1057
       },
       "ranks": {
-        "image": 31
+        "image": 30
       },
       "releaseDate": "2026-10-09",
       "aliases": [
@@ -5577,7 +5111,7 @@
         "image": 1038
       },
       "ranks": {
-        "image": 33
+        "image": 32
       },
       "releaseDate": "2026-10-15"
     },
@@ -5590,7 +5124,7 @@
         "image": 1031
       },
       "ranks": {
-        "image": 37
+        "image": 36
       },
       "releaseDate": "2026-04-22",
       "aliases": [
@@ -5606,26 +5140,13 @@
         "image": 947
       },
       "ranks": {
-        "image": 71
+        "image": 66
       },
       "releaseDate": "2026-09-23",
       "aliases": [
         "Recraft Flash V4.1",
         "V4.1 Flash"
       ]
-    },
-    {
-      "key": "lucid-origin-ultra",
-      "name": "Lucid Origin Ultra",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "scores": {
-        "image": 872
-      },
-      "ranks": {
-        "image": 87
-      },
-      "releaseDate": "2025-08-05"
     },
     {
       "key": "claude-sonnet-5-5",
@@ -5687,10 +5208,10 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1113
+        "image": 1114
       },
       "ranks": {
-        "image": 23
+        "image": 22
       },
       "releaseDate": "2026-07-23",
       "aliases": [
@@ -5704,10 +5225,10 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "image": 1018
+        "image": 1017
       },
       "ranks": {
-        "image": 48
+        "image": 47
       },
       "releaseDate": "2026-02-13",
       "aliases": [
@@ -5723,68 +5244,13 @@
         "image": 984
       },
       "ranks": {
-        "image": 62
+        "image": 58
       },
       "releaseDate": "2026-07-13",
       "aliases": [
         "Ideogram Fast 4.0",
         "4.0 Fast"
       ]
-    },
-    {
-      "key": "ernie-image-turbo",
-      "name": "ERNIE Image Turbo",
-      "org": "Baidu",
-      "color": "#2436d8",
-      "scores": {
-        "image": 913
-      },
-      "ranks": {
-        "image": 78
-      },
-      "releaseDate": "2026-04-15"
-    },
-    {
-      "key": "lucid-origin-fast",
-      "name": "Lucid Origin Fast",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "scores": {
-        "image": 864
-      },
-      "ranks": {
-        "image": 88
-      },
-      "releaseDate": "2025-08-05"
-    },
-    {
-      "key": "phoenix-0-9-ultra",
-      "name": "Phoenix 0.9 Ultra",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "scores": {
-        "image": 836
-      },
-      "ranks": {
-        "image": 92
-      },
-      "releaseDate": "2024-06-13",
-      "aliases": [
-        "Phoenix Ultra 0.9"
-      ]
-    },
-    {
-      "key": "luma-photon-flash",
-      "name": "Luma Photon Flash",
-      "org": "Luma Labs",
-      "color": "#3face6",
-      "scores": {
-        "image": 768
-      },
-      "ranks": {
-        "image": 98
-      },
-      "releaseDate": "2024-12-02"
     },
     {
       "key": "claude-fable-5-2",
@@ -5866,25 +5332,12 @@
         "image": 1102
       },
       "ranks": {
-        "image": 25
+        "image": 24
       },
       "releaseDate": "2026-07-08",
       "aliases": [
         "Seedream Pro 5.0"
       ]
-    },
-    {
-      "key": "hunyuanimage-3-0",
-      "name": "HunyuanImage 3.0",
-      "org": "Tencent",
-      "color": "#5CB9FF",
-      "scores": {
-        "image": 992
-      },
-      "ranks": {
-        "image": 57
-      },
-      "releaseDate": "2025-09-28"
     },
     {
       "key": "hidream-o1-image",
@@ -5895,7 +5348,7 @@
         "image": 979
       },
       "ranks": {
-        "image": 67
+        "image": 63
       },
       "releaseDate": "2026-05-08"
     },
@@ -5908,38 +5361,9 @@
         "image": 969
       },
       "ranks": {
-        "image": 69
+        "image": 65
       },
       "releaseDate": "2026-09-22"
-    },
-    {
-      "key": "gpt-image-1-mini",
-      "name": "GPT Image 1 Mini",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "scores": {
-        "image": 943
-      },
-      "ranks": {
-        "image": 72
-      },
-      "releaseDate": "2025-10-06"
-    },
-    {
-      "key": "phoenix-1-0-fast",
-      "name": "Phoenix 1.0 Fast",
-      "org": "Leonardo.Ai",
-      "color": "#016db6",
-      "scores": {
-        "image": 820
-      },
-      "ranks": {
-        "image": 94
-      },
-      "releaseDate": "2024-12-18",
-      "aliases": [
-        "Phoenix Fast 1.0"
-      ]
     },
     {
       "key": "gemini-4-carbon",
@@ -6168,7 +5592,7 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "scores": {
-        "image": 1178
+        "image": 1177
       },
       "ranks": {
         "image": 9
@@ -6200,10 +5624,10 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "image": 1116
+        "image": 1117
       },
       "ranks": {
-        "image": 22
+        "image": 20
       },
       "releaseDate": "2025-11-20"
     },
@@ -6230,7 +5654,7 @@
       "org": "PixVerse",
       "color": "#000000",
       "scores": {
-        "video": 1042
+        "video": 1041
       },
       "ranks": {
         "video": 23
@@ -6394,7 +5818,7 @@
         "image": 1076
       },
       "ranks": {
-        "image": 28
+        "image": 27
       },
       "releaseDate": "2026-07-21",
       "aliases": [
@@ -6411,7 +5835,7 @@
         "image": 1046
       },
       "ranks": {
-        "image": 32
+        "image": 31
       },
       "releaseDate": "2026-09-20",
       "aliases": [
@@ -6428,7 +5852,7 @@
         "image": 1026
       },
       "ranks": {
-        "image": 40
+        "image": 39
       },
       "releaseDate": "2026-05-05",
       "aliases": [
@@ -6444,7 +5868,7 @@
         "image": 988
       },
       "ranks": {
-        "image": 59
+        "image": 56
       },
       "releaseDate": "2026-03-03",
       "aliases": [
@@ -6453,25 +5877,12 @@
       ]
     },
     {
-      "key": "flux-1-kontext",
-      "name": "FLUX.1 Kontext",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "scores": {
-        "image": 928
-      },
-      "ranks": {
-        "image": 75
-      },
-      "releaseDate": "2025-05-29"
-    },
-    {
       "key": "heygen-video-1",
       "name": "HeyGen Video 1",
       "org": "HeyGen",
       "color": "#00C3FF",
       "scores": {
-        "video": 1149
+        "video": 1148
       },
       "ranks": {
         "video": 10
@@ -6504,7 +5915,7 @@
       "org": "Alibaba-ATH",
       "color": "#ff7018",
       "scores": {
-        "video": 1047
+        "video": 1046
       },
       "ranks": {
         "video": 22
@@ -6521,7 +5932,7 @@
       "org": "Sand.ai",
       "color": "#FFBC3E",
       "scores": {
-        "video": 1037
+        "video": 1036
       },
       "ranks": {
         "video": 24
@@ -6537,7 +5948,7 @@
       "org": "Alibaba-ATH",
       "color": "#ff7018",
       "scores": {
-        "video": 1031
+        "video": 1030
       },
       "ranks": {
         "video": 26
@@ -6695,7 +6106,7 @@
         "image": 1212
       },
       "ranks": {
-        "image": 4
+        "image": 5
       },
       "releaseDate": "2026-12-08",
       "aliases": [
@@ -6728,7 +6139,7 @@
         "image": 1167
       },
       "ranks": {
-        "image": 12
+        "image": 11
       },
       "releaseDate": "2026-08-10",
       "aliases": [
@@ -6742,7 +6153,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "image": 1144
+        "image": 1145
       },
       "ranks": {
         "image": 15
@@ -6750,22 +6161,6 @@
       "releaseDate": "2026-02-26",
       "aliases": [
         "Nano 2 Banana"
-      ]
-    },
-    {
-      "key": "gpt-image-1-5",
-      "name": "GPT Image 1.5",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "scores": {
-        "image": 1122
-      },
-      "ranks": {
-        "image": 19
-      },
-      "releaseDate": "2025-12-16",
-      "aliases": [
-        "GPT 1.5 Image"
       ]
     },
     {
@@ -6777,7 +6172,7 @@
         "image": 1117
       },
       "ranks": {
-        "image": 20
+        "image": 19
       },
       "releaseDate": "2026-06-02",
       "aliases": [
@@ -6810,35 +6205,9 @@
         "image": 935
       },
       "ranks": {
-        "image": 73
+        "image": 67
       },
       "releaseDate": "2025-12-02"
-    },
-    {
-      "key": "longcat-image",
-      "name": "LongCat Image",
-      "org": "Meituan",
-      "color": "#f8d103",
-      "scores": {
-        "image": 861
-      },
-      "ranks": {
-        "image": 89
-      },
-      "releaseDate": "2025-12-05"
-    },
-    {
-      "key": "flux1-1-ultra",
-      "name": "FLUX1.1 Ultra",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "scores": {
-        "image": 856
-      },
-      "ranks": {
-        "image": 90
-      },
-      "releaseDate": "2024-11-06"
     },
     {
       "key": "p-video-2-pro",
@@ -6846,7 +6215,7 @@
       "org": "Pruna AI",
       "color": "#9334E9",
       "scores": {
-        "video": 1129
+        "video": 1128
       },
       "ranks": {
         "video": 16
@@ -6987,7 +6356,7 @@
         "image": 1034
       },
       "ranks": {
-        "image": 36
+        "image": 35
       },
       "releaseDate": "2026-05-26",
       "aliases": [
@@ -7000,10 +6369,10 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "image": 1031
+        "image": 1030
       },
       "ranks": {
-        "image": 38
+        "image": 37
       },
       "releaseDate": "2025-12-05"
     },
@@ -7013,10 +6382,10 @@
       "org": "Ideogram",
       "color": "#18181B",
       "scores": {
-        "image": 1023
+        "image": 1024
       },
       "ranks": {
-        "image": 44
+        "image": 43
       },
       "releaseDate": "2026-06-03"
     },
@@ -7029,7 +6398,7 @@
         "image": 1015
       },
       "ranks": {
-        "image": 50
+        "image": 49
       },
       "releaseDate": "2026-09-30"
     },
@@ -7039,23 +6408,10 @@
       "org": "Fal",
       "color": "#FF6B35",
       "scores": {
-        "image": 997
+        "image": 996
       },
       "ranks": {
-        "image": 55
-      },
-      "releaseDate": "2025-12-21"
-    },
-    {
-      "key": "flux-2-flash",
-      "name": "FLUX.2 Flash",
-      "org": "Fal",
-      "color": "#FF6B35",
-      "scores": {
-        "image": 982
-      },
-      "ranks": {
-        "image": 65
+        "image": 53
       },
       "releaseDate": "2025-12-21"
     },
@@ -7068,48 +6424,22 @@
         "image": 982
       },
       "ranks": {
-        "image": 66
+        "image": 60
       },
       "releaseDate": "2026-11-19"
     },
     {
-      "key": "dreamina-3-1",
-      "name": "Dreamina 3.1",
-      "org": "Bytedance",
-      "color": "#3c8bff",
+      "key": "flux-2-flash",
+      "name": "FLUX.2 Flash",
+      "org": "Fal",
+      "color": "#FF6B35",
       "scores": {
-        "image": 925
+        "image": 981
       },
       "ranks": {
-        "image": 76
+        "image": 62
       },
-      "releaseDate": "2025-08-01"
-    },
-    {
-      "key": "ideogram-3-0",
-      "name": "Ideogram 3.0",
-      "org": "Ideogram",
-      "color": "#18181B",
-      "scores": {
-        "image": 900
-      },
-      "ranks": {
-        "image": 82
-      },
-      "releaseDate": "2025-03-26"
-    },
-    {
-      "key": "z-image-base",
-      "name": "Z-Image Base",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "scores": {
-        "image": 894
-      },
-      "ranks": {
-        "image": 84
-      },
-      "releaseDate": "2026-01-27"
+      "releaseDate": "2025-12-21"
     },
     {
       "key": "hyperflow-h3",
@@ -7179,7 +6509,7 @@
       "org": "Lightricks",
       "color": "#000000",
       "scores": {
-        "video": 936
+        "video": 935
       },
       "ranks": {
         "video": 34
@@ -7196,7 +6526,7 @@
       "org": "Lightricks",
       "color": "#000000",
       "scores": {
-        "video": 829
+        "video": 828
       },
       "ranks": {
         "video": 39
@@ -7379,22 +6709,6 @@
       "releaseDate": "2026-10-22"
     },
     {
-      "key": "gpt-image-1",
-      "name": "GPT Image 1",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "scores": {
-        "image": 1017
-      },
-      "ranks": {
-        "image": 49
-      },
-      "releaseDate": "2025-04-23",
-      "aliases": [
-        "GPT 1 Image"
-      ]
-    },
-    {
       "key": "nano-banana",
       "name": "Nano Banana",
       "org": "Google",
@@ -7403,7 +6717,7 @@
         "image": 987
       },
       "ranks": {
-        "image": 60
+        "image": 57
       },
       "releaseDate": "2025-08-26"
     },
@@ -7416,7 +6730,7 @@
         "image": 982
       },
       "ranks": {
-        "image": 64
+        "image": 61
       },
       "releaseDate": "2026-04-03",
       "aliases": [
@@ -7429,54 +6743,15 @@
       "org": "Apple",
       "color": "#080808",
       "scores": {
-        "image": 909
+        "image": 910
       },
       "ranks": {
-        "image": 80
+        "image": 70
       },
       "releaseDate": "2026-09-14",
       "aliases": [
         "ADM Cloud 3"
       ]
-    },
-    {
-      "key": "ernie-image",
-      "name": "ERNIE Image",
-      "org": "Baidu",
-      "color": "#2436d8",
-      "scores": {
-        "image": 906
-      },
-      "ranks": {
-        "image": 81
-      },
-      "releaseDate": "2026-04-15"
-    },
-    {
-      "key": "flux-1-krea",
-      "name": "FLUX.1 Krea",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "scores": {
-        "image": 878
-      },
-      "ranks": {
-        "image": 85
-      },
-      "releaseDate": "2025-07-31"
-    },
-    {
-      "key": "luma-photon",
-      "name": "Luma Photon",
-      "org": "Luma Labs",
-      "color": "#3face6",
-      "scores": {
-        "image": 835
-      },
-      "ranks": {
-        "image": 93
-      },
-      "releaseDate": "2024-12-02"
     },
     {
       "key": "skyreels-v4",
@@ -7497,7 +6772,7 @@
       "org": "PixVerse",
       "color": "#000000",
       "scores": {
-        "video": 977
+        "video": 976
       },
       "ranks": {
         "video": 30
@@ -7635,7 +6910,7 @@
       "org": "Meta",
       "color": "#0089f4",
       "scores": {
-        "image": 1125
+        "image": 1126
       },
       "ranks": {
         "image": 17
@@ -7651,7 +6926,7 @@
         "image": 997
       },
       "ranks": {
-        "image": 54
+        "image": 52
       },
       "releaseDate": "2026-05-05",
       "aliases": [
@@ -7665,25 +6940,12 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 912
+        "image": 911
       },
       "ranks": {
-        "image": 79
+        "image": 69
       },
       "releaseDate": "2025-08-04"
-    },
-    {
-      "key": "omnigen-v2",
-      "name": "OmniGen V2",
-      "org": "VectorSpaceLab",
-      "color": "#000000",
-      "scores": {
-        "image": 699
-      },
-      "ranks": {
-        "image": 99
-      },
-      "releaseDate": "2025-06-16"
     },
     {
       "key": "minimax-h3",
@@ -7691,7 +6953,7 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "scores": {
-        "video": 1163
+        "video": 1162
       },
       "ranks": {
         "video": 4
@@ -7707,7 +6969,7 @@
         "video": 1150
       },
       "ranks": {
-        "video": 7
+        "video": 8
       },
       "releaseDate": "2026-10-19",
       "aliases": [
@@ -7756,7 +7018,7 @@
         "image": 930
       },
       "ranks": {
-        "image": 74
+        "image": 68
       },
       "releaseDate": "2026-01-15"
     },
@@ -7769,22 +7031,9 @@
         "image": 836
       },
       "ranks": {
-        "image": 91
+        "image": 71
       },
       "releaseDate": "2026-01-15"
-    },
-    {
-      "key": "fibo-lite",
-      "name": "FIBO Lite",
-      "org": "Bria",
-      "color": "#5200c8",
-      "scores": {
-        "image": 815
-      },
-      "ranks": {
-        "image": 95
-      },
-      "releaseDate": "2025-11-27"
     },
     {
       "key": "kling-4-0",
@@ -7792,7 +7041,7 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "scores": {
-        "video": 1145
+        "video": 1144
       },
       "ranks": {
         "video": 12
@@ -7837,10 +7086,10 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "scores": {
-        "image": 1066
+        "image": 1065
       },
       "ranks": {
-        "image": 30
+        "image": 29
       },
       "releaseDate": "2026-11-10"
     },
@@ -7896,35 +7145,9 @@
         "image": 991
       },
       "ranks": {
-        "image": 58
+        "image": 55
       },
       "releaseDate": "2026-04-03"
-    },
-    {
-      "key": "vidu-q2",
-      "name": "Vidu Q2",
-      "org": "Vidu",
-      "color": "#1fcfff",
-      "scores": {
-        "image": 898
-      },
-      "ranks": {
-        "image": 83
-      },
-      "releaseDate": "2025-11-28"
-    },
-    {
-      "key": "flux1-1",
-      "name": "FLUX1.1",
-      "org": "Black Forest Labs",
-      "color": "#272727",
-      "scores": {
-        "image": 872
-      },
-      "ranks": {
-        "image": 86
-      },
-      "releaseDate": "2024-10-02"
     },
     {
       "key": "wan-3-0",
@@ -7945,7 +7168,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "video": 964
+        "video": 963
       },
       "ranks": {
         "video": 31
@@ -7984,7 +7207,7 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "scores": {
-        "image": 1025
+        "image": 1024
       },
       "ranks": {
         "image": 42
@@ -8000,7 +7223,7 @@
         "image": 1013
       },
       "ranks": {
-        "image": 52
+        "image": 50
       },
       "releaseDate": "2026-05-26"
     },
@@ -8010,10 +7233,10 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "scores": {
-        "image": 811
+        "image": 809
       },
       "ranks": {
-        "image": 96
+        "image": 72
       },
       "releaseDate": "2024-08-02"
     },
@@ -8026,7 +7249,7 @@
         "video": 1150
       },
       "ranks": {
-        "video": 8
+        "video": 7
       },
       "releaseDate": "2026-11-24",
       "aliases": [
@@ -8039,7 +7262,7 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "scores": {
-        "video": 1139
+        "video": 1138
       },
       "ranks": {
         "video": 13
@@ -8052,36 +7275,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1796914431476
+      "updatedAt": 1796966314994
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1796914431476
+      "updatedAt": 1796966314994
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1796914431476
+      "updatedAt": 1796966314994
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1796914431476
+      "updatedAt": 1796966314994
     }
   },
   "schemaVersion": 2,
   "sources": {
+    "openrouter": "ok (474)",
+    "arena_video": "err: http 403",
+    "arena_text": "err: http 403",
     "arena_code": "err: http 403",
     "arena_image": "err: http 403",
-    "arena_text": "err: http 403",
-    "arena_video": "err: http 403",
-    "openrouter": "ok (474)",
     "aa_llm": "ok (134)",
     "aa_code": "ok (27)",
-    "aa_image": "ok (121)",
+    "aa_image": "ok (87)",
     "aa_video": "ok (40)"
   },
-  "updatedAt": 1796914431476,
+  "updatedAt": 1796966314994,
   "errors": []
 }
