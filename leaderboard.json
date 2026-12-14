@@ -3988,6 +3988,29 @@
   ],
   "video": [
     {
+      "id": "kung-fu-santa-preview",
+      "name": "Kung Fu Santa Preview",
+      "org": "Kung Fu Santa",
+      "color": "#F44336",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "video": 1209
+      }
+    },
+    {
+      "id": "happywan",
+      "name": "HappyWan",
+      "org": "Alibaba",
+      "color": "#ff7018",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "video": 1197
+      },
+      "releaseDate": "2026-12-07"
+    },
+    {
       "id": "agnes-video-3-0-preview",
       "name": "Agnes Video 3.0 Preview",
       "org": "Sapiens AI",
@@ -4022,17 +4045,6 @@
         "video": 1170
       },
       "releaseDate": "2026-08-19"
-    },
-    {
-      "id": "kung-fu-santa-preview",
-      "name": "Kung Fu Santa Preview",
-      "org": "Kung Fu Santa",
-      "color": "#F44336",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "video": 1170
-      }
     },
     {
       "id": "minimax-h3-768p",
@@ -4632,7 +4644,7 @@
         "video": 1173
       },
       "ranks": {
-        "video": 1
+        "video": 2
       },
       "releaseDate": "2026-12-08"
     },
@@ -4790,10 +4802,10 @@
       "org": "Kung Fu Santa",
       "color": "#F44336",
       "scores": {
-        "video": 1170
+        "video": 1209
       },
       "ranks": {
-        "video": 4
+        "video": 1
       }
     },
     {
@@ -7257,7 +7269,7 @@
         "video": 1172
       },
       "ranks": {
-        "video": 2
+        "video": 3
       },
       "releaseDate": "2026-09-30"
     },
@@ -7300,7 +7312,7 @@
         "video": 1170
       },
       "ranks": {
-        "video": 3
+        "video": 4
       },
       "releaseDate": "2026-08-19"
     },
@@ -7417,36 +7429,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1797195318185
+      "updatedAt": 1797240055263
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1797195318185
+      "updatedAt": 1797240055263
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1797195318185
+      "updatedAt": 1797240055263
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1797195318185
+      "updatedAt": 1797240055263
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "openrouter": "ok (466)",
     "arena_image": "err: http 403",
-    "arena_text": "err: http 403",
     "arena_code": "err: http 403",
     "arena_video": "err: http 403",
+    "arena_text": "err: http 403",
+    "openrouter": "ok (466)",
     "aa_llm": "ok (140)",
     "aa_code": "ok (27)",
     "aa_image": "ok (87)",
-    "aa_video": "ok (41)"
+    "aa_video": "ok (42)"
   },
-  "updatedAt": 1797195318185,
+  "updatedAt": 1797240055263,
   "errors": []
 }
