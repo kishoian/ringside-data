@@ -2470,6 +2470,19 @@
       }
     },
     {
+      "id": "gemma-4-12b-reasoning",
+      "name": "Gemma 4 12B (Reasoning)",
+      "org": "Google",
+      "color": "#34A853",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 3.4
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "context": 262144
+    },
+    {
       "id": "k2-horizon-0-9b",
       "name": "K2 Horizon 0.9B",
       "org": "Institute of Foundation Models",
@@ -3988,15 +4001,16 @@
   ],
   "video": [
     {
-      "id": "kung-fu-santa-preview",
-      "name": "Kung Fu Santa Preview",
-      "org": "Kung Fu Santa",
-      "color": "#F44336",
+      "id": "pixverse-v7",
+      "name": "PixVerse V7",
+      "org": "PixVerse",
+      "color": "#000000",
       "votes": 0,
       "delta": 0,
       "scores": {
         "video": 1209
-      }
+      },
+      "releaseDate": "2026-12-15"
     },
     {
       "id": "happywan",
@@ -4016,9 +4030,9 @@
       "org": "Sapiens AI",
       "color": "#1521a9",
       "votes": 0,
-      "delta": -3,
+      "delta": -2,
       "scores": {
-        "video": 1173
+        "video": 1174
       },
       "releaseDate": "2026-12-08"
     },
@@ -4028,9 +4042,9 @@
       "org": "Utopai Studios",
       "color": "#111111",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1172
+        "video": 1171
       },
       "releaseDate": "2026-09-30"
     },
@@ -4040,9 +4054,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1170
+        "video": 1169
       },
       "releaseDate": "2026-08-19"
     },
@@ -4064,9 +4078,9 @@
       "org": "Video Rebirth",
       "color": "#000000",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "video": 1155
+        "video": 1156
       },
       "releaseDate": "2026-09-17"
     },
@@ -4076,9 +4090,9 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": 2,
+      "delta": 1,
       "scores": {
-        "video": 1152
+        "video": 1151
       },
       "releaseDate": "2026-07-31"
     },
@@ -4095,28 +4109,28 @@
       "releaseDate": "2026-10-19"
     },
     {
-      "id": "minimax-h3-max",
-      "name": "MiniMax H3 Max",
-      "org": "Fal",
-      "color": "#FF6B35",
-      "votes": 0,
-      "delta": 2,
-      "scores": {
-        "video": 1149
-      },
-      "releaseDate": "2026-08-26"
-    },
-    {
       "id": "magi-2",
       "name": "MAGI-2",
       "org": "Sand.ai",
       "color": "#FFBC3E",
       "votes": 0,
-      "delta": -2,
+      "delta": -1,
+      "scores": {
+        "video": 1149
+      },
+      "releaseDate": "2026-11-24"
+    },
+    {
+      "id": "minimax-h3-max",
+      "name": "MiniMax H3 Max",
+      "org": "Fal",
+      "color": "#FF6B35",
+      "votes": 0,
+      "delta": 1,
       "scores": {
         "video": 1148
       },
-      "releaseDate": "2026-11-24"
+      "releaseDate": "2026-08-26"
     },
     {
       "id": "gemini-omni-flash-1-2",
@@ -4136,9 +4150,9 @@
       "org": "HeyGen",
       "color": "#00C3FF",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1147
+        "video": 1146
       },
       "releaseDate": "2026-10-13"
     },
@@ -4148,9 +4162,9 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "votes": 0,
-      "delta": -2,
+      "delta": -1,
       "scores": {
-        "video": 1142
+        "video": 1143
       },
       "releaseDate": "2026-10-15"
     },
@@ -4160,9 +4174,9 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": 3,
+      "delta": 2,
       "scores": {
-        "video": 1136
+        "video": 1135
       },
       "releaseDate": "2026-03-18"
     },
@@ -4220,9 +4234,9 @@
       "org": "Pika Art",
       "color": "#feedd1",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1120
+        "video": 1119
       },
       "releaseDate": "2026-10-29"
     },
@@ -4232,11 +4246,23 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1118
+        "video": 1117
       },
       "releaseDate": "2026-11-12"
+    },
+    {
+      "id": "flux-3-1-quality",
+      "name": "FLUX 3.1 (Quality)",
+      "org": "Black Forest Labs",
+      "color": "#272727",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "video": 1095
+      },
+      "releaseDate": "2026-12-09"
     },
     {
       "id": "agnes-video-2-5",
@@ -4244,9 +4270,9 @@
       "org": "Sapiens AI",
       "color": "#1521a9",
       "votes": 0,
-      "delta": 1,
+      "delta": 0,
       "scores": {
-        "video": 1068
+        "video": 1067
       },
       "releaseDate": "2026-08-22"
     },
@@ -4256,9 +4282,9 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1049
+        "video": 1048
       },
       "releaseDate": "2026-05-30"
     },
@@ -4268,9 +4294,9 @@
       "org": "Alibaba-ATH",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1045
+        "video": 1044
       },
       "releaseDate": "2026-06-22"
     },
@@ -4304,9 +4330,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 1031
+        "video": 1030
       },
       "releaseDate": "2026-06-12"
     },
@@ -4328,9 +4354,9 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "votes": 0,
-      "delta": 0,
+      "delta": -1,
       "scores": {
-        "video": 1012
+        "video": 1011
       },
       "releaseDate": "2026-02-04"
     },
@@ -4364,9 +4390,9 @@
       "org": "PixVerse",
       "color": "#000000",
       "votes": 0,
-      "delta": -2,
+      "delta": -3,
       "scores": {
-        "video": 974
+        "video": 973
       },
       "releaseDate": "2026-03-23"
     },
@@ -4376,9 +4402,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -1,
       "scores": {
-        "video": 963
+        "video": 962
       },
       "releaseDate": "2026-01-30"
     },
@@ -4388,9 +4414,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 951
+        "video": 950
       },
       "releaseDate": "2026-01-30"
     },
@@ -4400,9 +4426,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -4,
+      "delta": -5,
       "scores": {
-        "video": 950
+        "video": 949
       },
       "releaseDate": "2026-03-31"
     },
@@ -4412,9 +4438,9 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": -2,
+      "delta": -3,
       "scores": {
-        "video": 933
+        "video": 932
       },
       "releaseDate": "2026-08-11"
     },
@@ -4424,9 +4450,9 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": 0,
+      "delta": -1,
       "scores": {
-        "video": 932
+        "video": 931
       },
       "releaseDate": "2026-08-11"
     },
@@ -4436,9 +4462,9 @@
       "org": "Vidu",
       "color": "#1fcfff",
       "votes": 0,
-      "delta": -2,
+      "delta": -3,
       "scores": {
-        "video": 929
+        "video": 928
       },
       "releaseDate": "2026-01-30"
     },
@@ -4448,9 +4474,9 @@
       "org": "Vidu",
       "color": "#1fcfff",
       "votes": 0,
-      "delta": -3,
+      "delta": -4,
       "scores": {
-        "video": 901
+        "video": 900
       },
       "releaseDate": "2026-02-09"
     },
@@ -4460,9 +4486,9 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": -3,
+      "delta": -4,
       "scores": {
-        "video": 878
+        "video": 877
       },
       "releaseDate": "2026-03-05"
     },
@@ -4472,9 +4498,9 @@
       "org": "Lightricks",
       "color": "#000000",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "video": 827
+        "video": 826
       },
       "releaseDate": "2026-03-05"
     },
@@ -4484,9 +4510,9 @@
       "org": "Creatify",
       "color": "#5C50F4",
       "votes": 0,
-      "delta": -3,
+      "delta": -4,
       "scores": {
-        "video": 824
+        "video": 823
       },
       "releaseDate": "2026-09-15"
     }
@@ -4515,7 +4541,7 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "video": 1118
+        "video": 1117
       },
       "ranks": {
         "video": 20
@@ -4531,7 +4557,7 @@
         "video": 987
       },
       "ranks": {
-        "video": 30
+        "video": 31
       },
       "releaseDate": "2026-08-26"
     },
@@ -4557,7 +4583,7 @@
         "chat": 1.8
       },
       "ranks": {
-        "chat": 75
+        "chat": 76
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg"
     },
@@ -4641,7 +4667,7 @@
       "org": "Sapiens AI",
       "color": "#1521a9",
       "scores": {
-        "video": 1173
+        "video": 1174
       },
       "ranks": {
         "video": 2
@@ -4726,10 +4752,10 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "scores": {
-        "video": 1049
+        "video": 1048
       },
       "ranks": {
-        "video": 22
+        "video": 23
       },
       "releaseDate": "2026-05-30"
     },
@@ -4797,24 +4823,12 @@
       ]
     },
     {
-      "key": "kung-fu-santa-preview",
-      "name": "Kung Fu Santa Preview",
-      "org": "Kung Fu Santa",
-      "color": "#F44336",
-      "scores": {
-        "video": 1209
-      },
-      "ranks": {
-        "video": 1
-      }
-    },
-    {
       "key": "dreamina-seedance-2-5",
       "name": "Dreamina Seedance 2.5",
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "video": 1152
+        "video": 1151
       },
       "ranks": {
         "video": 7
@@ -4843,7 +4857,7 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "video": 1136
+        "video": 1135
       },
       "ranks": {
         "video": 14
@@ -4998,10 +5012,10 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "scores": {
-        "video": 1012
+        "video": 1011
       },
       "ranks": {
-        "video": 28
+        "video": 29
       },
       "releaseDate": "2026-02-04"
     },
@@ -5705,7 +5719,7 @@
         "chat": 2.7
       },
       "ranks": {
-        "chat": 74
+        "chat": 75
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
       "aliases": [
@@ -5763,10 +5777,10 @@
       "org": "Sapiens AI",
       "color": "#1521a9",
       "scores": {
-        "video": 1068
+        "video": 1067
       },
       "ranks": {
-        "video": 21
+        "video": 22
       },
       "releaseDate": "2026-08-22",
       "aliases": [
@@ -5783,7 +5797,7 @@
         "video": 1042
       },
       "ranks": {
-        "video": 24
+        "video": 25
       },
       "releaseDate": "2026-10-22",
       "aliases": [
@@ -5799,7 +5813,7 @@
         "video": 1000
       },
       "ranks": {
-        "video": 29
+        "video": 30
       },
       "releaseDate": "2026-02-04"
     },
@@ -6008,10 +6022,10 @@
       "org": "Fal",
       "color": "#FF6B35",
       "scores": {
-        "video": 1149
+        "video": 1148
       },
       "ranks": {
-        "video": 9
+        "video": 10
       },
       "releaseDate": "2026-08-26",
       "aliases": [
@@ -6025,7 +6039,7 @@
       "org": "HeyGen",
       "color": "#00C3FF",
       "scores": {
-        "video": 1147
+        "video": 1146
       },
       "ranks": {
         "video": 12
@@ -6041,10 +6055,10 @@
       "org": "Alibaba-ATH",
       "color": "#ff7018",
       "scores": {
-        "video": 1045
+        "video": 1044
       },
       "ranks": {
-        "video": 23
+        "video": 24
       },
       "releaseDate": "2026-06-22",
       "aliases": [
@@ -6061,7 +6075,7 @@
         "video": 1034
       },
       "ranks": {
-        "video": 25
+        "video": 26
       },
       "releaseDate": "2026-09-12",
       "aliases": [
@@ -6077,7 +6091,7 @@
         "video": 1029
       },
       "ranks": {
-        "video": 27
+        "video": 28
       },
       "releaseDate": "2026-04-07",
       "aliases": [
@@ -6372,10 +6386,10 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "video": 1031
+        "video": 1030
       },
       "ranks": {
-        "video": 26
+        "video": 27
       },
       "releaseDate": "2026-06-12",
       "aliases": [
@@ -6389,10 +6403,10 @@
       "org": "Vidu",
       "color": "#1fcfff",
       "scores": {
-        "video": 901
+        "video": 900
       },
       "ranks": {
-        "video": 38
+        "video": 39
       },
       "releaseDate": "2026-02-09",
       "aliases": [
@@ -6588,7 +6602,7 @@
       "org": "Video Rebirth",
       "color": "#000000",
       "scores": {
-        "video": 1155
+        "video": 1156
       },
       "ranks": {
         "video": 6
@@ -6601,7 +6615,7 @@
       "org": "Pika Art",
       "color": "#feedd1",
       "scores": {
-        "video": 1120
+        "video": 1119
       },
       "ranks": {
         "video": 19
@@ -6618,10 +6632,10 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "video": 951
+        "video": 950
       },
       "ranks": {
-        "video": 33
+        "video": 34
       },
       "releaseDate": "2026-01-30",
       "aliases": [
@@ -6634,10 +6648,10 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "video": 950
+        "video": 949
       },
       "ranks": {
-        "video": 34
+        "video": 35
       },
       "releaseDate": "2026-03-31",
       "aliases": [
@@ -6650,10 +6664,10 @@
       "org": "Lightricks",
       "color": "#000000",
       "scores": {
-        "video": 933
+        "video": 932
       },
       "ranks": {
-        "video": 35
+        "video": 36
       },
       "releaseDate": "2026-08-11",
       "aliases": [
@@ -6667,10 +6681,10 @@
       "org": "Lightricks",
       "color": "#000000",
       "scores": {
-        "video": 827
+        "video": 826
       },
       "ranks": {
-        "video": 40
+        "video": 41
       },
       "releaseDate": "2026-03-05",
       "aliases": [
@@ -6786,6 +6800,19 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
     {
+      "key": "gemma-4-12b",
+      "name": "Gemma 4 12B",
+      "org": "Google",
+      "color": "#34A853",
+      "scores": {
+        "chat": 3.4
+      },
+      "ranks": {
+        "chat": 74
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg"
+    },
+    {
       "key": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "org": "OpenAI",
@@ -6895,6 +6922,19 @@
       ]
     },
     {
+      "key": "pixverse-v7",
+      "name": "PixVerse V7",
+      "org": "PixVerse",
+      "color": "#000000",
+      "scores": {
+        "video": 1209
+      },
+      "ranks": {
+        "video": 1
+      },
+      "releaseDate": "2026-12-15"
+    },
+    {
       "key": "skyreels-v4",
       "name": "SkyReels V4",
       "org": "Skywork AI",
@@ -6913,10 +6953,10 @@
       "org": "PixVerse",
       "color": "#000000",
       "scores": {
-        "video": 974
+        "video": 973
       },
       "ranks": {
-        "video": 31
+        "video": 32
       },
       "releaseDate": "2026-03-23"
     },
@@ -6926,10 +6966,10 @@
       "org": "Lightricks",
       "color": "#000000",
       "scores": {
-        "video": 932
+        "video": 931
       },
       "ranks": {
-        "video": 36
+        "video": 37
       },
       "releaseDate": "2026-08-11",
       "aliases": [
@@ -6943,10 +6983,10 @@
       "org": "Vidu",
       "color": "#1fcfff",
       "scores": {
-        "video": 929
+        "video": 928
       },
       "ranks": {
-        "video": 37
+        "video": 38
       },
       "releaseDate": "2026-01-30",
       "aliases": [
@@ -6959,10 +6999,10 @@
       "org": "Lightricks",
       "color": "#000000",
       "scores": {
-        "video": 878
+        "video": 877
       },
       "ranks": {
-        "video": 39
+        "video": 40
       },
       "releaseDate": "2026-03-05",
       "aliases": [
@@ -7037,7 +7077,7 @@
         "chat": 1.7
       },
       "ranks": {
-        "chat": 76
+        "chat": 77
       },
       "logo": "https://artificialanalysis.ai/img/logos/liquidai.svg",
       "aliases": [
@@ -7182,7 +7222,7 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "scores": {
-        "video": 1142
+        "video": 1143
       },
       "ranks": {
         "video": 13
@@ -7266,12 +7306,25 @@
       "org": "Utopai Studios",
       "color": "#111111",
       "scores": {
-        "video": 1172
+        "video": 1171
       },
       "ranks": {
         "video": 3
       },
       "releaseDate": "2026-09-30"
+    },
+    {
+      "key": "flux-3-1",
+      "name": "FLUX 3.1",
+      "org": "Black Forest Labs",
+      "color": "#272727",
+      "scores": {
+        "video": 1095
+      },
+      "ranks": {
+        "video": 21
+      },
+      "releaseDate": "2026-12-09"
     },
     {
       "key": "glm-5-4",
@@ -7309,7 +7362,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "video": 1170
+        "video": 1169
       },
       "ranks": {
         "video": 4
@@ -7322,10 +7375,10 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "video": 963
+        "video": 962
       },
       "ranks": {
-        "video": 32
+        "video": 33
       },
       "releaseDate": "2026-01-30"
     },
@@ -7400,10 +7453,10 @@
       "org": "Sand.ai",
       "color": "#FFBC3E",
       "scores": {
-        "video": 1148
+        "video": 1149
       },
       "ranks": {
-        "video": 10
+        "video": 9
       },
       "releaseDate": "2026-11-24",
       "aliases": [
@@ -7429,36 +7482,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1797240055263
+      "updatedAt": 1797319204813
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1797240055263
+      "updatedAt": 1797319204813
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1797240055263
+      "updatedAt": 1797319204813
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1797240055263
+      "updatedAt": 1797319204813
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "arena_image": "err: http 403",
-    "arena_code": "err: http 403",
     "arena_video": "err: http 403",
+    "arena_code": "err: http 403",
+    "arena_image": "err: http 403",
     "arena_text": "err: http 403",
-    "openrouter": "ok (466)",
-    "aa_llm": "ok (140)",
+    "openrouter": "ok (470)",
+    "aa_llm": "ok (141)",
     "aa_code": "ok (27)",
     "aa_image": "ok (87)",
-    "aa_video": "ok (42)"
+    "aa_video": "ok (43)"
   },
-  "updatedAt": 1797240055263,
+  "updatedAt": 1797319204813,
   "errors": []
 }
