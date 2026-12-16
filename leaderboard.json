@@ -884,6 +884,23 @@
       }
     },
     {
+      "id": "deepseek-v4-1-flash-1214-max",
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "org": "DeepSeek",
+      "color": "#2243e6",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 40.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.3,
+        "completion": 1.2
+      }
+    },
+    {
       "id": "gpt-6-2-sol-low",
       "name": "GPT-6.2 Sol (Low)",
       "org": "OpenAI",
@@ -1166,26 +1183,6 @@
       }
     },
     {
-      "id": "deepseek-v4-1-flash-1017-max",
-      "name": "DeepSeek V4.1 Flash 1017 (Max)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 32.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 1.2
-      },
-      "alts": {
-        "code": 33.8
-      }
-    },
-    {
       "id": "beam-2-0-pre-rl-checkpoint",
       "name": "Beam 2.0 (Pre-RL Checkpoint)",
       "org": "Reflection",
@@ -1397,26 +1394,6 @@
       "pricing": {
         "prompt": 0.15,
         "completion": 0.6
-      }
-    },
-    {
-      "id": "deepseek-v4-1-flash-1017-high",
-      "name": "DeepSeek V4.1 Flash 1017 (High)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 28.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 1.2
-      },
-      "alts": {
-        "code": 33.8
       }
     },
     {
@@ -1907,26 +1884,6 @@
       },
       "alts": {
         "code": 12.6
-      }
-    },
-    {
-      "id": "deepseek-v4-1-flash-1017-non-reasoning",
-      "name": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 18.5
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 1.2
-      },
-      "alts": {
-        "code": 33.8
       }
     },
     {
@@ -2431,7 +2388,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 256000,
       "pricing": {
-        "prompt": 0.09,
+        "prompt": 0.08,
         "completion": 0.3
       }
     },
@@ -2772,6 +2729,19 @@
       }
     },
     {
+      "id": "claude-opus-5-max",
+      "name": "Claude Opus 5 (Max)",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "code": 49
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "releaseDate": "2026-07-24"
+    },
+    {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "org": "Alibaba",
@@ -2806,22 +2776,6 @@
       },
       "alts": {
         "chat": 34.6
-      }
-    },
-    {
-      "id": "deepseek-v4-1-flash-1017-max",
-      "name": "DeepSeek V4.1 Flash 1017 (Max)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "code": 33.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "releaseDate": "2026-10-17",
-      "alts": {
-        "chat": 32.4
       }
     },
     {
@@ -4588,22 +4542,19 @@
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg"
     },
     {
-      "key": "deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
+      "key": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
       "org": "DeepSeek",
       "color": "#2243e6",
       "scores": {
-        "chat": 32.4,
-        "code": 33.8
+        "chat": 40.6
       },
       "ranks": {
-        "chat": 24,
-        "code": 19
+        "chat": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "releaseDate": "2026-10-17",
       "aliases": [
-        "V4.1 Flash 1017"
+        "V4.1 Flash 1214"
       ]
     },
     {
@@ -5437,7 +5388,7 @@
         "code": 32.8
       },
       "ranks": {
-        "chat": 20,
+        "chat": 21,
         "code": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
@@ -5861,7 +5812,7 @@
         "chat": 32.7
       },
       "ranks": {
-        "chat": 23
+        "chat": 24
       },
       "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
       "aliases": [
@@ -6250,6 +6201,23 @@
       "aliases": [
         "GPT 6.2 Astra",
         "GPT6.2 Astra"
+      ]
+    },
+    {
+      "key": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "scores": {
+        "code": 49
+      },
+      "ranks": {
+        "code": 17
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "releaseDate": "2026-07-24",
+      "aliases": [
+        "Claude 5 Opus"
       ]
     },
     {
@@ -6737,7 +6705,7 @@
         "chat": 38
       },
       "ranks": {
-        "chat": 19
+        "chat": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/amazon.svg"
     },
@@ -6751,8 +6719,8 @@
         "code": 37.4
       },
       "ranks": {
-        "chat": 22,
-        "code": 18
+        "chat": 23,
+        "code": 19
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "releaseDate": "2026-11-03"
@@ -7168,7 +7136,7 @@
       },
       "ranks": {
         "chat": 15,
-        "code": 17
+        "code": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "releaseDate": "2026-11-16"
@@ -7239,7 +7207,7 @@
         "code": 25.8
       },
       "ranks": {
-        "chat": 21,
+        "chat": 22,
         "code": 21
       },
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
@@ -7391,7 +7359,7 @@
         "chat": 40.4
       },
       "ranks": {
-        "chat": 18
+        "chat": 19
       },
       "logo": "https://artificialanalysis.ai/img/logos/stepfun.svg"
     },
@@ -7482,36 +7450,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1797319204813
+      "updatedAt": 1797391706594
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1797319204813
+      "updatedAt": 1797391706594
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1797319204813
+      "updatedAt": 1797391706594
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1797319204813
+      "updatedAt": 1797391706594
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "arena_video": "err: http 403",
-    "arena_code": "err: http 403",
+    "openrouter": "ok (473)",
     "arena_image": "err: http 403",
+    "arena_video": "err: http 403",
     "arena_text": "err: http 403",
-    "openrouter": "ok (470)",
-    "aa_llm": "ok (141)",
+    "arena_code": "err: http 403",
+    "aa_llm": "ok (139)",
     "aa_code": "ok (27)",
     "aa_image": "ok (87)",
     "aa_video": "ok (43)"
   },
-  "updatedAt": 1797319204813,
+  "updatedAt": 1797391706594,
   "errors": []
 }
