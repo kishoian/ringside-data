@@ -778,7 +778,7 @@
     {
       "id": "glm-5-4-max",
       "name": "GLM-5.4 (Max)",
-      "org": "Z AI",
+      "org": "Z.ai",
       "color": "#1c7ff8",
       "votes": 0,
       "delta": 0,
@@ -1051,7 +1051,7 @@
     {
       "id": "glm-5-4-high",
       "name": "GLM-5.4 (High)",
-      "org": "Z AI",
+      "org": "Z.ai",
       "color": "#1c7ff8",
       "votes": 0,
       "delta": 0,
@@ -1235,7 +1235,7 @@
     {
       "id": "glm-5-4-low",
       "name": "GLM-5.4 (Low)",
-      "org": "Z AI",
+      "org": "Z.ai",
       "color": "#1c7ff8",
       "votes": 0,
       "delta": 0,
@@ -1449,7 +1449,7 @@
     {
       "id": "glm-5-3-flash-max",
       "name": "GLM-5.3-Flash (Max)",
-      "org": "Z AI",
+      "org": "Z.ai",
       "color": "#1c7ff8",
       "votes": 0,
       "delta": 0,
@@ -3279,18 +3279,6 @@
         "image": 1056
       },
       "releaseDate": "2026-10-09"
-    },
-    {
-      "id": "grok-imagine-image-quality",
-      "name": "grok-imagine-image-quality",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 1050
-      },
-      "releaseDate": "2026-05-06"
     },
     {
       "id": "qwen-image-2-1",
@@ -6142,7 +6130,7 @@
     {
       "key": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
-      "org": "Z AI",
+      "org": "Z.ai",
       "color": "#1c7ff8",
       "scores": {
         "chat": 27.7
@@ -7297,7 +7285,7 @@
     {
       "key": "glm-5-4",
       "name": "GLM-5.4",
-      "org": "Z AI",
+      "org": "Z.ai",
       "color": "#1c7ff8",
       "scores": {
         "chat": 41.7
@@ -7450,36 +7438,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1797433475571
+      "updatedAt": 1797461622242
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1797433475571
+      "updatedAt": 1797461622242
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1797433475571
+      "updatedAt": 1797461622242
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1797433475571
+      "updatedAt": 1797461622242
     }
   },
   "schemaVersion": 2,
   "sources": {
     "openrouter": "ok (473)",
-    "arena_video": "err: http 403",
-    "arena_code": "err: http 403",
     "arena_text": "err: http 403",
+    "arena_code": "err: http 403",
     "arena_image": "err: http 403",
+    "arena_video": "err: http 403",
     "aa_llm": "ok (139)",
     "aa_code": "ok (27)",
-    "aa_image": "ok (87)",
+    "aa_image": "ok (86)",
     "aa_video": "ok (43)"
   },
-  "updatedAt": 1797433475571,
+  "updatedAt": 1797461622242,
   "errors": []
 }
