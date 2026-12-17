@@ -958,6 +958,23 @@
       }
     },
     {
+      "id": "mistral-5-flash-max",
+      "name": "Mistral 5 Flash (Max)",
+      "org": "Mistral",
+      "color": "#f32e02",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 40.4
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.21,
+        "completion": 0.6
+      }
+    },
+    {
       "id": "minimax-m4-high",
       "name": "MiniMax-M4 (High)",
       "org": "MiniMax",
@@ -1063,6 +1080,23 @@
       "pricing": {
         "prompt": 1.4,
         "completion": 4.4
+      }
+    },
+    {
+      "id": "mistral-5-nano-max",
+      "name": "Mistral 5 Nano (Max)",
+      "org": "Mistral",
+      "color": "#f32e02",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 35.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.105,
+        "completion": 0.3
       }
     },
     {
@@ -1515,9 +1549,6 @@
       "pricing": {
         "prompt": 0.7,
         "completion": 2.1
-      },
-      "alts": {
-        "code": 24.7
       }
     },
     {
@@ -1710,9 +1741,6 @@
       "pricing": {
         "prompt": 0.7,
         "completion": 2.1
-      },
-      "alts": {
-        "code": 24.7
       }
     },
     {
@@ -2758,6 +2786,19 @@
       }
     },
     {
+      "id": "gpt-6-sol-max",
+      "name": "GPT-6 Sol (Max)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "code": 43.9
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "releaseDate": "2026-09-22"
+    },
+    {
       "id": "tencent-hy4",
       "name": "Tencent Hy4",
       "org": "Tencent",
@@ -2808,22 +2849,6 @@
       "releaseDate": "2026-09-21",
       "alts": {
         "chat": 35.4
-      }
-    },
-    {
-      "id": "mistral-large-4-high",
-      "name": "Mistral Large 4 (High)",
-      "org": "Mistral",
-      "color": "#f32e02",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "code": 24.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "releaseDate": "2026-10-29",
-      "alts": {
-        "chat": 26.1
       }
     },
     {
@@ -4524,7 +4549,7 @@
         "chat": 11.8
       },
       "ranks": {
-        "chat": 55
+        "chat": 57
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg"
     },
@@ -4537,7 +4562,7 @@
         "chat": 1.8
       },
       "ranks": {
-        "chat": 76
+        "chat": 78
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg"
     },
@@ -4595,7 +4620,7 @@
         "chat": 31.3
       },
       "ranks": {
-        "chat": 26
+        "chat": 28
       },
       "logo": "https://artificialanalysis.ai/img/logos/baidu.svg"
     },
@@ -4608,7 +4633,7 @@
         "chat": 13.8
       },
       "ranks": {
-        "chat": 52
+        "chat": 54
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg"
     },
@@ -4634,7 +4659,7 @@
         "chat": 19
       },
       "ranks": {
-        "chat": 46
+        "chat": 48
       },
       "logo": "https://artificialanalysis.ai/img/logos/china-mobile.png",
       "aliases": [
@@ -4651,7 +4676,7 @@
         "chat": 5.5
       },
       "ranks": {
-        "chat": 66
+        "chat": 68
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
       "aliases": [
@@ -4720,7 +4745,7 @@
         "code": 0
       },
       "ranks": {
-        "chat": 54,
+        "chat": 56,
         "code": 27
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
@@ -4735,7 +4760,7 @@
         "chat": 11.7
       },
       "ranks": {
-        "chat": 56
+        "chat": 58
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
@@ -4840,7 +4865,7 @@
         "chat": 30.3
       },
       "ranks": {
-        "chat": 28
+        "chat": 30
       },
       "logo": "https://artificialanalysis.ai/img/logos/sii.png"
     },
@@ -4853,7 +4878,7 @@
         "chat": 23.1
       },
       "ranks": {
-        "chat": 43
+        "chat": 45
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
       "aliases": [
@@ -4870,7 +4895,7 @@
         "code": 1.5
       },
       "ranks": {
-        "chat": 47,
+        "chat": 49,
         "code": 26
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
@@ -4979,7 +5004,7 @@
         "chat": 24.1
       },
       "ranks": {
-        "chat": 40
+        "chat": 42
       },
       "logo": "https://artificialanalysis.ai/img/logos/sapiens.svg"
     },
@@ -5082,7 +5107,7 @@
         "chat": 29.1
       },
       "ranks": {
-        "chat": 30
+        "chat": 32
       },
       "logo": "https://artificialanalysis.ai/img/logos/minimax.svg"
     },
@@ -5095,7 +5120,7 @@
         "chat": 28.5
       },
       "ranks": {
-        "chat": 31
+        "chat": 33
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg"
     },
@@ -5108,7 +5133,7 @@
         "chat": 10.9
       },
       "ranks": {
-        "chat": 57
+        "chat": 59
       },
       "logo": "https://artificialanalysis.ai/img/logos/openbmb.svg",
       "aliases": [
@@ -5125,7 +5150,7 @@
         "chat": 4.6
       },
       "ranks": {
-        "chat": 68
+        "chat": 70
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "aliases": [
@@ -5286,7 +5311,7 @@
         "chat": 24.3
       },
       "ranks": {
-        "chat": 39
+        "chat": 41
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "aliases": [
@@ -5388,8 +5413,8 @@
         "code": 32.8
       },
       "ranks": {
-        "chat": 21,
-        "code": 20
+        "chat": 22,
+        "code": 21
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-10-07",
@@ -5495,6 +5520,23 @@
       ]
     },
     {
+      "key": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "org": "Mistral",
+      "color": "#f32e02",
+      "scores": {
+        "chat": 40.4
+      },
+      "ranks": {
+        "chat": 20
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
+      "aliases": [
+        "Mistral Flash 5",
+        "5 Flash"
+      ]
+    },
+    {
       "key": "inkling-2-small",
       "name": "Inkling 2 Small",
       "org": "Thinking Machines",
@@ -5504,7 +5546,7 @@
         "code": 13.1
       },
       "ranks": {
-        "chat": 27,
+        "chat": 29,
         "code": 23
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
@@ -5522,7 +5564,7 @@
         "chat": 26.8
       },
       "ranks": {
-        "chat": 34
+        "chat": 36
       },
       "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg"
     },
@@ -5532,15 +5574,12 @@
       "org": "Mistral",
       "color": "#f32e02",
       "scores": {
-        "chat": 26.1,
-        "code": 24.7
+        "chat": 26.1
       },
       "ranks": {
-        "chat": 35,
-        "code": 22
+        "chat": 37
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "releaseDate": "2026-10-29",
       "aliases": [
         "Mistral 4 Large",
         "Large 4"
@@ -5555,7 +5594,7 @@
         "chat": 24.9
       },
       "ranks": {
-        "chat": 36
+        "chat": 38
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg"
     },
@@ -5568,7 +5607,7 @@
         "chat": 23.1
       },
       "ranks": {
-        "chat": 42
+        "chat": 44
       },
       "logo": "https://artificialanalysis.ai/img/logos/multiversecomputing.svg"
     },
@@ -5581,7 +5620,7 @@
         "chat": 20.4
       },
       "ranks": {
-        "chat": 44
+        "chat": 46
       },
       "logo": "https://artificialanalysis.ai/img/logos/nanbeige.png",
       "aliases": [
@@ -5598,7 +5637,7 @@
         "chat": 10.6
       },
       "ranks": {
-        "chat": 59
+        "chat": 61
       },
       "logo": "https://artificialanalysis.ai/img/logos/korea-telecom.png"
     },
@@ -5611,7 +5650,7 @@
         "chat": 8
       },
       "ranks": {
-        "chat": 61
+        "chat": 63
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
       "aliases": [
@@ -5627,7 +5666,7 @@
         "chat": 4.3
       },
       "ranks": {
-        "chat": 70
+        "chat": 72
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "aliases": [
@@ -5644,7 +5683,7 @@
         "chat": 4
       },
       "ranks": {
-        "chat": 71
+        "chat": 73
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
@@ -5657,7 +5696,7 @@
         "chat": 3.4
       },
       "ranks": {
-        "chat": 73
+        "chat": 75
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg"
     },
@@ -5670,7 +5709,7 @@
         "chat": 2.7
       },
       "ranks": {
-        "chat": 75
+        "chat": 77
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
       "aliases": [
@@ -5804,6 +5843,23 @@
       ]
     },
     {
+      "key": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "org": "Mistral",
+      "color": "#f32e02",
+      "scores": {
+        "chat": 35.6
+      },
+      "ranks": {
+        "chat": 23
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
+      "aliases": [
+        "Mistral Nano 5",
+        "5 Nano"
+      ]
+    },
+    {
       "key": "ling-3-2-flash",
       "name": "Ling 3.2 Flash",
       "org": "InclusionAI",
@@ -5812,7 +5868,7 @@
         "chat": 32.7
       },
       "ranks": {
-        "chat": 24
+        "chat": 26
       },
       "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
       "aliases": [
@@ -5828,7 +5884,7 @@
         "chat": 24.5
       },
       "ranks": {
-        "chat": 38
+        "chat": 40
       },
       "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
       "aliases": [
@@ -5844,7 +5900,7 @@
         "chat": 20.1
       },
       "ranks": {
-        "chat": 45
+        "chat": 47
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "aliases": [
@@ -5860,7 +5916,7 @@
         "chat": 14.9
       },
       "ranks": {
-        "chat": 49
+        "chat": 51
       },
       "logo": "https://artificialanalysis.ai/img/logos/nanbeige.png",
       "aliases": [
@@ -5877,7 +5933,7 @@
         "chat": 13.9
       },
       "ranks": {
-        "chat": 51
+        "chat": 53
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
       "aliases": [
@@ -6135,7 +6191,7 @@
         "chat": 29.9
       },
       "ranks": {
-        "chat": 29
+        "chat": 31
       },
       "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg"
     },
@@ -6148,7 +6204,7 @@
         "chat": 27.7
       },
       "ranks": {
-        "chat": 33
+        "chat": 35
       },
       "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
       "aliases": [
@@ -6165,7 +6221,7 @@
         "chat": 24.7
       },
       "ranks": {
-        "chat": 37
+        "chat": 39
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg"
     },
@@ -6178,7 +6234,7 @@
         "chat": 10.6
       },
       "ranks": {
-        "chat": 58
+        "chat": 60
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
       "aliases": [
@@ -6390,7 +6446,7 @@
         "chat": 23.4
       },
       "ranks": {
-        "chat": 41
+        "chat": 43
       },
       "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
       "aliases": [
@@ -6407,7 +6463,7 @@
         "chat": 7.6
       },
       "ranks": {
-        "chat": 62
+        "chat": 64
       },
       "logo": "https://artificialanalysis.ai/img/logos/lg.png"
     },
@@ -6420,7 +6476,7 @@
         "chat": 6.3
       },
       "ranks": {
-        "chat": 63
+        "chat": 65
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg"
     },
@@ -6433,7 +6489,7 @@
         "chat": 3.8
       },
       "ranks": {
-        "chat": 72
+        "chat": 74
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "aliases": [
@@ -6721,7 +6777,7 @@
         "chat": 38
       },
       "ranks": {
-        "chat": 20
+        "chat": 21
       },
       "logo": "https://artificialanalysis.ai/img/logos/amazon.svg"
     },
@@ -6735,8 +6791,8 @@
         "code": 37.4
       },
       "ranks": {
-        "chat": 23,
-        "code": 19
+        "chat": 25,
+        "code": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "releaseDate": "2026-11-03"
@@ -6750,7 +6806,7 @@
         "chat": 14.2
       },
       "ranks": {
-        "chat": 50
+        "chat": 52
       },
       "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
       "aliases": [
@@ -6766,7 +6822,7 @@
         "chat": 4.8
       },
       "ranks": {
-        "chat": 67
+        "chat": 69
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
@@ -6779,7 +6835,7 @@
         "chat": 4.4
       },
       "ranks": {
-        "chat": 69
+        "chat": 71
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
@@ -6792,7 +6848,7 @@
         "chat": 3.4
       },
       "ranks": {
-        "chat": 74
+        "chat": 76
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
@@ -7017,7 +7073,7 @@
         "code": 12.6
       },
       "ranks": {
-        "chat": 32,
+        "chat": 34,
         "code": 24
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
@@ -7035,7 +7091,7 @@
         "chat": 13.7
       },
       "ranks": {
-        "chat": 53
+        "chat": 55
       },
       "logo": "https://artificialanalysis.ai/img/logos/apodex.svg"
     },
@@ -7048,7 +7104,7 @@
         "chat": 6.2
       },
       "ranks": {
-        "chat": 64
+        "chat": 66
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg"
     },
@@ -7061,7 +7117,7 @@
         "chat": 1.7
       },
       "ranks": {
-        "chat": 77
+        "chat": 79
       },
       "logo": "https://artificialanalysis.ai/img/logos/liquidai.svg",
       "aliases": [
@@ -7166,12 +7222,29 @@
         "chat": 6
       },
       "ranks": {
-        "chat": 65
+        "chat": 67
       },
       "logo": "https://artificialanalysis.ai/img/logos/liquidai.svg",
       "aliases": [
         "LFM3 1.7B",
         "LFM31.7B"
+      ]
+    },
+    {
+      "key": "gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "scores": {
+        "code": 43.9
+      },
+      "ranks": {
+        "code": 19
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "releaseDate": "2026-09-22",
+      "aliases": [
+        "GPT 6 Sol"
       ]
     },
     {
@@ -7223,8 +7296,8 @@
         "code": 25.8
       },
       "ranks": {
-        "chat": 22,
-        "code": 21
+        "chat": 24,
+        "code": 22
       },
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
       "releaseDate": "2026-09-21"
@@ -7238,7 +7311,7 @@
         "chat": 31.4
       },
       "ranks": {
-        "chat": 25
+        "chat": 27
       },
       "logo": "https://artificialanalysis.ai/img/logos/reflection.svg"
     },
@@ -7252,7 +7325,7 @@
         "code": 3
       },
       "ranks": {
-        "chat": 48,
+        "chat": 50,
         "code": 25
       },
       "logo": "https://artificialanalysis.ai/img/logos/reflection.svg",
@@ -7388,7 +7461,7 @@
         "chat": 9
       },
       "ranks": {
-        "chat": 60
+        "chat": 62
       },
       "logo": "https://artificialanalysis.ai/img/logos/sktelecom.svg"
     },
@@ -7466,36 +7539,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1797526988520
+      "updatedAt": 1797544026230
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1797526988520
+      "updatedAt": 1797544026230
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1797526988520
+      "updatedAt": 1797544026230
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1797526988520
+      "updatedAt": 1797544026230
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "arena_text": "err: http 403",
-    "arena_image": "err: http 403",
-    "arena_video": "err: http 403",
     "openrouter": "ok (473)",
+    "arena_image": "err: http 403",
+    "arena_text": "err: http 403",
     "arena_code": "err: http 403",
-    "aa_llm": "ok (139)",
+    "arena_video": "err: http 403",
+    "aa_llm": "ok (141)",
     "aa_code": "ok (27)",
     "aa_image": "ok (86)",
     "aa_video": "ok (44)"
   },
-  "updatedAt": 1797526988520,
+  "updatedAt": 1797544026230,
   "errors": []
 }
