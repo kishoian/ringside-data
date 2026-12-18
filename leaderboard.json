@@ -6,9 +6,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.2,
       "scores": {
-        "chat": 64.8
+        "chat": 61.6
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -26,89 +26,15 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.5,
       "scores": {
-        "chat": 64
+        "chat": 61.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
       "pricing": {
         "prompt": 8,
         "completion": 40
-      }
-    },
-    {
-      "id": "gpt-6-3-astra-persistent",
-      "name": "GPT-6.3 Astra (Persistent)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 63
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 8,
-        "completion": 40
-      }
-    },
-    {
-      "id": "gpt-6-3-astra-xhigh",
-      "name": "GPT-6.3 Astra (Xhigh)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 62.2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 8,
-        "completion": 40
-      }
-    },
-    {
-      "id": "claude-fable-5-2-xhigh-default-fallback",
-      "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
-      "org": "Anthropic",
-      "color": "#cc785c",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 62.2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 8,
-        "completion": 40
-      },
-      "alts": {
-        "code": 59.6
-      }
-    },
-    {
-      "id": "claude-fable-5-2-high-default-fallback",
-      "name": "Claude Fable 5.2 (High, Default Fallback)",
-      "org": "Anthropic",
-      "color": "#cc785c",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 61.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 8,
-        "completion": 40
-      },
-      "alts": {
-        "code": 59.6
       }
     },
     {
@@ -117,9 +43,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.4,
       "scores": {
-        "chat": 61.5
+        "chat": 59.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -132,14 +58,34 @@
       }
     },
     {
-      "id": "gpt-6-3-astra-high",
-      "name": "GPT-6.3 Astra (High)",
+      "id": "claude-fable-5-2-xhigh-default-fallback",
+      "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "votes": 0,
+      "delta": -3.2,
+      "scores": {
+        "chat": 59
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 8,
+        "completion": 40
+      },
+      "alts": {
+        "code": 59.6
+      }
+    },
+    {
+      "id": "gpt-6-3-astra-xhigh",
+      "name": "GPT-6.3 Astra (Xhigh)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.3,
       "scores": {
-        "chat": 61.1
+        "chat": 58.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -149,23 +95,40 @@
       }
     },
     {
-      "id": "gemini-4-carbon-high",
-      "name": "Gemini 4 Carbon (High)",
-      "org": "Google",
-      "color": "#34A853",
+      "id": "claude-fable-5-2-high-default-fallback",
+      "name": "Claude Fable 5.2 (High, Default Fallback)",
+      "org": "Anthropic",
+      "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.8,
       "scores": {
-        "chat": 60.1
+        "chat": 58.1
       },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 4,
-        "completion": 20
+        "prompt": 8,
+        "completion": 40
       },
       "alts": {
-        "code": 65.2
+        "code": 59.6
+      }
+    },
+    {
+      "id": "gpt-6-3-astra-high",
+      "name": "GPT-6.3 Astra (High)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": -3.5,
+      "scores": {
+        "chat": 57.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 8,
+        "completion": 40
       }
     },
     {
@@ -174,9 +137,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -3,
       "scores": {
-        "chat": 59.8
+        "chat": 56.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -194,9 +157,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -4,
       "scores": {
-        "chat": 59.1
+        "chat": 55.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -209,14 +172,14 @@
       }
     },
     {
-      "id": "gemini-4-carbon-medium",
-      "name": "Gemini 4 Carbon (Medium)",
+      "id": "gemini-4-carbon-high",
+      "name": "Gemini 4 Carbon (High)",
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -5,
       "scores": {
-        "chat": 58.4
+        "chat": 55.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -229,34 +192,14 @@
       }
     },
     {
-      "id": "claude-opus-5-5-xhigh-default-fallback",
-      "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
-      "org": "Anthropic",
-      "color": "#cc785c",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 57.5
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 4,
-        "completion": 20
-      },
-      "alts": {
-        "code": 59.6
-      }
-    },
-    {
       "id": "gpt-6-2-sol-max",
       "name": "GPT-6.2 Sol (Max)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.5,
       "scores": {
-        "chat": 57.3
+        "chat": 53.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -274,9 +217,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.5,
       "scores": {
-        "chat": 57.2
+        "chat": 53.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -286,14 +229,34 @@
       }
     },
     {
+      "id": "claude-opus-5-5-xhigh-default-fallback",
+      "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "votes": 0,
+      "delta": -3.9,
+      "scores": {
+        "chat": 53.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 4,
+        "completion": 20
+      },
+      "alts": {
+        "code": 59.6
+      }
+    },
+    {
       "id": "claude-fable-5-2-medium-default-fallback",
       "name": "Claude Fable 5.2 (Medium, Default Fallback)",
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.8,
       "scores": {
-        "chat": 56.3
+        "chat": 53.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -306,63 +269,23 @@
       }
     },
     {
-      "id": "gpt-6-2-sol-xhigh",
-      "name": "GPT-6.2 Sol (Xhigh)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 55.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 10
-      },
-      "alts": {
-        "code": 60.1
-      }
-    },
-    {
-      "id": "gemini-4-neon-medium",
-      "name": "Gemini 4 Neon (Medium)",
+      "id": "gemini-4-carbon-medium",
+      "name": "Gemini 4 Carbon (Medium)",
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -5,
       "scores": {
-        "chat": 54.9
+        "chat": 53.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 3,
-        "completion": 15
+        "prompt": 4,
+        "completion": 20
       },
       "alts": {
-        "code": 63.6
-      }
-    },
-    {
-      "id": "gpt-6-2-sol-high",
-      "name": "GPT-6.2 Sol (High)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 54.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 10
-      },
-      "alts": {
-        "code": 60.1
+        "code": 65.2
       }
     },
     {
@@ -371,9 +294,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.7,
       "scores": {
-        "chat": 54.7
+        "chat": 52
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -386,14 +309,94 @@
       }
     },
     {
+      "id": "gpt-6-2-sol-xhigh",
+      "name": "GPT-6.2 Sol (Xhigh)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": -3.8,
+      "scores": {
+        "chat": 51.8
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 10
+      },
+      "alts": {
+        "code": 60.1
+      }
+    },
+    {
+      "id": "gpt-6-2-sol-high",
+      "name": "GPT-6.2 Sol (High)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": -3.7,
+      "scores": {
+        "chat": 51.1
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 10
+      },
+      "alts": {
+        "code": 60.1
+      }
+    },
+    {
+      "id": "claude-fable-5-2-low-default-fallback",
+      "name": "Claude Fable 5.2 (Low, Default Fallback)",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "votes": 0,
+      "delta": -3.3,
+      "scores": {
+        "chat": 50.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 8,
+        "completion": 40
+      },
+      "alts": {
+        "code": 59.6
+      }
+    },
+    {
+      "id": "gemini-4-neon-medium",
+      "name": "Gemini 4 Neon (Medium)",
+      "org": "Google",
+      "color": "#34A853",
+      "votes": 0,
+      "delta": -4.4,
+      "scores": {
+        "chat": 50.5
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 3,
+        "completion": 15
+      },
+      "alts": {
+        "code": 63.6
+      }
+    },
+    {
       "id": "gemini-4-carbon-low",
       "name": "Gemini 4 Carbon (Low)",
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -4,
       "scores": {
-        "chat": 54.2
+        "chat": 50.2
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -411,9 +414,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.2,
       "scores": {
-        "chat": 54.1
+        "chat": 49.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -426,34 +429,14 @@
       }
     },
     {
-      "id": "claude-fable-5-2-low-default-fallback",
-      "name": "Claude Fable 5.2 (Low, Default Fallback)",
-      "org": "Anthropic",
-      "color": "#cc785c",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 53.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 8,
-        "completion": 40
-      },
-      "alts": {
-        "code": 59.6
-      }
-    },
-    {
       "id": "gpt-6-2-sol-medium",
       "name": "GPT-6.2 Sol (Medium)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.5,
       "scores": {
-        "chat": 52.4
+        "chat": 47.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -471,9 +454,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.2,
       "scores": {
-        "chat": 51.8
+        "chat": 47.6
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -491,9 +474,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.4,
       "scores": {
-        "chat": 51.4
+        "chat": 47
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -511,9 +494,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.2,
       "scores": {
-        "chat": 51
+        "chat": 46.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -526,21 +509,17 @@
       }
     },
     {
-      "id": "gemini-4-argon-high",
-      "name": "Gemini 4 Argon (High)",
-      "org": "Google",
-      "color": "#34A853",
+      "id": "muse-wonder-full-max",
+      "name": "Muse Wonder Full (Max)",
+      "org": "Meta",
+      "color": "#0089f4",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.4,
       "scores": {
-        "chat": 50.5
+        "chat": 46.5
       },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "context": 1000000,
-      "pricing": {
-        "prompt": 4,
-        "completion": 20
-      },
       "alts": {
         "code": 57.1
       }
@@ -551,9 +530,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.5,
       "scores": {
-        "chat": 49.9
+        "chat": 46.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -566,30 +545,14 @@
       }
     },
     {
-      "id": "muse-wonder-full-max",
-      "name": "Muse Wonder Full (Max)",
-      "org": "Meta",
-      "color": "#0089f4",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 49.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
-      "context": 1000000,
-      "alts": {
-        "code": 57.1
-      }
-    },
-    {
       "id": "claude-opus-5-5-medium-default-fallback",
       "name": "Claude Opus 5.5 (Medium, Default Fallback)",
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.6,
       "scores": {
-        "chat": 48.3
+        "chat": 44.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -602,51 +565,14 @@
       }
     },
     {
-      "id": "gemini-4-argon-medium",
-      "name": "Gemini 4 Argon (Medium)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 47.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 4,
-        "completion": 20
-      },
-      "alts": {
-        "code": 57.1
-      }
-    },
-    {
-      "id": "minimax-m4-max",
-      "name": "MiniMax-M4 (Max)",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 46.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.8,
-        "completion": 3.1
-      }
-    },
-    {
       "id": "kimi-k3-1-pro",
       "name": "Kimi K3.1 Pro",
       "org": "Kimi",
       "color": "#047AFE",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.5,
       "scores": {
-        "chat": 46.6
+        "chat": 43.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
       "context": 1000000,
@@ -659,14 +585,31 @@
       }
     },
     {
+      "id": "minimax-m4-max",
+      "name": "MiniMax-M4 (Max)",
+      "org": "MiniMax",
+      "color": "#EB3568",
+      "votes": 0,
+      "delta": -4,
+      "scores": {
+        "chat": 42.7
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.8,
+        "completion": 3.1
+      }
+    },
+    {
       "id": "gpt-6-1-terra-xhigh",
       "name": "GPT-6.1 Terra (Xhigh)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.2,
       "scores": {
-        "chat": 45.3
+        "chat": 41.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -679,34 +622,14 @@
       }
     },
     {
-      "id": "gemini-4-neon-low",
-      "name": "Gemini 4 Neon (Low)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 44.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 3,
-        "completion": 15
-      },
-      "alts": {
-        "code": 63.6
-      }
-    },
-    {
       "id": "muse-wonder-max",
       "name": "Muse Wonder (Max)",
       "org": "Meta",
       "color": "#0089f4",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.8,
       "scores": {
-        "chat": 43.7
+        "chat": 39.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "context": 1048576,
@@ -719,31 +642,14 @@
       }
     },
     {
-      "id": "gpt-6-3-astra-low",
-      "name": "GPT-6.3 Astra (Low)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 43.2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 8,
-        "completion": 40
-      }
-    },
-    {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.6,
       "scores": {
-        "chat": 42.8
+        "chat": 39.2
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "context": 983616,
@@ -756,14 +662,51 @@
       }
     },
     {
+      "id": "gemini-4-neon-low",
+      "name": "Gemini 4 Neon (Low)",
+      "org": "Google",
+      "color": "#34A853",
+      "votes": 0,
+      "delta": -5.3,
+      "scores": {
+        "chat": 38.8
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 3,
+        "completion": 15
+      },
+      "alts": {
+        "code": 63.6
+      }
+    },
+    {
+      "id": "gpt-6-3-astra-low",
+      "name": "GPT-6.3 Astra (Low)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": -4.6,
+      "scores": {
+        "chat": 38.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 8,
+        "completion": 40
+      }
+    },
+    {
       "id": "gpt-6-1-terra-high",
       "name": "GPT-6.1 Terra (High)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.6,
       "scores": {
-        "chat": 42.5
+        "chat": 37.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -776,48 +719,14 @@
       }
     },
     {
-      "id": "glm-5-4-max",
-      "name": "GLM-5.4 (Max)",
-      "org": "Z.ai",
-      "color": "#1c7ff8",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 41.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1.4,
-        "completion": 4.4
-      }
-    },
-    {
-      "id": "minimax-m4-xhigh",
-      "name": "MiniMax-M4 (Xhigh)",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 41.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.8,
-        "completion": 3.1
-      }
-    },
-    {
       "id": "claude-sonnet-5-5-high-default-fallback",
       "name": "Claude Sonnet 5.5 (High, Default Fallback)",
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.8,
       "scores": {
-        "chat": 41.5
+        "chat": 37.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -830,68 +739,14 @@
       }
     },
     {
-      "id": "minimax-m4-medium",
-      "name": "MiniMax-M4 (Medium)",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 41.3
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.8,
-        "completion": 3.1
-      }
-    },
-    {
-      "id": "gemini-4-hydrogen-medium",
-      "name": "Gemini 4 Hydrogen (Medium)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 41.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1.5,
-        "completion": 7.5
-      },
-      "alts": {
-        "code": 53.5
-      }
-    },
-    {
-      "id": "muse-ember-1-1-max",
-      "name": "Muse Ember 1.1 (Max)",
-      "org": "Meta",
-      "color": "#0089f4",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 40.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
-      "context": 1048576,
-      "pricing": {
-        "prompt": 0.07,
-        "completion": 0.35
-      }
-    },
-    {
       "id": "deepseek-v4-1-flash-1214-max",
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
       "org": "DeepSeek",
       "color": "#2243e6",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.9,
       "scores": {
-        "chat": 40.6
+        "chat": 37.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
       "context": 1000000,
@@ -901,23 +756,88 @@
       }
     },
     {
-      "id": "gpt-6-2-sol-low",
-      "name": "GPT-6.2 Sol (Low)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
+      "id": "glm-5-4-max",
+      "name": "GLM-5.4 (Max)",
+      "org": "Z.ai",
+      "color": "#1c7ff8",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.5,
       "scores": {
-        "chat": 40.6
+        "chat": 37.2
       },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 2,
-        "completion": 10
+        "prompt": 1.4,
+        "completion": 4.4
+      }
+    },
+    {
+      "id": "muse-ember-1-1-max",
+      "name": "Muse Ember 1.1 (Max)",
+      "org": "Meta",
+      "color": "#0089f4",
+      "votes": 0,
+      "delta": -3.7,
+      "scores": {
+        "chat": 37.1
       },
-      "alts": {
-        "code": 60.1
+      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
+      "context": 1048576,
+      "pricing": {
+        "prompt": 0.07,
+        "completion": 0.35
+      }
+    },
+    {
+      "id": "minimax-m4-low",
+      "name": "MiniMax-M4 (Low)",
+      "org": "MiniMax",
+      "color": "#EB3568",
+      "votes": 0,
+      "delta": -3.3,
+      "scores": {
+        "chat": 36.9
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.8,
+        "completion": 3.1
+      }
+    },
+    {
+      "id": "mistral-5-flash-max",
+      "name": "Mistral 5 Flash (Max)",
+      "org": "Mistral",
+      "color": "#f32e02",
+      "votes": 0,
+      "delta": -3.7,
+      "scores": {
+        "chat": 36.7
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.21,
+        "completion": 0.6
+      }
+    },
+    {
+      "id": "step-5",
+      "name": "Step 5",
+      "org": "StepFun",
+      "color": "#00F5E7",
+      "votes": 0,
+      "delta": -3.9,
+      "scores": {
+        "chat": 36.5
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/stepfun.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1,
+        "completion": 2.7
       }
     },
     {
@@ -926,9 +846,9 @@
       "org": "Meta",
       "color": "#0089f4",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.4,
       "scores": {
-        "chat": 40.5
+        "chat": 36.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "context": 1048576,
@@ -941,92 +861,57 @@
       }
     },
     {
-      "id": "step-5",
-      "name": "Step 5",
-      "org": "StepFun",
-      "color": "#00F5E7",
+      "id": "gemini-4-hydrogen-medium",
+      "name": "Gemini 4 Hydrogen (Medium)",
+      "org": "Google",
+      "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": -5.1,
       "scores": {
-        "chat": 40.4
+        "chat": 36
       },
-      "logo": "https://artificialanalysis.ai/img/logos/stepfun.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 1,
-        "completion": 2.7
+        "prompt": 1.5,
+        "completion": 7.5
+      },
+      "alts": {
+        "code": 53.5
       }
     },
     {
-      "id": "mistral-5-flash-max",
-      "name": "Mistral 5 Flash (Max)",
-      "org": "Mistral",
-      "color": "#f32e02",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 40.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.21,
-        "completion": 0.6
-      }
-    },
-    {
-      "id": "minimax-m4-high",
-      "name": "MiniMax-M4 (High)",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 40.2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.8,
-        "completion": 3.1
-      }
-    },
-    {
-      "id": "minimax-m4-low",
-      "name": "MiniMax-M4 (Low)",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 40.2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.8,
-        "completion": 3.1
-      }
-    },
-    {
-      "id": "gpt-6-1-terra-medium",
-      "name": "GPT-6.1 Terra (Medium)",
+      "id": "gpt-6-2-sol-low",
+      "name": "GPT-6.2 Sol (Low)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.7,
       "scores": {
-        "chat": 38.1
+        "chat": 35.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 1,
-        "completion": 5
+        "prompt": 2,
+        "completion": 10
       },
       "alts": {
-        "code": 55.6
+        "code": 60.1
       }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-high",
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
+      "org": "DeepSeek",
+      "color": "#2243e6",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 35.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
+      "context": 1000000
     },
     {
       "id": "amazon-ergo",
@@ -1034,9 +919,9 @@
       "org": "Amazon",
       "color": "#FF9900",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.2,
       "scores": {
-        "chat": 38
+        "chat": 34.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/amazon.svg",
       "context": 1048576,
@@ -1051,9 +936,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.4,
       "scores": {
-        "chat": 36.5
+        "chat": 34.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -1066,20 +951,63 @@
       }
     },
     {
-      "id": "glm-5-4-high",
-      "name": "GLM-5.4 (High)",
-      "org": "Z.ai",
-      "color": "#1c7ff8",
+      "id": "grok-4-7-xhigh",
+      "name": "Grok 4.7 (Xhigh)",
+      "org": "SpaceXAI",
+      "color": "#736cd3",
       "votes": 0,
-      "delta": 0,
+      "delta": -1.4,
       "scores": {
-        "chat": 35.9
+        "chat": 34
       },
-      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
+      "context": 500000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 6
+      },
+      "alts": {
+        "code": 25.8
+      }
+    },
+    {
+      "id": "gpt-6-1-terra-medium",
+      "name": "GPT-6.1 Terra (Medium)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": -4.4,
+      "scores": {
+        "chat": 33.7
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 1.4,
-        "completion": 4.4
+        "prompt": 1,
+        "completion": 5
+      },
+      "alts": {
+        "code": 55.6
+      }
+    },
+    {
+      "id": "grok-4-7-high",
+      "name": "Grok 4.7 (High)",
+      "org": "SpaceXAI",
+      "color": "#736cd3",
+      "votes": 0,
+      "delta": -1.9,
+      "scores": {
+        "chat": 33.3
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
+      "context": 500000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 6
+      },
+      "alts": {
+        "code": 25.8
       }
     },
     {
@@ -1088,9 +1016,9 @@
       "org": "Mistral",
       "color": "#f32e02",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.3,
       "scores": {
-        "chat": 35.6
+        "chat": 33.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "context": 1000000,
@@ -1100,43 +1028,23 @@
       }
     },
     {
-      "id": "grok-4-7-xhigh",
-      "name": "Grok 4.7 (Xhigh)",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
+      "id": "tencent-hy4",
+      "name": "Tencent Hy4",
+      "org": "Tencent",
+      "color": "#5CB9FF",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.4,
       "scores": {
-        "chat": 35.4
+        "chat": 32.2
       },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "context": 500000,
+      "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
+      "context": 1048576,
       "pricing": {
-        "prompt": 2,
-        "completion": 6
+        "prompt": 0.834,
+        "completion": 2.501
       },
       "alts": {
-        "code": 25.8
-      }
-    },
-    {
-      "id": "grok-4-7-high",
-      "name": "Grok 4.7 (High)",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 35.2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "context": 500000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 6
-      },
-      "alts": {
-        "code": 25.8
+        "code": 37.4
       }
     },
     {
@@ -1145,9 +1053,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3,
       "scores": {
-        "chat": 34.8
+        "chat": 31.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -1165,9 +1073,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.4,
       "scores": {
-        "chat": 34.6
+        "chat": 31.2
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -1180,64 +1088,14 @@
       }
     },
     {
-      "id": "tencent-hy4",
-      "name": "Tencent Hy4",
-      "org": "Tencent",
-      "color": "#5CB9FF",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 34.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
-      "context": 1048576,
-      "pricing": {
-        "prompt": 0.834,
-        "completion": 2.501
-      },
-      "alts": {
-        "code": 37.4
-      }
-    },
-    {
-      "id": "ling-3-2-flash",
-      "name": "Ling 3.2 Flash",
-      "org": "InclusionAI",
-      "color": "#4fb5ff",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 32.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
-      "context": 1048576,
-      "pricing": {
-        "prompt": 0.075,
-        "completion": 0.22
-      }
-    },
-    {
-      "id": "beam-2-0-pre-rl-checkpoint",
-      "name": "Beam 2.0 (Pre-RL Checkpoint)",
-      "org": "Reflection",
-      "color": "#195428",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 31.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/reflection.svg",
-      "context": 1048576
-    },
-    {
       "id": "ernie-5-5-flash-preview",
       "name": "ERNIE 5.5 Flash Preview",
       "org": "Baidu",
       "color": "#2436d8",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.4,
       "scores": {
-        "chat": 31.3
+        "chat": 28.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/baidu.svg",
       "context": 1024000,
@@ -1247,14 +1105,54 @@
       }
     },
     {
+      "id": "gpt-6-1-terra-non-reasoning",
+      "name": "GPT-6.1 Terra (Non-reasoning)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": -2.3,
+      "scores": {
+        "chat": 28.2
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1,
+        "completion": 5
+      },
+      "alts": {
+        "code": 55.6
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5-medium-default-fallback",
+      "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "votes": 0,
+      "delta": -3,
+      "scores": {
+        "chat": 27.9
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 10
+      },
+      "alts": {
+        "code": 63.6
+      }
+    },
+    {
       "id": "grok-4-7-low",
       "name": "Grok 4.7 (Low)",
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.3,
       "scores": {
-        "chat": 31.1
+        "chat": 27.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
       "context": 500000,
@@ -1267,51 +1165,14 @@
       }
     },
     {
-      "id": "glm-5-4-low",
-      "name": "GLM-5.4 (Low)",
-      "org": "Z.ai",
-      "color": "#1c7ff8",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 31
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1.4,
-        "completion": 4.4
-      }
-    },
-    {
-      "id": "claude-sonnet-5-5-medium-default-fallback",
-      "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
-      "org": "Anthropic",
-      "color": "#cc785c",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 30.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 10
-      },
-      "alts": {
-        "code": 63.6
-      }
-    },
-    {
       "id": "inkling-2-small",
       "name": "Inkling 2 Small",
       "org": "Thinking Machines",
       "color": "#676767",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.9,
       "scores": {
-        "chat": 30.7
+        "chat": 27.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "context": 1024000,
@@ -1324,37 +1185,38 @@
       }
     },
     {
-      "id": "gpt-6-1-terra-non-reasoning",
-      "name": "GPT-6.1 Terra (Non-reasoning)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
+      "id": "mimo-v2-6-pro",
+      "name": "MiMo-V2.6-Pro",
+      "org": "Xiaomi",
+      "color": "#ff6900",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.5,
       "scores": {
-        "chat": 30.5
+        "chat": 27.4
       },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 1,
-        "completion": 5
-      },
-      "alts": {
-        "code": 55.6
+        "prompt": 0.435,
+        "completion": 0.87
       }
     },
     {
-      "id": "nex-n3-flash-preview-max",
-      "name": "Nex N3-Flash-Preview (max)",
-      "org": "Shanghai Innovation Institute",
-      "color": "#0351bc",
+      "id": "glm-5-4-low",
+      "name": "GLM-5.4 (Low)",
+      "org": "Z.ai",
+      "color": "#1c7ff8",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.5,
       "scores": {
-        "chat": 30.3
+        "chat": 26.5
       },
-      "logo": "https://artificialanalysis.ai/img/logos/sii.png",
-      "context": 1048576
+      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1.4,
+        "completion": 4.4
+      }
     },
     {
       "id": "claude-haiku-5-5-high",
@@ -1362,9 +1224,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.7,
       "scores": {
-        "chat": 30
+        "chat": 26.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -1377,20 +1239,20 @@
       }
     },
     {
-      "id": "mimo-v2-6-pro",
-      "name": "MiMo-V2.6-Pro",
-      "org": "Xiaomi",
-      "color": "#ff6900",
+      "id": "glm-5-3-flash-max",
+      "name": "GLM-5.3-Flash (Max)",
+      "org": "Z.ai",
+      "color": "#1c7ff8",
       "votes": 0,
-      "delta": 0,
+      "delta": -1.8,
       "scores": {
-        "chat": 29.9
+        "chat": 25.9
       },
-      "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 0.435,
-        "completion": 0.87
+        "prompt": 0.15,
+        "completion": 0.5
       }
     },
     {
@@ -1399,9 +1261,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -4.4,
       "scores": {
-        "chat": 29.4
+        "chat": 25
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -1414,61 +1276,14 @@
       }
     },
     {
-      "id": "minimax-m3-1-flash",
-      "name": "MiniMax-M3.1-Flash",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 29.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.15,
-        "completion": 0.6
-      }
-    },
-    {
-      "id": "qwen3-8-flash-next",
-      "name": "Qwen3.8-Flash-Next",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 28.5
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
-      "context": 256000,
-      "pricing": {
-        "prompt": 0.15,
-        "completion": 0.47
-      }
-    },
-    {
-      "id": "joyai-vl-preview",
-      "name": "JoyAI-VL-Preview",
-      "org": "Joy Future Academy",
-      "color": "#E1251B",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 27.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/joy-ai.svg",
-      "context": 1048576
-    },
-    {
       "id": "gpt-6-luna-max",
       "name": "GPT-6 Luna (Max)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -3.5,
       "scores": {
-        "chat": 27.9
+        "chat": 24.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -1481,68 +1296,14 @@
       }
     },
     {
-      "id": "glm-5-3-flash-max",
-      "name": "GLM-5.3-Flash (Max)",
-      "org": "Z.ai",
-      "color": "#1c7ff8",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 27.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.15,
-        "completion": 0.5
-      }
-    },
-    {
-      "id": "gemini-4-hydrogen-low",
-      "name": "Gemini 4 Hydrogen (Low)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 26.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1.5,
-        "completion": 7.5
-      },
-      "alts": {
-        "code": 53.5
-      }
-    },
-    {
-      "id": "mimo-v2-6-flash",
-      "name": "MiMo-V2.6-Flash",
-      "org": "Xiaomi",
-      "color": "#ff6900",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 26.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.14,
-        "completion": 0.28
-      }
-    },
-    {
       "id": "mistral-large-4-high",
       "name": "Mistral Large 4 (High)",
       "org": "Mistral",
       "color": "#f32e02",
       "votes": 0,
-      "delta": 0,
+      "delta": -1.7,
       "scores": {
-        "chat": 26.1
+        "chat": 24.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "context": 1000000,
@@ -1552,14 +1313,31 @@
       }
     },
     {
+      "id": "qwen4-35b-a3b-xhigh",
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "org": "Alibaba",
+      "color": "#ff7018",
+      "votes": 0,
+      "delta": -0.8,
+      "scores": {
+        "chat": 23.9
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
+      "context": 983616,
+      "pricing": {
+        "prompt": 0.06,
+        "completion": 0.36
+      }
+    },
+    {
       "id": "claude-sonnet-5-5-low-default-fallback",
       "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.5,
       "scores": {
-        "chat": 25.6
+        "chat": 23.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -1572,68 +1350,14 @@
       }
     },
     {
-      "id": "muse-spark-open-xhigh",
-      "name": "Muse Spark Open (Xhigh)",
-      "org": "Meta",
-      "color": "#0089f4",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 24.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
-      "context": 1048576,
-      "pricing": {
-        "prompt": 1.25,
-        "completion": 4.25
-      }
-    },
-    {
-      "id": "qwen4-35b-a3b-xhigh",
-      "name": "Qwen4 35B A3B (Xhigh)",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 24.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
-      "context": 983616,
-      "pricing": {
-        "prompt": 0.06,
-        "completion": 0.36
-      }
-    },
-    {
-      "id": "claude-haiku-5-5-medium",
-      "name": "Claude Haiku 5.5 (Medium)",
-      "org": "Anthropic",
-      "color": "#cc785c",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 24.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.1,
-        "completion": 0.5
-      },
-      "alts": {
-        "code": 32.8
-      }
-    },
-    {
       "id": "solar-mini-4-5",
       "name": "Solar Mini 4.5",
       "org": "Upstage",
       "color": "#7c59f5",
       "votes": 0,
-      "delta": 0,
+      "delta": -1.8,
       "scores": {
-        "chat": 24.5
+        "chat": 22.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
       "context": 524288,
@@ -1648,9 +1372,9 @@
       "org": "Tencent",
       "color": "#5CB9FF",
       "votes": 0,
-      "delta": 0,
+      "delta": -2,
       "scores": {
-        "chat": 24.3
+        "chat": 22.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "context": 1048576,
@@ -1660,20 +1384,43 @@
       }
     },
     {
-      "id": "agnes-2-5-pro-theta",
-      "name": "Agnes 2.5 Pro Theta",
-      "org": "Sapiens AI",
-      "color": "#1521a9",
+      "id": "claude-haiku-5-5-medium",
+      "name": "Claude Haiku 5.5 (Medium)",
+      "org": "Anthropic",
+      "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.5,
       "scores": {
-        "chat": 24.1
+        "chat": 22.1
       },
-      "logo": "https://artificialanalysis.ai/img/logos/sapiens.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
       "pricing": {
         "prompt": 0.1,
-        "completion": 0.3
+        "completion": 0.5
+      },
+      "alts": {
+        "code": 32.8
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen-low",
+      "name": "Gemini 4 Hydrogen (Low)",
+      "org": "Google",
+      "color": "#34A853",
+      "votes": 0,
+      "delta": -4.9,
+      "scores": {
+        "chat": 22
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1.5,
+        "completion": 7.5
+      },
+      "alts": {
+        "code": 53.5
       }
     },
     {
@@ -1682,9 +1429,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.9,
       "scores": {
-        "chat": 23.5
+        "chat": 20.6
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -1695,154 +1442,6 @@
       "alts": {
         "code": 12.6
       }
-    },
-    {
-      "id": "ling-3-2-air",
-      "name": "Ling-3.2-air",
-      "org": "InclusionAI",
-      "color": "#4fb5ff",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 23.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
-      "context": 1048576
-    },
-    {
-      "id": "quasar-1-2-358b-max-based-on-glm-5-3",
-      "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
-      "org": "Multiverse Computing",
-      "color": "#f11338",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 23.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/multiversecomputing.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.11,
-        "completion": 0.33
-      }
-    },
-    {
-      "id": "mistral-large-4-medium",
-      "name": "Mistral Large 4 (Medium)",
-      "org": "Mistral",
-      "color": "#f32e02",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 23.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.7,
-        "completion": 2.1
-      }
-    },
-    {
-      "id": "deepseek-v4-pro-0813-max",
-      "name": "DeepSeek V4 Pro 0813 (Max)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 23.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1.32,
-        "completion": 3.96
-      }
-    },
-    {
-      "id": "qwen4-35b-a3b-high",
-      "name": "Qwen4 35B A3B (High)",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 22.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
-      "context": 983616,
-      "pricing": {
-        "prompt": 0.06,
-        "completion": 0.36
-      }
-    },
-    {
-      "id": "qwen4-35b-a3b-low",
-      "name": "Qwen4 35B A3B (Low)",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 22.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
-      "context": 983616,
-      "pricing": {
-        "prompt": 0.06,
-        "completion": 0.36
-      }
-    },
-    {
-      "id": "gpt-6-luna-high",
-      "name": "GPT-6 Luna (High)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 21.5
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.1,
-        "completion": 0.5
-      },
-      "alts": {
-        "code": 12.6
-      }
-    },
-    {
-      "id": "deepseek-v4-pro-0813-high",
-      "name": "DeepSeek V4 Pro 0813 (High)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 20.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1.32,
-        "completion": 3.96
-      }
-    },
-    {
-      "id": "nanbeige4-3-33b",
-      "name": "Nanbeige4.3-33B",
-      "org": "Nanbeige",
-      "color": "#023c3e",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 20.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nanbeige.png",
-      "context": 524288
     },
     {
       "id": "inkling-2-mini",
@@ -1850,9 +1449,9 @@
       "org": "Thinking Machines",
       "color": "#676767",
       "votes": 0,
-      "delta": 0,
+      "delta": -1.1,
       "scores": {
-        "chat": 20.1
+        "chat": 19
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "context": 1024000,
@@ -1862,17 +1461,24 @@
       }
     },
     {
-      "id": "jt-4-1-flash-236b-a21b",
-      "name": "JT-4.1 Flash 236B A21B",
-      "org": "China Mobile",
-      "color": "#00b8ea",
+      "id": "gpt-6-luna-high",
+      "name": "GPT-6 Luna (High)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.7,
       "scores": {
-        "chat": 19
+        "chat": 18.8
       },
-      "logo": "https://artificialanalysis.ai/img/logos/china-mobile.png",
-      "context": 262144
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.1,
+        "completion": 0.5
+      },
+      "alts": {
+        "code": 12.6
+      }
     },
     {
       "id": "claude-haiku-5-5-low",
@@ -1880,9 +1486,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": 0,
+      "delta": -1.4,
       "scores": {
-        "chat": 18.6
+        "chat": 17.2
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -1900,9 +1506,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.2,
       "scores": {
-        "chat": 18.5
+        "chat": 16.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -1915,34 +1521,14 @@
       }
     },
     {
-      "id": "k2-horizon-375b-a23b",
-      "name": "K2 Horizon 375B A23B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 17.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "context": 524288,
-      "pricing": {
-        "prompt": 0,
-        "completion": 0
-      },
-      "alts": {
-        "code": 1.5
-      }
-    },
-    {
       "id": "beam-1-0",
       "name": "Beam 1.0",
       "org": "Reflection",
       "color": "#195428",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.3,
       "scores": {
-        "chat": 17.7
+        "chat": 15.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/reflection.svg",
       "context": 1048576,
@@ -1955,87 +1541,14 @@
       }
     },
     {
-      "id": "nanbeige4-3-3b",
-      "name": "Nanbeige4.3-3B",
-      "org": "Nanbeige",
-      "color": "#023c3e",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 14.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nanbeige.png",
-      "context": 524288
-    },
-    {
-      "id": "solar-pro-4",
-      "name": "Solar Pro 4",
-      "org": "Upstage",
-      "color": "#7c59f5",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 14.2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
-      "context": 512000,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 1.2
-      }
-    },
-    {
-      "id": "k2-horizon-32b",
-      "name": "K2 Horizon 32B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 13.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "context": 524288
-    },
-    {
-      "id": "k2-horizon-mova-36b-a4b",
-      "name": "K2 Horizon MoVA 36B A4B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 13.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "context": 524288
-    },
-    {
-      "id": "apodex-1-1",
-      "name": "Apodex 1.1",
-      "org": "Apodex",
-      "color": "#0FD9D2",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 13.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/apodex.svg",
-      "context": 256000,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 3
-      }
-    },
-    {
       "id": "qwen4-35b-a3b-non-reasoning",
       "name": "Qwen4 35B A3B (Non-reasoning)",
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": 0,
+      "delta": 0.3,
       "scores": {
-        "chat": 13.7
+        "chat": 14
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "context": 983616,
@@ -2050,9 +1563,9 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "votes": 0,
-      "delta": 0,
+      "delta": -1.1,
       "scores": {
-        "chat": 13.6
+        "chat": 12.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
       "context": 1000000,
@@ -2065,132 +1578,24 @@
       }
     },
     {
-      "id": "deepseek-v4-pro-0813-non-reasoning",
-      "name": "DeepSeek V4 Pro 0813 (Non-reasoning)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
+      "id": "gpt-6-luna-non-reasoning",
+      "name": "GPT-6 Luna (Non-reasoning)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -0.4,
       "scores": {
-        "chat": 12.6
+        "chat": 9
       },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 1.32,
-        "completion": 3.96
+        "prompt": 0.1,
+        "completion": 0.5
+      },
+      "alts": {
+        "code": 12.6
       }
-    },
-    {
-      "id": "inkling-xhigh",
-      "name": "Inkling (Xhigh)",
-      "org": "Thinking Machines",
-      "color": "#676767",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 12.5
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1,
-        "completion": 4.05
-      }
-    },
-    {
-      "id": "nemotron-3-ultra-550b-a55b-reasoning",
-      "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
-      "org": "NVIDIA",
-      "color": "#76b900",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 11.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
-      "context": 262144,
-      "pricing": {
-        "prompt": 0.55,
-        "completion": 2.3
-      }
-    },
-    {
-      "id": "gemini-3-5-flash-lite",
-      "name": "Gemini 3.5 Flash-Lite",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 11.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 2.5
-      }
-    },
-    {
-      "id": "inkling-high",
-      "name": "Inkling (High)",
-      "org": "Thinking Machines",
-      "color": "#676767",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 11
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1,
-        "completion": 4.05
-      }
-    },
-    {
-      "id": "minicpm5-15b-a2-5b",
-      "name": "MiniCPM5-15B-A2.5B",
-      "org": "OpenBMB",
-      "color": "#3B62EC",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 10.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openbmb.svg",
-      "context": 524288,
-      "pricing": {
-        "prompt": 0,
-        "completion": 0
-      }
-    },
-    {
-      "id": "k2-horizon-7b",
-      "name": "K2 Horizon 7B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 10.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "context": 524288
-    },
-    {
-      "id": "mi-dm-k-3-0-pro",
-      "name": "Mi:dm K 3.0 Pro",
-      "org": "Korea Telecom",
-      "color": "black",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 10.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/korea-telecom.png",
-      "context": 262144
     },
     {
       "id": "gpt-6-luna-low",
@@ -2198,9 +1603,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -0.8,
       "scores": {
-        "chat": 9.7
+        "chat": 8.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -2210,82 +1615,6 @@
       },
       "alts": {
         "code": 12.6
-      }
-    },
-    {
-      "id": "gpt-6-luna-non-reasoning",
-      "name": "GPT-6 Luna (Non-reasoning)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 9.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.1,
-        "completion": 0.5
-      },
-      "alts": {
-        "code": 12.6
-      }
-    },
-    {
-      "id": "a-x-k2",
-      "name": "A.X-K2",
-      "org": "SK Telecom",
-      "color": "#E1002A",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/sktelecom.svg",
-      "context": 262144
-    },
-    {
-      "id": "k2-horizon-3-7b",
-      "name": "K2 Horizon 3.7B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "context": 524288
-    },
-    {
-      "id": "k-exaone-2-0",
-      "name": "K-EXAONE 2.0",
-      "org": "LG AI Research",
-      "color": "#df3b8a",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 7.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/lg.png",
-      "context": 262144
-    },
-    {
-      "id": "muse-glimmer-high",
-      "name": "Muse Glimmer (High)",
-      "org": "Meta",
-      "color": "#0089f4",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 6.3
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
-      "context": 131072,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 1.2
       }
     },
     {
@@ -2294,9 +1623,9 @@
       "org": "Cohere",
       "color": "#D18EE2",
       "votes": 0,
-      "delta": 0,
+      "delta": -0.3,
       "scores": {
-        "chat": 6.2
+        "chat": 5.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg",
       "context": 192000,
@@ -2306,208 +1635,20 @@
       }
     },
     {
-      "id": "lfm3-1-7b",
-      "name": "LFM3-1.7B",
-      "org": "Liquid AI",
-      "color": "#7B3AED",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/liquidai.svg",
-      "context": 262144,
-      "pricing": {
-        "prompt": 0.08,
-        "completion": 0.2
-      }
-    },
-    {
-      "id": "nemotron-3-5-lightning",
-      "name": "Nemotron 3.5 Lightning",
-      "org": "NVIDIA",
-      "color": "#76b900",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 5.5
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.06,
-        "completion": 0.2
-      }
-    },
-    {
-      "id": "gemma-4-e4b-reasoning",
-      "name": "Gemma 4 E4B (Reasoning)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 4.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 128000
-    },
-    {
-      "id": "mistral-medium-3-5",
-      "name": "Mistral Medium 3.5",
-      "org": "Mistral",
-      "color": "#f32e02",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 4.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "context": 256000,
-      "pricing": {
-        "prompt": 1.5,
-        "completion": 7.5
-      }
-    },
-    {
-      "id": "gemma-4-31b-reasoning",
-      "name": "Gemma 4 31B (Reasoning)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 4.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 256000,
-      "pricing": {
-        "prompt": 0,
-        "completion": 0
-      }
-    },
-    {
-      "id": "mistral-small-4-reasoning",
-      "name": "Mistral Small 4 (Reasoning)",
-      "org": "Mistral",
-      "color": "#f32e02",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 4.3
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "context": 256000,
-      "pricing": {
-        "prompt": 0.15,
-        "completion": 0.6
-      }
-    },
-    {
-      "id": "gemma-4-26b-a4b-reasoning",
-      "name": "Gemma 4 26B A4B (Reasoning)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 256000,
-      "pricing": {
-        "prompt": 0.08,
-        "completion": 0.3
-      }
-    },
-    {
-      "id": "gpt-oss-120b-high",
-      "name": "gpt-oss-120b (High)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 3.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 131072,
-      "pricing": {
-        "prompt": 0.15,
-        "completion": 0.6
-      }
-    },
-    {
       "id": "north-mini-code",
       "name": "North Mini Code",
       "org": "Cohere",
       "color": "#D18EE2",
       "votes": 0,
-      "delta": 0,
+      "delta": -0.1,
       "scores": {
-        "chat": 3.4
+        "chat": 3.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg",
       "context": 256000,
       "pricing": {
         "prompt": 0,
         "completion": 0
-      }
-    },
-    {
-      "id": "gemma-4-12b-reasoning",
-      "name": "Gemma 4 12B (Reasoning)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 3.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 262144
-    },
-    {
-      "id": "k2-horizon-0-9b",
-      "name": "K2 Horizon 0.9B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 2.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "context": 131072
-    },
-    {
-      "id": "nvidia-nemotron-3-nano-4b",
-      "name": "NVIDIA Nemotron 3 Nano 4B",
-      "org": "NVIDIA",
-      "color": "#76b900",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 1.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
-      "context": 262000
-    },
-    {
-      "id": "lfm3-vl-2b",
-      "name": "LFM3-VL-2B",
-      "org": "Liquid AI",
-      "color": "#7B3AED",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 1.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/liquidai.svg",
-      "context": 128000,
-      "pricing": {
-        "prompt": 0.1,
-        "completion": 0.5
       }
     }
   ],
@@ -2525,7 +1666,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
       "releaseDate": "2026-10-23",
       "alts": {
-        "chat": 46.6
+        "chat": 43.1
       }
     },
     {
@@ -2541,12 +1682,12 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "releaseDate": "2026-10-28",
       "alts": {
-        "chat": 60.1
+        "chat": 55.1
       }
     },
     {
-      "id": "gpt-6-2-astra-max",
-      "name": "GPT-6.2 Astra (Max)",
+      "id": "gpt-6-2-astra-xhigh",
+      "name": "GPT-6.2 Astra (Xhigh)",
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
@@ -2570,7 +1711,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "releaseDate": "2026-11-18",
       "alts": {
-        "chat": 61.5
+        "chat": 59.1
       }
     },
     {
@@ -2586,7 +1727,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-09-28",
       "alts": {
-        "chat": 54.7
+        "chat": 52
       }
     },
     {
@@ -2602,7 +1743,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "releaseDate": "2026-11-17",
       "alts": {
-        "chat": 57.3
+        "chat": 53.8
       }
     },
     {
@@ -2618,7 +1759,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-11-09",
       "alts": {
-        "chat": 64.8
+        "chat": 61.6
       }
     },
     {
@@ -2634,7 +1775,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-09-22",
       "alts": {
-        "chat": 59.1
+        "chat": 55.1
       }
     },
     {
@@ -2651,22 +1792,6 @@
       "releaseDate": "2026-09-03"
     },
     {
-      "id": "gemini-4-argon-high",
-      "name": "Gemini 4 Argon (High)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "code": 57.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "releaseDate": "2026-09-30",
-      "alts": {
-        "chat": 50.5
-      }
-    },
-    {
       "id": "muse-wonder-full-max",
       "name": "Muse Wonder Full (Max)",
       "org": "Meta",
@@ -2679,8 +1804,21 @@
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "releaseDate": "2026-10-12",
       "alts": {
-        "chat": 49.9
+        "chat": 46.5
       }
+    },
+    {
+      "id": "gemini-4-argon-high",
+      "name": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "color": "#34A853",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "code": 57.1
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "releaseDate": "2026-09-30"
     },
     {
       "id": "gpt-6-1-sol-max",
@@ -2708,7 +1846,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "releaseDate": "2026-10-26",
       "alts": {
-        "chat": 51.4
+        "chat": 47
       }
     },
     {
@@ -2737,7 +1875,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "releaseDate": "2026-11-12",
       "alts": {
-        "chat": 54.1
+        "chat": 49.9
       }
     },
     {
@@ -2753,7 +1891,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "releaseDate": "2026-10-12",
       "alts": {
-        "chat": 43.7
+        "chat": 39.9
       }
     },
     {
@@ -2782,7 +1920,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "releaseDate": "2026-11-16",
       "alts": {
-        "chat": 42.8
+        "chat": 39.2
       }
     },
     {
@@ -2816,7 +1954,7 @@
         "completion": 1.2505
       },
       "alts": {
-        "chat": 34.6
+        "chat": 32.2
       }
     },
     {
@@ -2832,7 +1970,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-10-07",
       "alts": {
-        "chat": 36.5
+        "chat": 34.1
       }
     },
     {
@@ -2848,7 +1986,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
       "releaseDate": "2026-09-21",
       "alts": {
-        "chat": 35.4
+        "chat": 34
       }
     },
     {
@@ -2864,7 +2002,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "releaseDate": "2026-11-05",
       "alts": {
-        "chat": 30.7
+        "chat": 27.8
       }
     },
     {
@@ -2880,7 +2018,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "releaseDate": "2026-09-22",
       "alts": {
-        "chat": 27.9
+        "chat": 24.4
       }
     },
     {
@@ -2896,7 +2034,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/reflection.svg",
       "releaseDate": "2026-10-16",
       "alts": {
-        "chat": 17.7
+        "chat": 15.4
       }
     },
     {
@@ -2910,10 +2048,7 @@
         "code": 1.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "releaseDate": "2026-09-03",
-      "alts": {
-        "chat": 17.8
-      }
+      "releaseDate": "2026-09-03"
     },
     {
       "id": "nemotron-3-5-super-vl",
@@ -2928,7 +2063,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
       "releaseDate": "2026-10-15",
       "alts": {
-        "chat": 13.6
+        "chat": 12.5
       }
     }
   ],
@@ -4541,41 +3676,15 @@
       "releaseDate": "2026-08-26"
     },
     {
-      "key": "nemotron-3-ultra-550b-a55b",
-      "name": "Nemotron 3 Ultra 550B A55B",
-      "org": "NVIDIA",
-      "color": "#76b900",
-      "scores": {
-        "chat": 11.8
-      },
-      "ranks": {
-        "chat": 57
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg"
-    },
-    {
-      "key": "nvidia-nemotron-3-nano-4b",
-      "name": "NVIDIA Nemotron 3 Nano 4B",
-      "org": "NVIDIA",
-      "color": "#76b900",
-      "scores": {
-        "chat": 1.8
-      },
-      "ranks": {
-        "chat": 78
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg"
-    },
-    {
       "key": "deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "org": "DeepSeek",
       "color": "#2243e6",
       "scores": {
-        "chat": 40.6
+        "chat": 37.7
       },
       "ranks": {
-        "chat": 18
+        "chat": 15
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
       "aliases": [
@@ -4617,25 +3726,12 @@
       "org": "Baidu",
       "color": "#2436d8",
       "scores": {
-        "chat": 31.3
+        "chat": 28.9
       },
       "ranks": {
-        "chat": 28
+        "chat": 25
       },
       "logo": "https://artificialanalysis.ai/img/logos/baidu.svg"
-    },
-    {
-      "key": "k2-horizon-mova-36b-a4b",
-      "name": "K2 Horizon MoVA 36B A4B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "scores": {
-        "chat": 13.8
-      },
-      "ranks": {
-        "chat": 54
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg"
     },
     {
       "key": "agnes-video-3-0-preview",
@@ -4649,39 +3745,6 @@
         "video": 3
       },
       "releaseDate": "2026-12-08"
-    },
-    {
-      "key": "jt-4-1-flash-236b-a21b",
-      "name": "JT-4.1 Flash 236B A21B",
-      "org": "China Mobile",
-      "color": "#00b8ea",
-      "scores": {
-        "chat": 19
-      },
-      "ranks": {
-        "chat": 48
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/china-mobile.png",
-      "aliases": [
-        "JT 4.1 Flash 236B A21B",
-        "JT4.1 Flash 236B A21B"
-      ]
-    },
-    {
-      "key": "nemotron-3-5-lightning",
-      "name": "Nemotron 3.5 Lightning",
-      "org": "NVIDIA",
-      "color": "#76b900",
-      "scores": {
-        "chat": 5.5
-      },
-      "ranks": {
-        "chat": 68
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
-      "aliases": [
-        "Nemotron Lightning 3.5"
-      ]
     },
     {
       "key": "gpt-image-2-6-sunburst",
@@ -4741,28 +3804,15 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "scores": {
-        "chat": 13.6,
+        "chat": 12.5,
         "code": 0
       },
       "ranks": {
-        "chat": 56,
+        "chat": 36,
         "code": 27
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
       "releaseDate": "2026-10-15"
-    },
-    {
-      "key": "gemini-3-5-flash-lite",
-      "name": "Gemini 3.5 Flash-Lite",
-      "org": "Google",
-      "color": "#34A853",
-      "scores": {
-        "chat": 11.7
-      },
-      "ranks": {
-        "chat": 58
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
     {
       "key": "ming-image-0-2-design",
@@ -4857,45 +3907,14 @@
       "releaseDate": "2026-08-28"
     },
     {
-      "key": "nex-n3-flash-preview",
-      "name": "Nex N3-Flash-Preview",
-      "org": "Shanghai Innovation Institute",
-      "color": "#0351bc",
-      "scores": {
-        "chat": 30.3
-      },
-      "ranks": {
-        "chat": 30
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/sii.png"
-    },
-    {
-      "key": "deepseek-v4-pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "scores": {
-        "chat": 23.1
-      },
-      "ranks": {
-        "chat": 45
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "aliases": [
-        "V4 Pro 0813"
-      ]
-    },
-    {
       "key": "k2-horizon-375b-a23b",
       "name": "K2 Horizon 375B A23B",
       "org": "Institute of Foundation Models",
       "color": "#1521a9",
       "scores": {
-        "chat": 17.8,
         "code": 1.5
       },
       "ranks": {
-        "chat": 49,
         "code": 26
       },
       "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
@@ -4996,19 +4015,6 @@
       "releaseDate": "2026-02-04"
     },
     {
-      "key": "agnes-2-5-pro-theta",
-      "name": "Agnes 2.5 Pro Theta",
-      "org": "Sapiens AI",
-      "color": "#1521a9",
-      "scores": {
-        "chat": 24.1
-      },
-      "ranks": {
-        "chat": 42
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/sapiens.svg"
-    },
-    {
       "key": "gpt-image-2-6-flare",
       "name": "GPT Image 2.6 Flare",
       "org": "OpenAI",
@@ -5097,66 +4103,6 @@
         "image": 46
       },
       "releaseDate": "2026-06-03"
-    },
-    {
-      "key": "minimax-m3-1-flash",
-      "name": "MiniMax-M3.1-Flash",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "scores": {
-        "chat": 29.1
-      },
-      "ranks": {
-        "chat": 32
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg"
-    },
-    {
-      "key": "qwen3-8-flash-next",
-      "name": "Qwen3.8-Flash-Next",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "scores": {
-        "chat": 28.5
-      },
-      "ranks": {
-        "chat": 33
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg"
-    },
-    {
-      "key": "minicpm5-15b-a2-5b",
-      "name": "MiniCPM5-15B-A2.5B",
-      "org": "OpenBMB",
-      "color": "#3B62EC",
-      "scores": {
-        "chat": 10.9
-      },
-      "ranks": {
-        "chat": 59
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openbmb.svg",
-      "aliases": [
-        "MiniCPM5 15B-A2.5B",
-        "MiniCPM515B-A2.5B"
-      ]
-    },
-    {
-      "key": "mistral-medium-3-5",
-      "name": "Mistral Medium 3.5",
-      "org": "Mistral",
-      "color": "#f32e02",
-      "scores": {
-        "chat": 4.6
-      },
-      "ranks": {
-        "chat": 70
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "aliases": [
-        "Mistral 3.5 Medium",
-        "Medium 3.5"
-      ]
     },
     {
       "key": "nano-banana-2-lite",
@@ -5270,7 +4216,7 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 54.7,
+        "chat": 52,
         "code": 63.6
       },
       "ranks": {
@@ -5289,7 +4235,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "chat": 54.1,
+        "chat": 49.9,
         "code": 53.5
       },
       "ranks": {
@@ -5308,10 +4254,10 @@
       "org": "Tencent",
       "color": "#5CB9FF",
       "scores": {
-        "chat": 24.3
+        "chat": 22.3
       },
       "ranks": {
-        "chat": 41
+        "chat": 33
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "aliases": [
@@ -5374,7 +4320,7 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 64.8,
+        "chat": 61.6,
         "code": 59.6
       },
       "ranks": {
@@ -5393,12 +4339,12 @@
       "org": "Meta",
       "color": "#0089f4",
       "scores": {
-        "chat": 49.9,
+        "chat": 46.5,
         "code": 57.1
       },
       "ranks": {
-        "chat": 11,
-        "code": 11
+        "chat": 10,
+        "code": 10
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "releaseDate": "2026-10-12"
@@ -5409,11 +4355,11 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 36.5,
+        "chat": 34.1,
         "code": 32.8
       },
       "ranks": {
-        "chat": 22,
+        "chat": 21,
         "code": 21
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
@@ -5482,35 +4428,16 @@
       "releaseDate": "2026-09-22"
     },
     {
-      "key": "gemini-4-carbon",
-      "name": "Gemini 4 Carbon",
-      "org": "Google",
-      "color": "#34A853",
-      "scores": {
-        "chat": 60.1,
-        "code": 65.2
-      },
-      "ranks": {
-        "chat": 4,
-        "code": 2
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "releaseDate": "2026-10-28",
-      "aliases": [
-        "Gemini Carbon 4"
-      ]
-    },
-    {
       "key": "claude-opus-5-5",
       "name": "Claude Opus 5.5",
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 59.1,
+        "chat": 55.1,
         "code": 59.6
       },
       "ranks": {
-        "chat": 5,
+        "chat": 4,
         "code": 8
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
@@ -5520,15 +4447,34 @@
       ]
     },
     {
+      "key": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "org": "Google",
+      "color": "#34A853",
+      "scores": {
+        "chat": 55.1,
+        "code": 65.2
+      },
+      "ranks": {
+        "chat": 5,
+        "code": 2
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "releaseDate": "2026-10-28",
+      "aliases": [
+        "Gemini Carbon 4"
+      ]
+    },
+    {
       "key": "mistral-5-flash",
       "name": "Mistral 5 Flash",
       "org": "Mistral",
       "color": "#f32e02",
       "scores": {
-        "chat": 40.4
+        "chat": 36.7
       },
       "ranks": {
-        "chat": 20
+        "chat": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "aliases": [
@@ -5542,11 +4488,11 @@
       "org": "Thinking Machines",
       "color": "#676767",
       "scores": {
-        "chat": 30.7,
+        "chat": 27.8,
         "code": 13.1
       },
       "ranks": {
-        "chat": 29,
+        "chat": 26,
         "code": 23
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
@@ -5556,28 +4502,15 @@
       ]
     },
     {
-      "key": "mimo-v2-6-flash",
-      "name": "MiMo-V2.6-Flash",
-      "org": "Xiaomi",
-      "color": "#ff6900",
-      "scores": {
-        "chat": 26.8
-      },
-      "ranks": {
-        "chat": 36
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg"
-    },
-    {
       "key": "mistral-large-4",
       "name": "Mistral Large 4",
       "org": "Mistral",
       "color": "#f32e02",
       "scores": {
-        "chat": 26.1
+        "chat": 24.4
       },
       "ranks": {
-        "chat": 37
+        "chat": 30
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "aliases": [
@@ -5586,135 +4519,17 @@
       ]
     },
     {
-      "key": "muse-spark-open",
-      "name": "Muse Spark Open",
-      "org": "Meta",
-      "color": "#0089f4",
-      "scores": {
-        "chat": 24.9
-      },
-      "ranks": {
-        "chat": 38
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg"
-    },
-    {
-      "key": "quasar-1-2-358b",
-      "name": "Quasar 1.2 358B",
-      "org": "Multiverse Computing",
-      "color": "#f11338",
-      "scores": {
-        "chat": 23.1
-      },
-      "ranks": {
-        "chat": 44
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/multiversecomputing.svg"
-    },
-    {
-      "key": "nanbeige4-3-33b",
-      "name": "Nanbeige4.3-33B",
-      "org": "Nanbeige",
-      "color": "#023c3e",
-      "scores": {
-        "chat": 20.4
-      },
-      "ranks": {
-        "chat": 46
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/nanbeige.png",
-      "aliases": [
-        "Nanbeige4.3 33B",
-        "Nanbeige4.333B"
-      ]
-    },
-    {
-      "key": "mi-dm-k-3-0-pro",
-      "name": "Mi:dm K 3.0 Pro",
-      "org": "Korea Telecom",
-      "color": "black",
-      "scores": {
-        "chat": 10.6
-      },
-      "ranks": {
-        "chat": 61
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/korea-telecom.png"
-    },
-    {
-      "key": "k2-horizon-3-7b",
-      "name": "K2 Horizon 3.7B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "scores": {
-        "chat": 8
-      },
-      "ranks": {
-        "chat": 63
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "aliases": [
-        "K2 3.7B Horizon"
-      ]
-    },
-    {
-      "key": "mistral-small-4",
-      "name": "Mistral Small 4",
-      "org": "Mistral",
-      "color": "#f32e02",
-      "scores": {
-        "chat": 4.3
-      },
-      "ranks": {
-        "chat": 72
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
-      "aliases": [
-        "Mistral 4 Small",
-        "Small 4"
-      ]
-    },
-    {
-      "key": "gemma-4-26b-a4b",
-      "name": "Gemma 4 26B A4B",
-      "org": "Google",
-      "color": "#34A853",
-      "scores": {
-        "chat": 4
-      },
-      "ranks": {
-        "chat": 73
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg"
-    },
-    {
       "key": "north-mini-code",
       "name": "North Mini Code",
       "org": "Cohere",
       "color": "#D18EE2",
       "scores": {
-        "chat": 3.4
+        "chat": 3.3
       },
       "ranks": {
-        "chat": 75
+        "chat": 38
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg"
-    },
-    {
-      "key": "k2-horizon-0-9b",
-      "name": "K2 Horizon 0.9B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "scores": {
-        "chat": 2.7
-      },
-      "ranks": {
-        "chat": 77
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "aliases": [
-        "K2 0.9B Horizon"
-      ]
     },
     {
       "key": "kling-image-4-0",
@@ -5808,31 +4623,12 @@
       "releaseDate": "2026-02-04"
     },
     {
-      "key": "gemini-4-argon",
-      "name": "Gemini 4 Argon",
-      "org": "Google",
-      "color": "#34A853",
-      "scores": {
-        "chat": 50.5,
-        "code": 57.1
-      },
-      "ranks": {
-        "chat": 10,
-        "code": 10
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "releaseDate": "2026-09-30",
-      "aliases": [
-        "Gemini Argon 4"
-      ]
-    },
-    {
       "key": "muse-ember-1-1",
       "name": "Muse Ember 1.1",
       "org": "Meta",
       "color": "#0089f4",
       "scores": {
-        "chat": 40.8
+        "chat": 37.1
       },
       "ranks": {
         "chat": 17
@@ -5848,7 +4644,7 @@
       "org": "Mistral",
       "color": "#f32e02",
       "scores": {
-        "chat": 35.6
+        "chat": 33.3
       },
       "ranks": {
         "chat": 23
@@ -5860,31 +4656,15 @@
       ]
     },
     {
-      "key": "ling-3-2-flash",
-      "name": "Ling 3.2 Flash",
-      "org": "InclusionAI",
-      "color": "#4fb5ff",
-      "scores": {
-        "chat": 32.7
-      },
-      "ranks": {
-        "chat": 26
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
-      "aliases": [
-        "Ling Flash 3.2"
-      ]
-    },
-    {
       "key": "solar-mini-4-5",
       "name": "Solar Mini 4.5",
       "org": "Upstage",
       "color": "#7c59f5",
       "scores": {
-        "chat": 24.5
+        "chat": 22.7
       },
       "ranks": {
-        "chat": 40
+        "chat": 32
       },
       "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
       "aliases": [
@@ -5897,10 +4677,10 @@
       "org": "Thinking Machines",
       "color": "#676767",
       "scores": {
-        "chat": 20.1
+        "chat": 19
       },
       "ranks": {
-        "chat": 47
+        "chat": 34
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "aliases": [
@@ -5908,36 +4688,20 @@
       ]
     },
     {
-      "key": "nanbeige4-3-3b",
-      "name": "Nanbeige4.3-3B",
-      "org": "Nanbeige",
-      "color": "#023c3e",
+      "key": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "org": "Google",
+      "color": "#34A853",
       "scores": {
-        "chat": 14.9
+        "code": 57.1
       },
       "ranks": {
-        "chat": 51
+        "code": 11
       },
-      "logo": "https://artificialanalysis.ai/img/logos/nanbeige.png",
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "releaseDate": "2026-09-30",
       "aliases": [
-        "Nanbeige4.3 3B",
-        "Nanbeige4.33B"
-      ]
-    },
-    {
-      "key": "k2-horizon-32b",
-      "name": "K2 Horizon 32B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "scores": {
-        "chat": 13.9
-      },
-      "ranks": {
-        "chat": 53
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "aliases": [
-        "K2 32B Horizon"
+        "Gemini Argon 4"
       ]
     },
     {
@@ -6112,7 +4876,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "chat": 64
+        "chat": 61.5
       },
       "ranks": {
         "chat": 2
@@ -6129,7 +4893,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "chat": 61.5,
+        "chat": 59.1,
         "code": 63.6
       },
       "ranks": {
@@ -6148,7 +4912,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "chat": 51.4,
+        "chat": 47,
         "code": 55.6
       },
       "ranks": {
@@ -6168,11 +4932,11 @@
       "org": "Kimi",
       "color": "#047AFE",
       "scores": {
-        "chat": 46.6,
+        "chat": 43.1,
         "code": 67.2
       },
       "ranks": {
-        "chat": 13,
+        "chat": 11,
         "code": 1
       },
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
@@ -6188,10 +4952,10 @@
       "org": "Xiaomi",
       "color": "#ff6900",
       "scores": {
-        "chat": 29.9
+        "chat": 27.4
       },
       "ranks": {
-        "chat": 31
+        "chat": 27
       },
       "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg"
     },
@@ -6201,10 +4965,10 @@
       "org": "Z.ai",
       "color": "#1c7ff8",
       "scores": {
-        "chat": 27.7
+        "chat": 25.9
       },
       "ranks": {
-        "chat": 35
+        "chat": 28
       },
       "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
       "aliases": [
@@ -6218,28 +4982,12 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "chat": 24.7
+        "chat": 23.9
       },
       "ranks": {
-        "chat": 39
+        "chat": 31
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg"
-    },
-    {
-      "key": "k2-horizon-7b",
-      "name": "K2 Horizon 7B",
-      "org": "Institute of Foundation Models",
-      "color": "#1521a9",
-      "scores": {
-        "chat": 10.6
-      },
-      "ranks": {
-        "chat": 60
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/ifm.svg",
-      "aliases": [
-        "K2 7B Horizon"
-      ]
     },
     {
       "key": "gpt-6-2-astra",
@@ -6435,66 +5183,6 @@
       "releaseDate": "2026-02-09",
       "aliases": [
         "Vidu Turbo Q3"
-      ]
-    },
-    {
-      "key": "ling-3-2-air",
-      "name": "Ling-3.2-air",
-      "org": "InclusionAI",
-      "color": "#4fb5ff",
-      "scores": {
-        "chat": 23.4
-      },
-      "ranks": {
-        "chat": 43
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
-      "aliases": [
-        "Ling 3.2-air",
-        "Ling3.2-air"
-      ]
-    },
-    {
-      "key": "k-exaone-2-0",
-      "name": "K-EXAONE 2.0",
-      "org": "LG AI Research",
-      "color": "#df3b8a",
-      "scores": {
-        "chat": 7.6
-      },
-      "ranks": {
-        "chat": 64
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/lg.png"
-    },
-    {
-      "key": "muse-glimmer",
-      "name": "Muse Glimmer",
-      "org": "Meta",
-      "color": "#0089f4",
-      "scores": {
-        "chat": 6.3
-      },
-      "ranks": {
-        "chat": 65
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg"
-    },
-    {
-      "key": "gpt-oss-120b",
-      "name": "gpt-oss-120b",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "scores": {
-        "chat": 3.8
-      },
-      "ranks": {
-        "chat": 74
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "aliases": [
-        "gpt-oss 120b",
-        "gpt-oss120b"
       ]
     },
     {
@@ -6738,7 +5426,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "chat": 57.3,
+        "chat": 53.8,
         "code": 60.1
       },
       "ranks": {
@@ -6758,11 +5446,11 @@
       "org": "Meta",
       "color": "#0089f4",
       "scores": {
-        "chat": 43.7,
+        "chat": 39.9,
         "code": 52
       },
       "ranks": {
-        "chat": 14,
+        "chat": 13,
         "code": 16
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
@@ -6774,10 +5462,10 @@
       "org": "Amazon",
       "color": "#FF9900",
       "scores": {
-        "chat": 38
+        "chat": 34.8
       },
       "ranks": {
-        "chat": 21
+        "chat": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/amazon.svg"
     },
@@ -6787,70 +5475,15 @@
       "org": "Tencent",
       "color": "#5CB9FF",
       "scores": {
-        "chat": 34.6,
+        "chat": 32.2,
         "code": 37.4
       },
       "ranks": {
-        "chat": 25,
+        "chat": 24,
         "code": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "releaseDate": "2026-11-03"
-    },
-    {
-      "key": "solar-pro-4",
-      "name": "Solar Pro 4",
-      "org": "Upstage",
-      "color": "#7c59f5",
-      "scores": {
-        "chat": 14.2
-      },
-      "ranks": {
-        "chat": 52
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
-      "aliases": [
-        "Solar 4 Pro"
-      ]
-    },
-    {
-      "key": "gemma-4-e4b",
-      "name": "Gemma 4 E4B",
-      "org": "Google",
-      "color": "#34A853",
-      "scores": {
-        "chat": 4.8
-      },
-      "ranks": {
-        "chat": 69
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg"
-    },
-    {
-      "key": "gemma-4-31b",
-      "name": "Gemma 4 31B",
-      "org": "Google",
-      "color": "#34A853",
-      "scores": {
-        "chat": 4.4
-      },
-      "ranks": {
-        "chat": 71
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg"
-    },
-    {
-      "key": "gemma-4-12b",
-      "name": "Gemma 4 12B",
-      "org": "Google",
-      "color": "#34A853",
-      "scores": {
-        "chat": 3.4
-      },
-      "ranks": {
-        "chat": 76
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
     {
       "key": "gpt-6-astra",
@@ -7056,7 +5689,7 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "scores": {
-        "chat": 46.7
+        "chat": 42.7
       },
       "ranks": {
         "chat": 12
@@ -7069,11 +5702,11 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "chat": 27.9,
+        "chat": 24.4,
         "code": 12.6
       },
       "ranks": {
-        "chat": 34,
+        "chat": 29,
         "code": 24
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
@@ -7083,47 +5716,17 @@
       ]
     },
     {
-      "key": "apodex-1-1",
-      "name": "Apodex 1.1",
-      "org": "Apodex",
-      "color": "#0FD9D2",
-      "scores": {
-        "chat": 13.7
-      },
-      "ranks": {
-        "chat": 55
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/apodex.svg"
-    },
-    {
       "key": "command-a",
       "name": "Command A+",
       "org": "Cohere",
       "color": "#D18EE2",
       "scores": {
-        "chat": 6.2
+        "chat": 5.9
       },
       "ranks": {
-        "chat": 66
+        "chat": 37
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg"
-    },
-    {
-      "key": "lfm3-vl-2b",
-      "name": "LFM3-VL-2B",
-      "org": "Liquid AI",
-      "color": "#7B3AED",
-      "scores": {
-        "chat": 1.7
-      },
-      "ranks": {
-        "chat": 79
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/liquidai.svg",
-      "aliases": [
-        "LFM3-VL 2B",
-        "LFM3-VL2B"
-      ]
     },
     {
       "key": "muse-image",
@@ -7203,32 +5806,15 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "chat": 42.8,
+        "chat": 39.2,
         "code": 48.5
       },
       "ranks": {
-        "chat": 15,
+        "chat": 14,
         "code": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "releaseDate": "2026-11-16"
-    },
-    {
-      "key": "lfm3-1-7b",
-      "name": "LFM3-1.7B",
-      "org": "Liquid AI",
-      "color": "#7B3AED",
-      "scores": {
-        "chat": 6
-      },
-      "ranks": {
-        "chat": 67
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/liquidai.svg",
-      "aliases": [
-        "LFM3 1.7B",
-        "LFM31.7B"
-      ]
     },
     {
       "key": "gpt-6-sol",
@@ -7292,28 +5878,15 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "scores": {
-        "chat": 35.4,
+        "chat": 34,
         "code": 25.8
       },
       "ranks": {
-        "chat": 24,
+        "chat": 22,
         "code": 22
       },
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
       "releaseDate": "2026-09-21"
-    },
-    {
-      "key": "beam-2-0",
-      "name": "Beam 2.0",
-      "org": "Reflection",
-      "color": "#195428",
-      "scores": {
-        "chat": 31.4
-      },
-      "ranks": {
-        "chat": 27
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/reflection.svg"
     },
     {
       "key": "beam-1-0",
@@ -7321,11 +5894,11 @@
       "org": "Reflection",
       "color": "#195428",
       "scores": {
-        "chat": 17.7,
+        "chat": 15.4,
         "code": 3
       },
       "ranks": {
-        "chat": 50,
+        "chat": 35,
         "code": 25
       },
       "logo": "https://artificialanalysis.ai/img/logos/reflection.svg",
@@ -7389,7 +5962,7 @@
       "org": "Z.ai",
       "color": "#1c7ff8",
       "scores": {
-        "chat": 41.7
+        "chat": 37.2
       },
       "ranks": {
         "chat": 16
@@ -7445,25 +6018,12 @@
       "org": "StepFun",
       "color": "#00F5E7",
       "scores": {
-        "chat": 40.4
+        "chat": 36.5
       },
       "ranks": {
         "chat": 19
       },
       "logo": "https://artificialanalysis.ai/img/logos/stepfun.svg"
-    },
-    {
-      "key": "a-x-k2",
-      "name": "A.X-K2",
-      "org": "SK Telecom",
-      "color": "#E1002A",
-      "scores": {
-        "chat": 9
-      },
-      "ranks": {
-        "chat": 62
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/sktelecom.svg"
     },
     {
       "key": "flux-2",
@@ -7539,36 +6099,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1797579885254
+      "updatedAt": 1797604831886
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1797579885254
+      "updatedAt": 1797604831886
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1797579885254
+      "updatedAt": 1797604831886
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1797579885254
+      "updatedAt": 1797604831886
     }
   },
   "schemaVersion": 2,
   "sources": {
     "openrouter": "ok (472)",
-    "arena_code": "err: http 403",
-    "arena_text": "err: http 403",
-    "arena_video": "err: http 403",
     "arena_image": "err: http 403",
-    "aa_llm": "ok (141)",
+    "arena_code": "err: http 403",
+    "arena_video": "err: http 403",
+    "arena_text": "err: http 403",
+    "aa_llm": "ok (87)",
     "aa_code": "ok (27)",
     "aa_image": "ok (86)",
     "aa_video": "ok (44)"
   },
-  "updatedAt": 1797579885254,
+  "updatedAt": 1797604831886,
   "errors": []
 }
