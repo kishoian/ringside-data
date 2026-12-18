@@ -962,7 +962,11 @@
         "chat": 35.6
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "context": 1000000
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.3,
+        "completion": 1.2
+      }
     },
     {
       "id": "amazon-ergo",
@@ -1137,6 +1141,19 @@
       "alts": {
         "code": 32.8
       }
+    },
+    {
+      "id": "muse-glimmer-1-5-xhigh",
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "org": "Meta",
+      "color": "#0089f4",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 31
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
+      "context": 1048576
     },
     {
       "id": "ernie-5-5-flash-preview",
@@ -3814,7 +3831,7 @@
         "chat": 28.9
       },
       "ranks": {
-        "chat": 26
+        "chat": 27
       },
       "logo": "https://artificialanalysis.ai/img/logos/baidu.svg"
     },
@@ -3893,7 +3910,7 @@
         "code": 0
       },
       "ranks": {
-        "chat": 37,
+        "chat": 38,
         "code": 27
       },
       "logo": "https://artificialanalysis.ai/img/logos/nvidia.svg",
@@ -4342,7 +4359,7 @@
         "chat": 22.3
       },
       "ranks": {
-        "chat": 34
+        "chat": 35
       },
       "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
       "aliases": [
@@ -4451,6 +4468,22 @@
       "releaseDate": "2026-10-07",
       "aliases": [
         "Claude 5.5 Haiku"
+      ]
+    },
+    {
+      "key": "muse-glimmer-1-5",
+      "name": "Muse Glimmer 1.5",
+      "org": "Meta",
+      "color": "#0089f4",
+      "scores": {
+        "chat": 31
+      },
+      "ranks": {
+        "chat": 26
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
+      "aliases": [
+        "Muse 1.5 Glimmer"
       ]
     },
     {
@@ -4577,7 +4610,7 @@
         "code": 13.1
       },
       "ranks": {
-        "chat": 27,
+        "chat": 28,
         "code": 23
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
@@ -4595,7 +4628,7 @@
         "chat": 24.4
       },
       "ranks": {
-        "chat": 31
+        "chat": 32
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "aliases": [
@@ -4612,7 +4645,7 @@
         "chat": 3.3
       },
       "ranks": {
-        "chat": 39
+        "chat": 40
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg"
     },
@@ -4749,7 +4782,7 @@
         "chat": 22.7
       },
       "ranks": {
-        "chat": 33
+        "chat": 34
       },
       "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
       "aliases": [
@@ -4765,7 +4798,7 @@
         "chat": 19
       },
       "ranks": {
-        "chat": 35
+        "chat": 36
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "aliases": [
@@ -5053,7 +5086,7 @@
         "chat": 27.4
       },
       "ranks": {
-        "chat": 28
+        "chat": 29
       },
       "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg"
     },
@@ -5066,7 +5099,7 @@
         "chat": 25.9
       },
       "ranks": {
-        "chat": 29
+        "chat": 30
       },
       "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
       "aliases": [
@@ -5083,7 +5116,7 @@
         "chat": 23.9
       },
       "ranks": {
-        "chat": 32
+        "chat": 33
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg"
     },
@@ -5804,7 +5837,7 @@
         "code": 12.6
       },
       "ranks": {
-        "chat": 30,
+        "chat": 31,
         "code": 24
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
@@ -5822,7 +5855,7 @@
         "chat": 5.9
       },
       "ranks": {
-        "chat": 38
+        "chat": 39
       },
       "logo": "https://artificialanalysis.ai/img/logos/cohere.svg"
     },
@@ -5996,7 +6029,7 @@
         "code": 3
       },
       "ranks": {
-        "chat": 36,
+        "chat": 37,
         "code": 25
       },
       "logo": "https://artificialanalysis.ai/img/logos/reflection.svg",
@@ -6197,36 +6230,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1797622134080
+      "updatedAt": 1797636029772
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1797622134080
+      "updatedAt": 1797636029772
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1797622134080
+      "updatedAt": 1797636029772
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1797622134080
+      "updatedAt": 1797636029772
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "openrouter": "ok (475)",
-    "arena_video": "err: http 403",
-    "arena_code": "err: http 403",
+    "openrouter": "ok (477)",
     "arena_text": "err: http 403",
+    "arena_code": "err: http 403",
+    "arena_video": "err: http 403",
     "arena_image": "err: http 403",
-    "aa_llm": "ok (92)",
+    "aa_llm": "ok (93)",
     "aa_code": "ok (27)",
     "aa_image": "ok (86)",
     "aa_video": "ok (44)"
   },
-  "updatedAt": 1797622134080,
+  "updatedAt": 1797636029772,
   "errors": []
 }
