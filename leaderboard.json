@@ -6433,36 +6433,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1798114105314
+      "updatedAt": 1798140175636
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1798114105314
+      "updatedAt": 1798140175636
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1798114105314
+      "updatedAt": 1798140175636
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1798114105314
+      "updatedAt": 1798140175636
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "arena_image": "err: http 403",
-    "arena_code": "err: http 403",
+    "openrouter": "ok (489)",
     "arena_text": "err: http 403",
+    "arena_code": "err: http 403",
     "arena_video": "err: http 403",
-    "openrouter": "ok (490)",
+    "arena_image": "err: http 403",
     "aa_llm": "ok (99)",
     "aa_code": "ok (27)",
     "aa_image": "ok (87)",
     "aa_video": "ok (45)"
   },
-  "updatedAt": 1798114105314,
+  "updatedAt": 1798140175636,
   "errors": []
 }
