@@ -8,7 +8,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "chat": 64.8
+        "chat": 65.2
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -25,7 +25,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "chat": 62
+        "chat": 62.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -40,9 +40,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": -3.2,
+      "delta": -2.9,
       "scores": {
-        "chat": 61.6
+        "chat": 61.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -89,20 +89,20 @@
       }
     },
     {
-      "id": "claude-sonnet-5-6-max-default-fallback",
-      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
-      "org": "Anthropic",
-      "color": "#cc785c",
+      "id": "gpt-6-3-astra-persistent",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": -2.3,
       "scores": {
-        "chat": 59.1
+        "chat": 60.7
       },
-      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 2,
-        "completion": 10
+        "prompt": 8,
+        "completion": 40
       }
     },
     {
@@ -111,9 +111,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -2.4,
+      "delta": -2.1,
       "scores": {
-        "chat": 59.1
+        "chat": 59.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -123,6 +123,23 @@
       },
       "alts": {
         "code": 63.6
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6-max-default-fallback",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 59.3
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 10
       }
     },
     {
@@ -276,9 +293,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -5,
+      "delta": -4.8,
       "scores": {
-        "chat": 55.1
+        "chat": 55.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -298,7 +315,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "chat": 54.8
+        "chat": 55.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -367,9 +384,9 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": -2.8,
+      "delta": -2.7,
       "scores": {
-        "chat": 53.5
+        "chat": 53.6
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -387,9 +404,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -5,
+      "delta": -4.9,
       "scores": {
-        "chat": 53.4
+        "chat": 53.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -442,6 +459,26 @@
       }
     },
     {
+      "id": "gemini-4-hydrogen-xhigh",
+      "name": "Gemini 4 Hydrogen (Xhigh)",
+      "org": "Google",
+      "color": "#34A853",
+      "votes": 0,
+      "delta": -3.2,
+      "scores": {
+        "chat": 50.9
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1.5,
+        "completion": 7.5
+      },
+      "alts": {
+        "code": 54
+      }
+    },
+    {
       "id": "claude-fable-5-2-low-default-fallback",
       "name": "Claude Fable 5.2 (Low, Default Fallback)",
       "org": "Anthropic",
@@ -487,9 +524,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -4,
+      "delta": -3.9,
       "scores": {
-        "chat": 50.2
+        "chat": 50.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -502,26 +539,6 @@
       }
     },
     {
-      "id": "gemini-4-hydrogen-xhigh",
-      "name": "Gemini 4 Hydrogen (Xhigh)",
-      "org": "Google",
-      "color": "#34A853",
-      "votes": 0,
-      "delta": -4.2,
-      "scores": {
-        "chat": 49.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/google.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1.5,
-        "completion": 7.5
-      },
-      "alts": {
-        "code": 54
-      }
-    },
-    {
       "id": "gemini-helium-high",
       "name": "Gemini Helium (High)",
       "org": "Google",
@@ -529,7 +546,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "chat": 49.8
+        "chat": 50.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -576,34 +593,14 @@
       }
     },
     {
-      "id": "gpt-6-1-terra-max",
-      "name": "GPT-6.1 Terra (Max)",
-      "org": "OpenAI",
-      "color": "#1f1f1f",
-      "votes": 0,
-      "delta": -4.4,
-      "scores": {
-        "chat": 47
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 1,
-        "completion": 5
-      },
-      "alts": {
-        "code": 55.6
-      }
-    },
-    {
       "id": "gemini-4-hydrogen-high",
       "name": "Gemini 4 Hydrogen (High)",
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -4.2,
+      "delta": -3.7,
       "scores": {
-        "chat": 46.8
+        "chat": 47.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -613,6 +610,26 @@
       },
       "alts": {
         "code": 54
+      }
+    },
+    {
+      "id": "gpt-6-1-terra-max",
+      "name": "GPT-6.1 Terra (Max)",
+      "org": "OpenAI",
+      "color": "#1f1f1f",
+      "votes": 0,
+      "delta": -4.3,
+      "scores": {
+        "chat": 47.1
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 1,
+        "completion": 5
+      },
+      "alts": {
+        "code": 55.6
       }
     },
     {
@@ -649,26 +666,6 @@
       }
     },
     {
-      "id": "kimi-k3-1-pro-max",
-      "name": "Kimi K3.1 Pro (Max)",
-      "org": "Kimi",
-      "color": "#047AFE",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 43.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 10
-      },
-      "alts": {
-        "code": 67.2
-      }
-    },
-    {
       "id": "kimi-k3-2-flash-max",
       "name": "Kimi K3.2 Flash (Max)",
       "org": "Kimi",
@@ -676,7 +673,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "chat": 42.9
+        "chat": 43.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
       "context": 1048576,
@@ -691,15 +688,35 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "votes": 0,
-      "delta": -4,
+      "delta": -3.3,
       "scores": {
-        "chat": 42.7
+        "chat": 43.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
       "context": 1000000,
       "pricing": {
         "prompt": 0.8,
         "completion": 3.1
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-max",
+      "name": "Kimi K3.1 Pro (Max)",
+      "org": "Kimi",
+      "color": "#047AFE",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 43.2
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 10
+      },
+      "alts": {
+        "code": 67.2
       }
     },
     {
@@ -723,6 +740,26 @@
       }
     },
     {
+      "id": "muse-wonder-max",
+      "name": "Muse Wonder (Max)",
+      "org": "Meta",
+      "color": "#0089f4",
+      "votes": 0,
+      "delta": -3.4,
+      "scores": {
+        "chat": 40.3
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
+      "context": 1048576,
+      "pricing": {
+        "prompt": 4,
+        "completion": 20
+      },
+      "alts": {
+        "code": 52
+      }
+    },
+    {
       "id": "gemini-helium-medium",
       "name": "Gemini Helium (Medium)",
       "org": "Google",
@@ -740,23 +777,20 @@
       }
     },
     {
-      "id": "muse-wonder-max",
-      "name": "Muse Wonder (Max)",
-      "org": "Meta",
-      "color": "#0089f4",
+      "id": "deepseek-v4-1-flash-1214-max",
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "org": "DeepSeek",
+      "color": "#2243e6",
       "votes": 0,
-      "delta": -3.8,
+      "delta": -1,
       "scores": {
-        "chat": 39.9
+        "chat": 39.6
       },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
-      "context": 1048576,
+      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
+      "context": 1000000,
       "pricing": {
-        "prompt": 4,
-        "completion": 20
-      },
-      "alts": {
-        "code": 52
+        "prompt": 0.3,
+        "completion": 1.2
       }
     },
     {
@@ -765,9 +799,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -3.6,
+      "delta": -3.4,
       "scores": {
-        "chat": 39.2
+        "chat": 39.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "context": 983616,
@@ -837,20 +871,20 @@
       }
     },
     {
-      "id": "deepseek-v4-1-flash-1214-max",
-      "name": "DeepSeek V4.1 Flash 1214 (Max)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
+      "id": "minimax-m4-low",
+      "name": "MiniMax-M4 (Low)",
+      "org": "MiniMax",
+      "color": "#EB3568",
       "votes": 0,
-      "delta": -2.9,
+      "delta": -2.4,
       "scores": {
-        "chat": 37.7
+        "chat": 37.8
       },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
+      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
       "context": 1000000,
       "pricing": {
-        "prompt": 0.3,
-        "completion": 1.2
+        "prompt": 0.8,
+        "completion": 3.1
       }
     },
     {
@@ -861,13 +895,47 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "chat": 37.4
+        "chat": 37.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/subquadratic.svg",
       "context": 4194304,
       "pricing": {
         "prompt": 0.1,
         "completion": 0.5
+      }
+    },
+    {
+      "id": "muse-ember-1-1-max",
+      "name": "Muse Ember 1.1 (Max)",
+      "org": "Meta",
+      "color": "#0089f4",
+      "votes": 0,
+      "delta": -3.4,
+      "scores": {
+        "chat": 37.4
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
+      "context": 1048576,
+      "pricing": {
+        "prompt": 0.07,
+        "completion": 0.35
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-high",
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
+      "org": "DeepSeek",
+      "color": "#2243e6",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 37.4
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
+      "context": 1000000,
+      "pricing": {
+        "prompt": 0.3,
+        "completion": 1.2
       }
     },
     {
@@ -888,37 +956,23 @@
       }
     },
     {
-      "id": "muse-ember-1-1-max",
-      "name": "Muse Ember 1.1 (Max)",
+      "id": "muse-wonder-high",
+      "name": "Muse Wonder (High)",
       "org": "Meta",
       "color": "#0089f4",
       "votes": 0,
-      "delta": -3.7,
+      "delta": -3.8,
       "scores": {
-        "chat": 37.1
+        "chat": 36.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "context": 1048576,
       "pricing": {
-        "prompt": 0.07,
-        "completion": 0.35
-      }
-    },
-    {
-      "id": "minimax-m4-low",
-      "name": "MiniMax-M4 (Low)",
-      "org": "MiniMax",
-      "color": "#EB3568",
-      "votes": 0,
-      "delta": -3.3,
-      "scores": {
-        "chat": 36.9
+        "prompt": 4,
+        "completion": 20
       },
-      "logo": "https://artificialanalysis.ai/img/logos/minimax.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.8,
-        "completion": 3.1
+      "alts": {
+        "code": 52
       }
     },
     {
@@ -944,9 +998,9 @@
       "org": "StepFun",
       "color": "#00F5E7",
       "votes": 0,
-      "delta": -3.9,
+      "delta": -3.8,
       "scores": {
-        "chat": 36.5
+        "chat": 36.6
       },
       "logo": "https://artificialanalysis.ai/img/logos/stepfun.svg",
       "context": 1000000,
@@ -956,34 +1010,14 @@
       }
     },
     {
-      "id": "muse-wonder-high",
-      "name": "Muse Wonder (High)",
-      "org": "Meta",
-      "color": "#0089f4",
-      "votes": 0,
-      "delta": -4.4,
-      "scores": {
-        "chat": 36.1
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
-      "context": 1048576,
-      "pricing": {
-        "prompt": 4,
-        "completion": 20
-      },
-      "alts": {
-        "code": 52
-      }
-    },
-    {
       "id": "gemini-4-hydrogen-medium",
       "name": "Gemini 4 Hydrogen (Medium)",
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -5.1,
+      "delta": -4.7,
       "scores": {
-        "chat": 36
+        "chat": 36.4
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "context": 1000000,
@@ -1016,23 +1050,6 @@
       }
     },
     {
-      "id": "deepseek-v4-1-flash-1214-high",
-      "name": "DeepSeek V4.1 Flash 1214 (High)",
-      "org": "DeepSeek",
-      "color": "#2243e6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 35.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
-      "context": 1000000,
-      "pricing": {
-        "prompt": 0.3,
-        "completion": 1.2
-      }
-    },
-    {
       "id": "muse-ember-1-1-xhigh",
       "name": "Muse Ember 1.1 (Xhigh)",
       "org": "Meta",
@@ -1040,7 +1057,7 @@
       "votes": 0,
       "delta": 0,
       "scores": {
-        "chat": 35.4
+        "chat": 35.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "context": 1048576,
@@ -1055,9 +1072,9 @@
       "org": "Amazon",
       "color": "#FF9900",
       "votes": 0,
-      "delta": -3.2,
+      "delta": -2.9,
       "scores": {
-        "chat": 34.8
+        "chat": 35.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/amazon.svg",
       "context": 1048576,
@@ -1067,14 +1084,34 @@
       }
     },
     {
+      "id": "grok-4-7-xhigh",
+      "name": "Grok 4.7 (Xhigh)",
+      "org": "SpaceXAI",
+      "color": "#736cd3",
+      "votes": 0,
+      "delta": -1,
+      "scores": {
+        "chat": 34.4
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
+      "context": 500000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 6
+      },
+      "alts": {
+        "code": 25.8
+      }
+    },
+    {
       "id": "claude-haiku-5-5-max",
       "name": "Claude Haiku 5.5 (Max)",
       "org": "Anthropic",
       "color": "#cc785c",
       "votes": 0,
-      "delta": -2.4,
+      "delta": -2.3,
       "scores": {
-        "chat": 34.1
+        "chat": 34.2
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "context": 1000000,
@@ -1087,14 +1124,31 @@
       }
     },
     {
-      "id": "grok-4-7-xhigh",
-      "name": "Grok 4.7 (Xhigh)",
+      "id": "muse-ember-1-1-high",
+      "name": "Muse Ember 1.1 (High)",
+      "org": "Meta",
+      "color": "#0089f4",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 33.8
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
+      "context": 1048576,
+      "pricing": {
+        "prompt": 0.07,
+        "completion": 0.35
+      }
+    },
+    {
+      "id": "grok-4-7-high",
+      "name": "Grok 4.7 (High)",
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": -1.4,
+      "delta": -1.5,
       "scores": {
-        "chat": 34
+        "chat": 33.7
       },
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
       "context": 500000,
@@ -1127,51 +1181,14 @@
       }
     },
     {
-      "id": "muse-ember-1-1-high",
-      "name": "Muse Ember 1.1 (High)",
-      "org": "Meta",
-      "color": "#0089f4",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 33.6
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
-      "context": 1048576,
-      "pricing": {
-        "prompt": 0.07,
-        "completion": 0.35
-      }
-    },
-    {
-      "id": "grok-4-7-high",
-      "name": "Grok 4.7 (High)",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": -1.9,
-      "scores": {
-        "chat": 33.3
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "context": 500000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 6
-      },
-      "alts": {
-        "code": 25.8
-      }
-    },
-    {
       "id": "mistral-5-nano-max",
       "name": "Mistral 5 Nano (Max)",
       "org": "Mistral",
       "color": "#f32e02",
       "votes": 0,
-      "delta": -2.3,
+      "delta": -2.1,
       "scores": {
-        "chat": 33.3
+        "chat": 33.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "context": 1000000,
@@ -1277,9 +1294,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": -2.3,
+      "delta": -2.2,
       "scores": {
-        "chat": 28.2
+        "chat": 28.3
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "context": 1000000,
@@ -1297,9 +1314,9 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": -3.3,
+      "delta": -3.2,
       "scores": {
-        "chat": 27.8
+        "chat": 27.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
       "context": 500000,
@@ -1317,9 +1334,9 @@
       "org": "Thinking Machines",
       "color": "#676767",
       "votes": 0,
-      "delta": -2.9,
+      "delta": -2.8,
       "scores": {
-        "chat": 27.8
+        "chat": 27.9
       },
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "context": 1024000,
@@ -1337,9 +1354,9 @@
       "org": "Xiaomi",
       "color": "#ff6900",
       "votes": 0,
-      "delta": -2.5,
+      "delta": -2.4,
       "scores": {
-        "chat": 27.4
+        "chat": 27.5
       },
       "logo": "https://artificialanalysis.ai/img/logos/xiaomi.svg",
       "context": 1000000,
@@ -1482,9 +1499,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -0.8,
+      "delta": -0.7,
       "scores": {
-        "chat": 23.9
+        "chat": 24
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "context": 983616,
@@ -1499,9 +1516,9 @@
       "org": "Upstage",
       "color": "#7c59f5",
       "votes": 0,
-      "delta": -1.8,
+      "delta": -1.7,
       "scores": {
-        "chat": 22.7
+        "chat": 22.8
       },
       "logo": "https://artificialanalysis.ai/img/logos/upstage.svg",
       "context": 524288,
@@ -1827,7 +1844,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
       "releaseDate": "2026-10-23",
       "alts": {
-        "chat": 43.1
+        "chat": 43.2
       }
     },
     {
@@ -1843,7 +1860,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "releaseDate": "2026-10-28",
       "alts": {
-        "chat": 55.1
+        "chat": 55.3
       }
     },
     {
@@ -1872,7 +1889,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "releaseDate": "2026-11-18",
       "alts": {
-        "chat": 59.1
+        "chat": 59.4
       }
     },
     {
@@ -1917,7 +1934,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-11-09",
       "alts": {
-        "chat": 61.6
+        "chat": 61.9
       }
     },
     {
@@ -2001,7 +2018,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
       "releaseDate": "2026-10-26",
       "alts": {
-        "chat": 47
+        "chat": 47.1
       }
     },
     {
@@ -2030,7 +2047,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
       "releaseDate": "2026-11-12",
       "alts": {
-        "chat": 49.9
+        "chat": 50.9
       }
     },
     {
@@ -2046,7 +2063,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "releaseDate": "2026-10-12",
       "alts": {
-        "chat": 39.9
+        "chat": 40.3
       }
     },
     {
@@ -2075,7 +2092,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
       "releaseDate": "2026-11-16",
       "alts": {
-        "chat": 39.2
+        "chat": 39.4
       }
     },
     {
@@ -2125,7 +2142,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-10-07",
       "alts": {
-        "chat": 34.1
+        "chat": 34.2
       }
     },
     {
@@ -2141,7 +2158,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
       "releaseDate": "2026-09-21",
       "alts": {
-        "chat": 34
+        "chat": 34.4
       }
     },
     {
@@ -2157,7 +2174,7 @@
       "logo": "https://artificialanalysis.ai/img/logos/thinking-machines.svg",
       "releaseDate": "2026-11-05",
       "alts": {
-        "chat": 27.8
+        "chat": 27.9
       }
     },
     {
@@ -2241,9 +2258,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1228
+        "image": 1229
       },
       "releaseDate": "2026-11-04"
     },
@@ -2253,9 +2270,9 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 0,
+      "delta": 2,
       "scores": {
-        "image": 1227
+        "image": 1229
       },
       "releaseDate": "2026-09-08"
     },
@@ -2277,9 +2294,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1213
+        "image": 1214
       },
       "releaseDate": "2026-12-08"
     },
@@ -2301,11 +2318,23 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "votes": 0,
-      "delta": 1,
+      "delta": 2,
       "scores": {
-        "image": 1199
+        "image": 1200
       },
       "releaseDate": "2026-04-21"
+    },
+    {
+      "id": "muse-image-2",
+      "name": "Muse Image 2",
+      "org": "Meta",
+      "color": "#0089f4",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 1186
+      },
+      "releaseDate": "2026-12-16"
     },
     {
       "id": "flux-3-1-image-fast",
@@ -2320,26 +2349,14 @@
       "releaseDate": "2026-12-03"
     },
     {
-      "id": "muse-image-2",
-      "name": "Muse Image 2",
-      "org": "Meta",
-      "color": "#0089f4",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 1185
-      },
-      "releaseDate": "2026-12-16"
-    },
-    {
       "id": "flux-3-1-image-quality",
       "name": "FLUX 3.1 Image (Quality)",
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1182
+        "image": 1183
       },
       "releaseDate": "2026-12-03"
     },
@@ -2349,9 +2366,9 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1177
+        "image": 1178
       },
       "releaseDate": "2026-11-17"
     },
@@ -2361,9 +2378,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": -1,
+      "delta": -2,
       "scores": {
-        "image": 1170
+        "image": 1169
       },
       "releaseDate": "2026-10-06"
     },
@@ -2373,9 +2390,9 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1168
+        "image": 1169
       },
       "releaseDate": "2026-08-10"
     },
@@ -2385,9 +2402,9 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1165
+        "image": 1166
       },
       "releaseDate": "2026-08-07"
     },
@@ -2397,9 +2414,9 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": 1,
+      "delta": 3,
       "scores": {
-        "image": 1161
+        "image": 1163
       },
       "releaseDate": "2026-11-17"
     },
@@ -2409,9 +2426,9 @@
       "org": "Canva",
       "color": "#00C4CC",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1156
+        "image": 1157
       },
       "releaseDate": "2026-10-22"
     },
@@ -2469,9 +2486,9 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1118
+        "image": 1119
       },
       "releaseDate": "2026-06-02"
     },
@@ -2481,9 +2498,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1117
+        "image": 1118
       },
       "releaseDate": "2025-11-20"
     },
@@ -2493,9 +2510,9 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1115
+        "image": 1116
       },
       "releaseDate": "2026-07-23"
     },
@@ -2505,9 +2522,9 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1114
+        "image": 1115
       },
       "releaseDate": "2026-10-01"
     },
@@ -2529,9 +2546,9 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "votes": 0,
-      "delta": 1,
+      "delta": 2,
       "scores": {
-        "image": 1104
+        "image": 1105
       },
       "releaseDate": "2026-07-08"
     },
@@ -2577,9 +2594,9 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1067
+        "image": 1068
       },
       "releaseDate": "2026-11-10"
     },
@@ -2589,9 +2606,9 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1063
+        "image": 1064
       },
       "releaseDate": "2026-11-10"
     },
@@ -2601,9 +2618,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": 0,
+      "delta": -1,
       "scores": {
-        "image": 1058
+        "image": 1057
       },
       "releaseDate": "2026-10-09"
     },
@@ -2625,9 +2642,9 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1038
+        "image": 1039
       },
       "releaseDate": "2026-06-02"
     },
@@ -2692,18 +2709,6 @@
       "releaseDate": "2025-12-05"
     },
     {
-      "id": "luma-uni-1-max",
-      "name": "Luma UNI 1 Max",
-      "org": "Luma Labs",
-      "color": "#3face6",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 1026
-      },
-      "releaseDate": "2026-05-05"
-    },
-    {
       "id": "wan-2-6-image",
       "name": "Wan 2.6 Image",
       "org": "Alibaba",
@@ -2714,6 +2719,18 @@
         "image": 1026
       },
       "releaseDate": "2025-12-17"
+    },
+    {
+      "id": "luma-uni-1-max",
+      "name": "Luma UNI 1 Max",
+      "org": "Luma Labs",
+      "color": "#3face6",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "image": 1026
+      },
+      "releaseDate": "2026-05-05"
     },
     {
       "id": "qwen-image-2-1-turbo",
@@ -2769,9 +2786,9 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1022
+        "image": 1023
       },
       "releaseDate": "2026-01-28"
     },
@@ -2805,9 +2822,9 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1019
+        "image": 1020
       },
       "releaseDate": "2025-12-16"
     },
@@ -2829,9 +2846,9 @@
       "org": "Ideogram",
       "color": "#18181B",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1017
+        "image": 1018
       },
       "releaseDate": "2026-09-30"
     },
@@ -2865,9 +2882,9 @@
       "org": "Krea",
       "color": "#000000",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 1012
+        "image": 1013
       },
       "releaseDate": "2026-05-26"
     },
@@ -2877,9 +2894,9 @@
       "org": "InclusionAI",
       "color": "#4fb5ff",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 1002
+        "image": 1003
       },
       "releaseDate": "2026-09-22"
     },
@@ -2925,9 +2942,9 @@
       "org": "Fal",
       "color": "#FF6B35",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 999
+        "image": 1000
       },
       "releaseDate": "2025-12-21"
     },
@@ -2949,9 +2966,9 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 996
+        "image": 997
       },
       "releaseDate": "2026-05-31"
     },
@@ -2961,9 +2978,9 @@
       "org": "Pruna AI",
       "color": "#9334E9",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 993
+        "image": 994
       },
       "releaseDate": "2026-07-30"
     },
@@ -2985,9 +3002,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 989
+        "image": 990
       },
       "releaseDate": "2026-04-03"
     },
@@ -3009,9 +3026,9 @@
       "org": "Google",
       "color": "#34A853",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 986
+        "image": 987
       },
       "releaseDate": "2025-08-26"
     },
@@ -3040,6 +3057,18 @@
       "releaseDate": "2026-11-19"
     },
     {
+      "id": "wan-2-7-pro",
+      "name": "Wan 2.7 Pro",
+      "org": "Alibaba",
+      "color": "#ff7018",
+      "votes": 0,
+      "delta": 1,
+      "scores": {
+        "image": 984
+      },
+      "releaseDate": "2026-04-03"
+    },
+    {
       "id": "ideogram-4-0-instant",
       "name": "Ideogram 4.0 Instant",
       "org": "Fal",
@@ -3050,18 +3079,6 @@
         "image": 983
       },
       "releaseDate": "2026-07-13"
-    },
-    {
-      "id": "wan-2-7-pro",
-      "name": "Wan 2.7 Pro",
-      "org": "Alibaba",
-      "color": "#ff7018",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "image": 983
-      },
-      "releaseDate": "2026-04-03"
     },
     {
       "id": "ideogram-4-0-fast-quality",
@@ -3105,9 +3122,9 @@
       "org": "Pruna AI",
       "color": "#9334E9",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 975
+        "image": 976
       },
       "releaseDate": "2026-07-30"
     },
@@ -3117,9 +3134,9 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 971
+        "image": 972
       },
       "releaseDate": "2026-07-20"
     },
@@ -3141,9 +3158,9 @@
       "org": "Fal",
       "color": "#FF6B35",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 964
+        "image": 965
       },
       "releaseDate": "2026-07-13"
     },
@@ -3153,9 +3170,9 @@
       "org": "Pruna AI",
       "color": "#9334E9",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 962
+        "image": 963
       },
       "releaseDate": "2026-07-30"
     },
@@ -3177,9 +3194,9 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 934
+        "image": 935
       },
       "releaseDate": "2025-12-02"
     },
@@ -3189,9 +3206,9 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -1,
+      "delta": 0,
       "scores": {
-        "image": 928
+        "image": 929
       },
       "releaseDate": "2026-01-15"
     },
@@ -3213,9 +3230,9 @@
       "org": "Apple",
       "color": "#080808",
       "votes": 0,
-      "delta": 0,
+      "delta": 1,
       "scores": {
-        "image": 912
+        "image": 913
       },
       "releaseDate": "2026-09-14"
     },
@@ -3249,9 +3266,9 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "votes": 0,
-      "delta": -2,
+      "delta": 0,
       "scores": {
-        "image": 810
+        "image": 812
       },
       "releaseDate": "2024-08-01"
     },
@@ -3290,6 +3307,18 @@
       "delta": 2,
       "scores": {
         "video": 1262
+      },
+      "releaseDate": "2026-12-16"
+    },
+    {
+      "id": "dreamina-seedance-2-6",
+      "name": "Dreamina Seedance 2.6",
+      "org": "ByteDance Seed",
+      "color": "#3c8bff",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "video": 1238
       },
       "releaseDate": "2026-12-16"
     },
@@ -3805,7 +3834,7 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "scores": {
-        "image": 971
+        "image": 972
       },
       "ranks": {
         "image": 65
@@ -3825,7 +3854,7 @@
         "video": 1117
       },
       "ranks": {
-        "video": 22
+        "video": 23
       },
       "releaseDate": "2026-11-12"
     },
@@ -3838,7 +3867,7 @@
         "video": 987
       },
       "ranks": {
-        "video": 32
+        "video": 33
       },
       "releaseDate": "2026-08-26"
     },
@@ -3848,10 +3877,10 @@
       "org": "DeepSeek",
       "color": "#2243e6",
       "scores": {
-        "chat": 37.7
+        "chat": 39.6
       },
       "ranks": {
-        "chat": 17
+        "chat": 16
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
       "aliases": [
@@ -3880,7 +3909,7 @@
       "org": "NVIDIA",
       "color": "#76b900",
       "scores": {
-        "image": 996
+        "image": 997
       },
       "ranks": {
         "image": 55
@@ -3909,7 +3938,7 @@
         "video": 1174
       },
       "ranks": {
-        "video": 4
+        "video": 5
       },
       "releaseDate": "2026-12-08"
     },
@@ -3932,7 +3961,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "image": 1227
+        "image": 1229
       },
       "ranks": {
         "image": 3
@@ -3945,7 +3974,7 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "scores": {
-        "image": 1165
+        "image": 1166
       },
       "ranks": {
         "image": 13
@@ -3961,7 +3990,7 @@
         "video": 1049
       },
       "ranks": {
-        "video": 25
+        "video": 26
       },
       "releaseDate": "2026-05-30"
     },
@@ -4004,7 +4033,7 @@
       "org": "InclusionAI",
       "color": "#4fb5ff",
       "scores": {
-        "image": 1002
+        "image": 1003
       },
       "ranks": {
         "image": 52
@@ -4016,6 +4045,22 @@
       ]
     },
     {
+      "key": "dreamina-seedance-2-6",
+      "name": "Dreamina Seedance 2.6",
+      "org": "ByteDance Seed",
+      "color": "#3c8bff",
+      "scores": {
+        "video": 1238
+      },
+      "ranks": {
+        "video": 3
+      },
+      "releaseDate": "2026-12-16",
+      "aliases": [
+        "Dreamina 2.6 Seedance"
+      ]
+    },
+    {
       "key": "dreamina-seedance-2-5",
       "name": "Dreamina Seedance 2.5",
       "org": "ByteDance Seed",
@@ -4024,7 +4069,7 @@
         "video": 1152
       },
       "ranks": {
-        "video": 9
+        "video": 10
       },
       "releaseDate": "2026-07-31",
       "aliases": [
@@ -4040,7 +4085,7 @@
         "video": 1149
       },
       "ranks": {
-        "video": 11
+        "video": 12
       },
       "releaseDate": "2026-11-05"
     },
@@ -4053,7 +4098,7 @@
         "video": 1136
       },
       "ranks": {
-        "video": 16
+        "video": 17
       },
       "releaseDate": "2026-03-18",
       "aliases": [
@@ -4069,7 +4114,7 @@
         "video": 1119
       },
       "ranks": {
-        "video": 20
+        "video": 21
       },
       "releaseDate": "2026-08-28"
     },
@@ -4160,7 +4205,7 @@
         "image": 983
       },
       "ranks": {
-        "image": 60
+        "image": 61
       },
       "releaseDate": "2026-07-13",
       "aliases": [
@@ -4177,7 +4222,7 @@
         "video": 1012
       },
       "ranks": {
-        "video": 30
+        "video": 31
       },
       "releaseDate": "2026-02-04"
     },
@@ -4187,7 +4232,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "image": 1228
+        "image": 1229
       },
       "ranks": {
         "image": 2
@@ -4213,7 +4258,7 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1161
+        "image": 1163
       },
       "ranks": {
         "image": 14
@@ -4247,7 +4292,7 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1038
+        "image": 1039
       },
       "ranks": {
         "image": 33
@@ -4307,7 +4352,7 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "scores": {
-        "image": 1067
+        "image": 1068
       },
       "ranks": {
         "image": 29
@@ -4320,7 +4365,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 1058
+        "image": 1057
       },
       "ranks": {
         "image": 31
@@ -4383,10 +4428,10 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 59.1
+        "chat": 59.3
       },
       "ranks": {
-        "chat": 4
+        "chat": 5
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "aliases": [
@@ -4399,7 +4444,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "chat": 49.9,
+        "chat": 50.9,
         "code": 54
       },
       "ranks": {
@@ -4451,7 +4496,7 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1115
+        "image": 1116
       },
       "ranks": {
         "image": 22
@@ -4517,7 +4562,7 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 61.6,
+        "chat": 61.9,
         "code": 59.6
       },
       "ranks": {
@@ -4552,11 +4597,11 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 34.1,
+        "chat": 34.2,
         "code": 32.8
       },
       "ranks": {
-        "chat": 24,
+        "chat": 25,
         "code": 21
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
@@ -4604,7 +4649,7 @@
       "org": "ByteDance Seed",
       "color": "#3c8bff",
       "scores": {
-        "image": 1104
+        "image": 1105
       },
       "ranks": {
         "image": 25
@@ -4646,7 +4691,7 @@
       "org": "Anthropic",
       "color": "#cc785c",
       "scores": {
-        "chat": 64.8
+        "chat": 65.2
       },
       "ranks": {
         "chat": 1
@@ -4662,7 +4707,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "chat": 55.1,
+        "chat": 55.3,
         "code": 65.2
       },
       "ranks": {
@@ -4681,10 +4726,10 @@
       "org": "Kimi",
       "color": "#047AFE",
       "scores": {
-        "chat": 42.9
+        "chat": 43.7
       },
       "ranks": {
-        "chat": 13
+        "chat": 12
       },
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
       "aliases": [
@@ -4698,7 +4743,7 @@
       "org": "Subquadratic",
       "color": "#000000",
       "scores": {
-        "chat": 37.4
+        "chat": 37.5
       },
       "ranks": {
         "chat": 18
@@ -4731,7 +4776,7 @@
       "org": "Thinking Machines",
       "color": "#676767",
       "scores": {
-        "chat": 27.8,
+        "chat": 27.9,
         "code": 13.1
       },
       "ranks": {
@@ -4797,7 +4842,7 @@
       "org": "KlingAI",
       "color": "#ff3417",
       "scores": {
-        "image": 1177
+        "image": 1178
       },
       "ranks": {
         "image": 10
@@ -4813,7 +4858,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "image": 1170
+        "image": 1169
       },
       "ranks": {
         "image": 11
@@ -4829,7 +4874,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "image": 1117
+        "image": 1118
       },
       "ranks": {
         "image": 21
@@ -4845,7 +4890,7 @@
         "video": 1068
       },
       "ranks": {
-        "video": 24
+        "video": 25
       },
       "releaseDate": "2026-08-22",
       "aliases": [
@@ -4862,7 +4907,7 @@
         "video": 1043
       },
       "ranks": {
-        "video": 27
+        "video": 28
       },
       "releaseDate": "2026-10-22",
       "aliases": [
@@ -4878,7 +4923,7 @@
         "video": 1000
       },
       "ranks": {
-        "video": 31
+        "video": 32
       },
       "releaseDate": "2026-02-04"
     },
@@ -4888,10 +4933,10 @@
       "org": "Meta",
       "color": "#0089f4",
       "scores": {
-        "chat": 37.1
+        "chat": 37.4
       },
       "ranks": {
-        "chat": 20
+        "chat": 19
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "aliases": [
@@ -4904,7 +4949,7 @@
       "org": "Mistral",
       "color": "#f32e02",
       "scores": {
-        "chat": 33.3
+        "chat": 33.5
       },
       "ranks": {
         "chat": 26
@@ -4937,7 +4982,7 @@
       "org": "Upstage",
       "color": "#7c59f5",
       "scores": {
-        "chat": 22.7
+        "chat": 22.8
       },
       "ranks": {
         "chat": 37
@@ -4989,7 +5034,7 @@
         "image": 1185
       },
       "ranks": {
-        "image": 8
+        "image": 9
       },
       "releaseDate": "2026-12-03",
       "aliases": [
@@ -5039,7 +5084,7 @@
         "image": 1026
       },
       "ranks": {
-        "image": 39
+        "image": 40
       },
       "releaseDate": "2026-05-05",
       "aliases": [
@@ -5072,7 +5117,7 @@
         "video": 1149
       },
       "ranks": {
-        "video": 13
+        "video": 14
       },
       "releaseDate": "2026-08-26",
       "aliases": [
@@ -5089,7 +5134,7 @@
         "video": 1146
       },
       "ranks": {
-        "video": 14
+        "video": 15
       },
       "releaseDate": "2026-10-13",
       "aliases": [
@@ -5105,7 +5150,7 @@
         "video": 1044
       },
       "ranks": {
-        "video": 26
+        "video": 27
       },
       "releaseDate": "2026-06-22",
       "aliases": [
@@ -5122,7 +5167,7 @@
         "video": 1029
       },
       "ranks": {
-        "video": 29
+        "video": 30
       },
       "releaseDate": "2026-04-07",
       "aliases": [
@@ -5153,11 +5198,11 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "chat": 59.1,
+        "chat": 59.4,
         "code": 63.6
       },
       "ranks": {
-        "chat": 5,
+        "chat": 4,
         "code": 4
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
@@ -5172,7 +5217,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "chat": 54.8
+        "chat": 55.3
       },
       "ranks": {
         "chat": 7
@@ -5185,7 +5230,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "chat": 47,
+        "chat": 47.1,
         "code": 55.6
       },
       "ranks": {
@@ -5205,11 +5250,11 @@
       "org": "Kimi",
       "color": "#047AFE",
       "scores": {
-        "chat": 43.1,
+        "chat": 43.2,
         "code": 67.2
       },
       "ranks": {
-        "chat": 12,
+        "chat": 14,
         "code": 1
       },
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
@@ -5225,7 +5270,7 @@
       "org": "Xiaomi",
       "color": "#ff6900",
       "scores": {
-        "chat": 27.4
+        "chat": 27.5
       },
       "ranks": {
         "chat": 32
@@ -5255,7 +5300,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "chat": 23.9
+        "chat": 24
       },
       "ranks": {
         "chat": 36
@@ -5303,7 +5348,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "image": 1213
+        "image": 1214
       },
       "ranks": {
         "image": 5
@@ -5336,7 +5381,7 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1168
+        "image": 1169
       },
       "ranks": {
         "image": 12
@@ -5369,7 +5414,7 @@
       "org": "Microsoft AI",
       "color": "#5F4E41",
       "scores": {
-        "image": 1118
+        "image": 1119
       },
       "ranks": {
         "image": 20
@@ -5389,7 +5434,7 @@
         "image": 1026
       },
       "ranks": {
-        "image": 40
+        "image": 39
       },
       "releaseDate": "2025-12-17",
       "aliases": [
@@ -5402,7 +5447,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 934
+        "image": 935
       },
       "ranks": {
         "image": 68
@@ -5418,7 +5463,7 @@
         "video": 1124
       },
       "ranks": {
-        "video": 19
+        "video": 20
       },
       "releaseDate": "2026-09-17",
       "aliases": [
@@ -5434,7 +5479,7 @@
         "video": 1031
       },
       "ranks": {
-        "video": 28
+        "video": 29
       },
       "releaseDate": "2026-06-12",
       "aliases": [
@@ -5451,7 +5496,7 @@
         "video": 900
       },
       "ranks": {
-        "video": 40
+        "video": 41
       },
       "releaseDate": "2026-02-09",
       "aliases": [
@@ -5464,10 +5509,10 @@
       "org": "Meta",
       "color": "#0089f4",
       "scores": {
-        "image": 1185
+        "image": 1186
       },
       "ranks": {
-        "image": 9
+        "image": 8
       },
       "releaseDate": "2026-12-16",
       "aliases": [
@@ -5493,7 +5538,7 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "scores": {
-        "image": 1114
+        "image": 1115
       },
       "ranks": {
         "image": 23
@@ -5551,7 +5596,7 @@
       "org": "Ideogram",
       "color": "#18181B",
       "scores": {
-        "image": 1017
+        "image": 1018
       },
       "ranks": {
         "image": 48
@@ -5564,7 +5609,7 @@
       "org": "Fal",
       "color": "#FF6B35",
       "scores": {
-        "image": 999
+        "image": 1000
       },
       "ranks": {
         "image": 53
@@ -5622,7 +5667,7 @@
         "video": 1157
       },
       "ranks": {
-        "video": 8
+        "video": 9
       },
       "releaseDate": "2026-09-17"
     },
@@ -5635,7 +5680,7 @@
         "video": 1119
       },
       "ranks": {
-        "video": 21
+        "video": 22
       },
       "releaseDate": "2026-10-29",
       "aliases": [
@@ -5652,7 +5697,7 @@
         "video": 950
       },
       "ranks": {
-        "video": 35
+        "video": 36
       },
       "releaseDate": "2026-01-30",
       "aliases": [
@@ -5668,7 +5713,7 @@
         "video": 950
       },
       "ranks": {
-        "video": 36
+        "video": 37
       },
       "releaseDate": "2026-03-31",
       "aliases": [
@@ -5684,7 +5729,7 @@
         "video": 933
       },
       "ranks": {
-        "video": 37
+        "video": 38
       },
       "releaseDate": "2026-08-11",
       "aliases": [
@@ -5701,7 +5746,7 @@
         "video": 828
       },
       "ranks": {
-        "video": 42
+        "video": 43
       },
       "releaseDate": "2026-03-05",
       "aliases": [
@@ -5735,7 +5780,7 @@
       "org": "Meta",
       "color": "#0089f4",
       "scores": {
-        "chat": 39.9,
+        "chat": 40.3,
         "code": 52
       },
       "ranks": {
@@ -5751,7 +5796,7 @@
       "org": "Amazon",
       "color": "#FF9900",
       "scores": {
-        "chat": 34.8
+        "chat": 35.1
       },
       "ranks": {
         "chat": 23
@@ -5815,7 +5860,7 @@
       "org": "OpenAI",
       "color": "#1f1f1f",
       "scores": {
-        "image": 1199
+        "image": 1200
       },
       "ranks": {
         "image": 7
@@ -5831,7 +5876,7 @@
       "org": "Canva",
       "color": "#00C4CC",
       "scores": {
-        "image": 1156
+        "image": 1157
       },
       "ranks": {
         "image": 15
@@ -5844,7 +5889,7 @@
       "org": "Google",
       "color": "#34A853",
       "scores": {
-        "image": 986
+        "image": 987
       },
       "ranks": {
         "image": 58
@@ -5857,10 +5902,10 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 983
+        "image": 984
       },
       "ranks": {
-        "image": 61
+        "image": 60
       },
       "releaseDate": "2026-04-03",
       "aliases": [
@@ -5873,7 +5918,7 @@
       "org": "Apple",
       "color": "#080808",
       "scores": {
-        "image": 912
+        "image": 913
       },
       "ranks": {
         "image": 70
@@ -5892,7 +5937,7 @@
         "video": 1208
       },
       "ranks": {
-        "video": 3
+        "video": 4
       },
       "releaseDate": "2026-12-15"
     },
@@ -5905,7 +5950,7 @@
         "video": 1134
       },
       "ranks": {
-        "video": 18
+        "video": 19
       },
       "releaseDate": "2026-03-18"
     },
@@ -5918,7 +5963,7 @@
         "video": 973
       },
       "ranks": {
-        "video": 33
+        "video": 34
       },
       "releaseDate": "2026-03-23"
     },
@@ -5931,7 +5976,7 @@
         "video": 931
       },
       "ranks": {
-        "video": 38
+        "video": 39
       },
       "releaseDate": "2026-08-11",
       "aliases": [
@@ -5948,7 +5993,7 @@
         "video": 928
       },
       "ranks": {
-        "video": 39
+        "video": 40
       },
       "releaseDate": "2026-01-30",
       "aliases": [
@@ -5964,7 +6009,7 @@
         "video": 878
       },
       "ranks": {
-        "video": 41
+        "video": 42
       },
       "releaseDate": "2026-03-05",
       "aliases": [
@@ -5978,10 +6023,10 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "scores": {
-        "chat": 42.7
+        "chat": 43.4
       },
       "ranks": {
-        "chat": 14
+        "chat": 13
       },
       "logo": "https://artificialanalysis.ai/img/logos/minimax.svg"
     },
@@ -6069,7 +6114,7 @@
         "video": 1162
       },
       "ranks": {
-        "video": 7
+        "video": 8
       },
       "releaseDate": "2026-07-30"
     },
@@ -6082,7 +6127,7 @@
         "video": 1150
       },
       "ranks": {
-        "video": 10
+        "video": 11
       },
       "releaseDate": "2026-10-19",
       "aliases": [
@@ -6095,11 +6140,11 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "chat": 39.2,
+        "chat": 39.4,
         "code": 48.5
       },
       "ranks": {
-        "chat": 16,
+        "chat": 17,
         "code": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
@@ -6128,7 +6173,7 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "scores": {
-        "image": 928
+        "image": 929
       },
       "ranks": {
         "image": 69
@@ -6157,7 +6202,7 @@
         "video": 1143
       },
       "ranks": {
-        "video": 15
+        "video": 16
       },
       "releaseDate": "2026-10-15"
     },
@@ -6167,11 +6212,11 @@
       "org": "SpaceXAI",
       "color": "#736cd3",
       "scores": {
-        "chat": 34,
+        "chat": 34.4,
         "code": 25.8
       },
       "ranks": {
-        "chat": 25,
+        "chat": 24,
         "code": 22
       },
       "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
@@ -6199,7 +6244,7 @@
       "org": "MiniMax",
       "color": "#EB3568",
       "scores": {
-        "image": 1063
+        "image": 1064
       },
       "ranks": {
         "image": 30
@@ -6228,7 +6273,7 @@
         "video": 1172
       },
       "ranks": {
-        "video": 5
+        "video": 6
       },
       "releaseDate": "2026-09-30"
     },
@@ -6241,7 +6286,7 @@
         "video": 1097
       },
       "ranks": {
-        "video": 23
+        "video": 24
       },
       "releaseDate": "2026-12-09"
     },
@@ -6254,7 +6299,7 @@
         "chat": 37.2
       },
       "ranks": {
-        "chat": 19
+        "chat": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
       "aliases": [
@@ -6268,7 +6313,7 @@
       "org": "Alibaba",
       "color": "#ff7018",
       "scores": {
-        "image": 989
+        "image": 990
       },
       "ranks": {
         "image": 56
@@ -6284,7 +6329,7 @@
         "video": 1168
       },
       "ranks": {
-        "video": 6
+        "video": 7
       },
       "releaseDate": "2026-08-19"
     },
@@ -6297,7 +6342,7 @@
         "video": 962
       },
       "ranks": {
-        "video": 34
+        "video": 35
       },
       "releaseDate": "2026-01-30"
     },
@@ -6307,7 +6352,7 @@
       "org": "StepFun",
       "color": "#00F5E7",
       "scores": {
-        "chat": 36.5
+        "chat": 36.6
       },
       "ranks": {
         "chat": 22
@@ -6333,7 +6378,7 @@
       "org": "Krea",
       "color": "#000000",
       "scores": {
-        "image": 1012
+        "image": 1013
       },
       "ranks": {
         "image": 51
@@ -6346,7 +6391,7 @@
       "org": "Black Forest Labs",
       "color": "#272727",
       "scores": {
-        "image": 810
+        "image": 812
       },
       "ranks": {
         "image": 73
@@ -6362,7 +6407,7 @@
         "video": 1149
       },
       "ranks": {
-        "video": 12
+        "video": 13
       },
       "releaseDate": "2026-11-24",
       "aliases": [
@@ -6378,7 +6423,7 @@
         "video": 1135
       },
       "ranks": {
-        "video": 17
+        "video": 18
       },
       "releaseDate": "2026-07-23"
     }
@@ -6388,36 +6433,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1798069116093
+      "updatedAt": 1798088142457
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1798069116093
+      "updatedAt": 1798088142457
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1798069116093
+      "updatedAt": 1798088142457
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1798069116093
+      "updatedAt": 1798088142457
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "openrouter": "ok (489)",
-    "arena_text": "err: http 403",
+    "openrouter": "ok (490)",
     "arena_code": "err: http 403",
     "arena_video": "err: http 403",
     "arena_image": "err: http 403",
-    "aa_llm": "ok (98)",
+    "arena_text": "err: http 403",
+    "aa_llm": "ok (99)",
     "aa_code": "ok (27)",
     "aa_image": "ok (87)",
-    "aa_video": "ok (44)"
+    "aa_video": "ok (45)"
   },
-  "updatedAt": 1798069116093,
+  "updatedAt": 1798088142457,
   "errors": []
 }
