@@ -730,7 +730,11 @@
         "chat": 41.1
       },
       "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
-      "context": 1048576
+      "context": 1048576,
+      "pricing": {
+        "prompt": 0.35,
+        "completion": 1.4
+      }
     },
     {
       "id": "gpt-6-1-terra-xhigh",
@@ -1293,9 +1297,6 @@
       "pricing": {
         "prompt": 0.834,
         "completion": 2.501
-      },
-      "alts": {
-        "code": 37.4
       }
     },
     {
@@ -2207,25 +2208,17 @@
       "releaseDate": "2026-09-22"
     },
     {
-      "id": "tencent-hy4",
-      "name": "Tencent Hy4",
-      "org": "Tencent",
-      "color": "#5CB9FF",
+      "id": "claude-fable-5-max-opus-4-8-fallback",
+      "name": "Claude Fable 5 (Max, Opus 4.8 Fallback)",
+      "org": "Anthropic",
+      "color": "#cc785c",
       "votes": 0,
       "delta": 0,
       "scores": {
-        "code": 37.4
+        "code": 42.4
       },
-      "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
-      "releaseDate": "2026-11-03",
-      "context": 1048576,
-      "pricing": {
-        "prompt": 0.417,
-        "completion": 1.2505
-      },
-      "alts": {
-        "chat": 32.2
-      }
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "releaseDate": "2026-06-09"
     },
     {
       "id": "claude-haiku-5-5-max",
@@ -5124,6 +5117,23 @@
       ]
     },
     {
+      "key": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "org": "Anthropic",
+      "color": "#cc785c",
+      "scores": {
+        "code": 42.4
+      },
+      "ranks": {
+        "code": 20
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
+      "releaseDate": "2026-06-09",
+      "aliases": [
+        "Claude 5 Fable"
+      ]
+    },
+    {
       "key": "flux-3-1-image",
       "name": "FLUX 3.1 Image",
       "org": "Black Forest Labs",
@@ -5907,15 +5917,12 @@
       "org": "Tencent",
       "color": "#5CB9FF",
       "scores": {
-        "chat": 32.2,
-        "code": 37.4
+        "chat": 32.2
       },
       "ranks": {
-        "chat": 28,
-        "code": 20
+        "chat": 28
       },
-      "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg",
-      "releaseDate": "2026-11-03"
+      "logo": "https://artificialanalysis.ai/img/logos/tencent-hy.svg"
     },
     {
       "key": "gpt-6-astra",
@@ -6531,36 +6538,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1798510156291
+      "updatedAt": 1798539988073
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1798510156291
+      "updatedAt": 1798539988073
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1798510156291
+      "updatedAt": 1798539988073
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1798510156291
+      "updatedAt": 1798539988073
     }
   },
   "schemaVersion": 2,
   "sources": {
-    "openrouter": "ok (491)",
     "arena_code": "err: http 403",
-    "arena_text": "err: http 403",
     "arena_image": "err: http 403",
+    "arena_text": "err: http 403",
     "arena_video": "err: http 403",
+    "openrouter": "ok (491)",
     "aa_llm": "ok (105)",
     "aa_code": "ok (27)",
     "aa_image": "ok (87)",
     "aa_video": "ok (45)"
   },
-  "updatedAt": 1798510156291,
+  "updatedAt": 1798539988073,
   "errors": []
 }
