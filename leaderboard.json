@@ -106,6 +106,40 @@
       }
     },
     {
+      "id": "grok-5-high",
+      "name": "Grok 5 (High)",
+      "org": "SpaceX",
+      "color": "#736cd3",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 59.8
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/spacex.svg",
+      "context": 500000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 6
+      }
+    },
+    {
+      "id": "grok-5-max",
+      "name": "Grok 5 (Max)",
+      "org": "SpaceX",
+      "color": "#736cd3",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 59.6
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/spacex.svg",
+      "context": 500000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 6
+      }
+    },
+    {
       "id": "gemini-4-neon-xhigh",
       "name": "Gemini 4 Neon (Xhigh)",
       "org": "Google",
@@ -285,6 +319,23 @@
       },
       "alts": {
         "code": 63.6
+      }
+    },
+    {
+      "id": "grok-5-medium",
+      "name": "Grok 5 (Medium)",
+      "org": "SpaceX",
+      "color": "#736cd3",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 56.8
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/spacex.svg",
+      "context": 500000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 6
       }
     },
     {
@@ -590,6 +641,23 @@
       },
       "alts": {
         "code": 60.1
+      }
+    },
+    {
+      "id": "grok-5-low",
+      "name": "Grok 5 (Low)",
+      "org": "SpaceX",
+      "color": "#736cd3",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "chat": 47.7
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/spacex.svg",
+      "context": 500000,
+      "pricing": {
+        "prompt": 2,
+        "completion": 6
       }
     },
     {
@@ -1152,26 +1220,6 @@
       }
     },
     {
-      "id": "grok-4-7-xhigh",
-      "name": "Grok 4.7 (Xhigh)",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 34.4
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "context": 500000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 6
-      },
-      "alts": {
-        "code": 25.8
-      }
-    },
-    {
       "id": "claude-haiku-5-5-max",
       "name": "Claude Haiku 5.5 (Max)",
       "org": "Anthropic",
@@ -1206,26 +1254,6 @@
       "pricing": {
         "prompt": 0.07,
         "completion": 0.35
-      }
-    },
-    {
-      "id": "grok-4-7-high",
-      "name": "Grok 4.7 (High)",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 33.7
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "context": 500000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 6
-      },
-      "alts": {
-        "code": 25.8
       }
     },
     {
@@ -1401,26 +1429,6 @@
       "pricing": {
         "prompt": 0.3,
         "completion": 1.2
-      }
-    },
-    {
-      "id": "grok-4-7-low",
-      "name": "Grok 4.7 (Low)",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "chat": 27.9
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "context": 500000,
-      "pricing": {
-        "prompt": 2,
-        "completion": 6
-      },
-      "alts": {
-        "code": 25.8
       }
     },
     {
@@ -2234,6 +2242,19 @@
       "releaseDate": "2026-06-09"
     },
     {
+      "id": "glm-5-3-max",
+      "name": "GLM-5.3 (Max)",
+      "org": "Z.ai",
+      "color": "#1c7ff8",
+      "votes": 0,
+      "delta": 0,
+      "scores": {
+        "code": 41.9
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
+      "releaseDate": "2026-08-18"
+    },
+    {
       "id": "claude-haiku-5-5-max",
       "name": "Claude Haiku 5.5 (Max)",
       "org": "Anthropic",
@@ -2247,22 +2268,6 @@
       "releaseDate": "2026-10-07",
       "alts": {
         "chat": 34.2
-      }
-    },
-    {
-      "id": "grok-4-7-xhigh",
-      "name": "Grok 4.7 (Xhigh)",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "votes": 0,
-      "delta": 0,
-      "scores": {
-        "code": 25.8
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "releaseDate": "2026-09-21",
-      "alts": {
-        "chat": 34.4
       }
     },
     {
@@ -2515,7 +2520,7 @@
     {
       "id": "grok-imagine-image-2-0",
       "name": "Grok Imagine Image 2.0",
-      "org": "SpaceXAI",
+      "org": "SpaceX",
       "color": "#736cd3",
       "votes": 0,
       "delta": 0,
@@ -2899,7 +2904,7 @@
     {
       "id": "grok-imagine-image",
       "name": "grok-imagine-image",
-      "org": "SpaceXAI",
+      "org": "SpaceX",
       "color": "#736cd3",
       "votes": 0,
       "delta": 0,
@@ -3717,7 +3722,7 @@
     {
       "id": "grok-imagine-video-1-5",
       "name": "Grok Imagine Video 1.5",
-      "org": "SpaceXAI",
+      "org": "SpaceX",
       "color": "#736cd3",
       "votes": 0,
       "delta": 0,
@@ -3801,7 +3806,7 @@
     {
       "id": "grok-imagine-video-1-5-lite",
       "name": "Grok Imagine Video 1.5 Lite",
-      "org": "SpaceXAI",
+      "org": "SpaceX",
       "color": "#736cd3",
       "votes": 0,
       "delta": 0,
@@ -3977,7 +3982,7 @@
     {
       "key": "grok-imagine-video-1-5-lite",
       "name": "Grok Imagine Video 1.5 Lite",
-      "org": "SpaceXAI",
+      "org": "SpaceX",
       "color": "#736cd3",
       "scores": {
         "video": 987
@@ -3996,7 +4001,7 @@
         "chat": 39.6
       },
       "ranks": {
-        "chat": 17
+        "chat": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/deepseek.svg",
       "aliases": [
@@ -4087,7 +4092,7 @@
     {
       "key": "grok-imagine-image-2-0",
       "name": "Grok Imagine Image 2.0",
-      "org": "SpaceXAI",
+      "org": "SpaceX",
       "color": "#736cd3",
       "scores": {
         "image": 1166
@@ -4100,7 +4105,7 @@
     {
       "key": "grok-imagine-video-1-5",
       "name": "Grok Imagine Video 1.5",
-      "org": "SpaceXAI",
+      "org": "SpaceX",
       "color": "#736cd3",
       "scores": {
         "video": 1049
@@ -4547,7 +4552,7 @@
         "chat": 59.3
       },
       "ranks": {
-        "chat": 5
+        "chat": 6
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "aliases": [
@@ -4564,7 +4569,7 @@
         "code": 54
       },
       "ranks": {
-        "chat": 9,
+        "chat": 10,
         "code": 15
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
@@ -4701,7 +4706,7 @@
         "code": 57.1
       },
       "ranks": {
-        "chat": 11,
+        "chat": 12,
         "code": 10
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
@@ -4718,7 +4723,7 @@
       },
       "ranks": {
         "chat": 26,
-        "code": 21
+        "code": 22
       },
       "logo": "https://artificialanalysis.ai/img/logos/anthropic.svg",
       "releaseDate": "2026-10-07",
@@ -4827,7 +4832,7 @@
         "code": 65.2
       },
       "ranks": {
-        "chat": 6,
+        "chat": 7,
         "code": 2
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
@@ -4845,7 +4850,7 @@
         "chat": 43.7
       },
       "ranks": {
-        "chat": 12
+        "chat": 13
       },
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
       "aliases": [
@@ -4862,7 +4867,7 @@
         "chat": 37.5
       },
       "ranks": {
-        "chat": 19
+        "chat": 20
       },
       "logo": "https://artificialanalysis.ai/img/logos/subquadratic.svg",
       "aliases": [
@@ -4878,7 +4883,7 @@
         "chat": 36.7
       },
       "ranks": {
-        "chat": 22
+        "chat": 23
       },
       "logo": "https://artificialanalysis.ai/img/logos/mistral.svg",
       "aliases": [
@@ -5052,7 +5057,7 @@
         "chat": 41.1
       },
       "ranks": {
-        "chat": 15
+        "chat": 16
       },
       "logo": "https://artificialanalysis.ai/img/logos/inclusionai.jpg",
       "aliases": [
@@ -5068,7 +5073,7 @@
         "chat": 37.4
       },
       "ranks": {
-        "chat": 20
+        "chat": 21
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
       "aliases": [
@@ -5352,7 +5357,7 @@
         "code": 63.6
       },
       "ranks": {
-        "chat": 4,
+        "chat": 5,
         "code": 4
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg",
@@ -5370,7 +5375,7 @@
         "chat": 55.3
       },
       "ranks": {
-        "chat": 7
+        "chat": 8
       },
       "logo": "https://artificialanalysis.ai/img/logos/google.svg"
     },
@@ -5384,7 +5389,7 @@
         "code": 55.6
       },
       "ranks": {
-        "chat": 10,
+        "chat": 11,
         "code": 13
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
@@ -5404,7 +5409,7 @@
         "code": 67.2
       },
       "ranks": {
-        "chat": 14,
+        "chat": 15,
         "code": 1
       },
       "logo": "https://artificialanalysis.ai/img/logos/kimi.jpg",
@@ -5927,7 +5932,7 @@
         "code": 60.1
       },
       "ranks": {
-        "chat": 8,
+        "chat": 9,
         "code": 6
       },
       "logo": "https://artificialanalysis.ai/img/logos/openai.svg",
@@ -5947,7 +5952,7 @@
         "code": 52
       },
       "ranks": {
-        "chat": 16,
+        "chat": 17,
         "code": 16
       },
       "logo": "https://artificialanalysis.ai/img/logos/meta.svg",
@@ -5962,7 +5967,7 @@
         "chat": 35.1
       },
       "ranks": {
-        "chat": 24
+        "chat": 25
       },
       "logo": "https://artificialanalysis.ai/img/logos/amazon.svg"
     },
@@ -6186,7 +6191,7 @@
         "chat": 43.4
       },
       "ranks": {
-        "chat": 13
+        "chat": 14
       },
       "logo": "https://artificialanalysis.ai/img/logos/minimax.svg"
     },
@@ -6304,7 +6309,7 @@
         "code": 48.5
       },
       "ranks": {
-        "chat": 18,
+        "chat": 19,
         "code": 18
       },
       "logo": "https://artificialanalysis.ai/img/logos/alibaba.svg",
@@ -6365,22 +6370,6 @@
         "video": 16
       },
       "releaseDate": "2026-10-15"
-    },
-    {
-      "key": "grok-4-7",
-      "name": "Grok 4.7",
-      "org": "SpaceXAI",
-      "color": "#736cd3",
-      "scores": {
-        "chat": 34.4,
-        "code": 25.8
-      },
-      "ranks": {
-        "chat": 25,
-        "code": 22
-      },
-      "logo": "https://artificialanalysis.ai/img/logos/spacexai.svg",
-      "releaseDate": "2026-09-21"
     },
     {
       "key": "beam-1-0",
@@ -6459,12 +6448,30 @@
         "chat": 37.2
       },
       "ranks": {
-        "chat": 21
+        "chat": 22
       },
       "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
       "aliases": [
         "GLM 5.4",
         "GLM5.4"
+      ]
+    },
+    {
+      "key": "glm-5-3",
+      "name": "GLM-5.3",
+      "org": "Z.ai",
+      "color": "#1c7ff8",
+      "scores": {
+        "code": 41.9
+      },
+      "ranks": {
+        "code": 21
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/zai.svg",
+      "releaseDate": "2026-08-18",
+      "aliases": [
+        "GLM 5.3",
+        "GLM5.3"
       ]
     },
     {
@@ -6507,6 +6514,19 @@
       "releaseDate": "2026-01-30"
     },
     {
+      "key": "grok-5",
+      "name": "Grok 5",
+      "org": "SpaceX",
+      "color": "#736cd3",
+      "scores": {
+        "chat": 59.8
+      },
+      "ranks": {
+        "chat": 4
+      },
+      "logo": "https://artificialanalysis.ai/img/logos/spacex.svg"
+    },
+    {
       "key": "step-5",
       "name": "Step 5",
       "org": "StepFun",
@@ -6515,7 +6535,7 @@
         "chat": 36.6
       },
       "ranks": {
-        "chat": 23
+        "chat": 24
       },
       "logo": "https://artificialanalysis.ai/img/logos/stepfun.svg"
     },
@@ -6593,36 +6613,36 @@
       "label": "AA Intelligence Index v5.0",
       "url": "https://artificialanalysis.ai/leaderboards/models",
       "version": "5.0",
-      "updatedAt": 1798741415192
+      "updatedAt": 1798761543709
     },
     "code": {
       "label": "Terminal-Bench 4.0 (%)",
       "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-      "updatedAt": 1798741415192
+      "updatedAt": 1798761543709
     },
     "image": {
       "label": "AA Text-to-Image Elo",
       "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "updatedAt": 1798741415192
+      "updatedAt": 1798761543709
     },
     "video": {
       "label": "AA Text-to-Video Elo (audio)",
       "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-      "updatedAt": 1798741415192
+      "updatedAt": 1798761543709
     }
   },
   "schemaVersion": 2,
   "sources": {
     "openrouter": "ok (489)",
+    "arena_text": "err: http 403",
     "arena_code": "err: http 403",
     "arena_image": "err: http 403",
     "arena_video": "err: http 403",
-    "arena_text": "err: http 403",
-    "aa_llm": "ok (106)",
+    "aa_llm": "ok (107)",
     "aa_code": "ok (27)",
     "aa_image": "ok (88)",
     "aa_video": "ok (45)"
   },
-  "updatedAt": 1798741415192,
+  "updatedAt": 1798761543709,
   "errors": []
 }
