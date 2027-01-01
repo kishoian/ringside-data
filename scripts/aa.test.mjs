@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { extractObjects, extractBoard, extractTerminalBench40, validateCategories } from './aa.mjs';
+import { extractObjects, extractBoard, extractImageBoard, extractTerminalBench40, validateCategories } from './aa.mjs';
 
 function flight(...chunks) {
   return chunks.map(s => `<script>self.__next_f.push([1,${JSON.stringify(s)}])</script>`).join('');
@@ -53,4 +53,24 @@ test('rejects missing categories, invalid scores and catastrophic row loss', () 
   assert.throws(() => validateCategories(valid, oldChat), /loss of models in chat/);
   assert.doesNotThrow(() => validateCategories(valid, oldChat, { rebaseChat: true }));
   assert.throws(() => validateCategories({ ...valid, chat: [] }, oldChat, { rebaseChat: true }), /Missing primary category: chat/);
+});
+
+
+test('joins only overall text-to-image Elo tuples to their model metadata', () => {
+  const models = [{ name: 'A', creator: { name: 'Org' }, isCurrent: true },
+    { name: 'B', isCurrent: true }, { name: 'Retired', isCurrent: false }];
+  const data = { models, scopes: [['reasoning', [[0, 1999]]],
+    [null, [[1, 1234.5, 800], [0, 1200], [2, 1400]]]] };
+  const props = { capability: 'textToImage', source: { data } };
+  const page = JSON.stringify([{ ...props, capability: 'imageEditing' }, props]);
+  assert.deepEqual(extractImageBoard(flight(page.slice(0, 120), page.slice(120))),
+    [{ ...models[1], elo: 1234.5 }, { ...models[0], elo: 1200 }]);
+  const changed = scopes => flight(JSON.stringify({ capability: 'textToImage', source: { data: { models, scopes } } }));
+  assert.throws(() => extractImageBoard(changed([['reasoning', [[0, 1999]]]])), /Missing overall/);
+  assert.throws(() => extractImageBoard(changed([[null, [[99, 1234]]]])), /Invalid overall/);
+  assert.throws(() => extractImageBoard(changed([[null, [[0, null]]]])), /Invalid overall/);
+  assert.throws(() => extractImageBoard(changed([[null, [[0, 1000], [0, 1001]]]])), /Invalid overall/);
+  const old = '1:' + JSON.stringify({ initialData: '$Qa' }) + '\n' +
+    'a:' + JSON.stringify([[null, [{ values: { ...models[0], elo: 1200 } }]]]) + '\n';
+  assert.deepEqual(extractImageBoard(flight(old)), [{ ...models[0], elo: 1200 }]);
 });

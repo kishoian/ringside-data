@@ -8,7 +8,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import yaml from 'js-yaml';
-import { extractObjects, extractBoard, extractTerminalBench40, CATEGORY_META, validateCategories } from './aa.mjs';
+import { extractObjects, extractBoard, extractImageBoard, extractTerminalBench40, CATEGORY_META, validateCategories } from './aa.mjs';
 
 const ORG_COLOR = {
   'OpenAI': '#10a37f', 'Anthropic': '#c96442', 'Google': '#4285f4',
@@ -106,10 +106,10 @@ async function fetchAA(url, extract) {
   return models;
 }
 
-async function fetchMediaBoard(url, dataKey) {
+async function fetchMediaBoard(url, dataKey, extract = html => extractBoard(html, dataKey)) {
   const res = await fetchTimed(url);
   if (!res.ok) throw new Error(`http ${res.status}`);
-  return extractBoard(await res.text(), dataKey).map(m => ({ ...m, qualityElo: m.elo }));
+  return extract(await res.text()).map(m => ({ ...m, qualityElo: m.elo }));
 }
 
 // ─── arena.ai — human voting Elo, kept as supplementary signal ─────────────
@@ -161,7 +161,7 @@ async function fetchAAAll() {
       .catch(e => (sources.aa_llm = 'err: ' + e.message, null)),
     fetchAA(CATEGORY_META.code.url, extractTerminalBench40)
       .catch(e => (sources.aa_code = 'err: ' + e.message, null)),
-    fetchMediaBoard(CATEGORY_META.image.url, 'initialData').catch(e => (sources.aa_image = 'err: ' + e.message, null)),
+    fetchMediaBoard(CATEGORY_META.image.url, 'initialData', extractImageBoard).catch(e => (sources.aa_image = 'err: ' + e.message, null)),
     fetchMediaBoard(CATEGORY_META.video.url, 'withAudioData').catch(e => (sources.aa_video = 'err: ' + e.message, null)),
   ]);
   if (llm)   sources.aa_llm = `ok (${llm.length})`;

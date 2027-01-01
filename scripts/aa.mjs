@@ -48,6 +48,28 @@ export function extractTerminalBench40(html) {
     .filter(row => (row.name || row.shortName) && validScore(row.terminalBench40));
 }
 
+// Image leaderboard v2.1 encodes model metadata once and stores the Elo
+// ratings in compact tuples [modelIndex, elo, ...] per rating scope.
+export function extractImageBoard(html) {
+  const props = extractObjects(html, 'capability').find(p =>
+    p.capability === 'textToImage' && Array.isArray(p.source?.data?.models) &&
+    Array.isArray(p.source.data.scopes));
+  if (!props) return extractBoard(html, 'initialData');
+  const { models, scopes } = props.source.data;
+  const overall = scopes.find(scope => Array.isArray(scope) && scope[0] === null)?.[1];
+  if (!Array.isArray(overall) || !overall.length) throw new Error('Missing overall image rating pool');
+  const seen = new Set();
+  return overall.map(row => {
+    const [index, elo] = Array.isArray(row) ? row : [];
+    const model = models[index];
+    if (!Number.isInteger(index) || !model?.name || !Number.isFinite(elo) || seen.has(index)) {
+      throw new Error('Invalid overall image rating tuple');
+    }
+    seen.add(index);
+    return { ...model, elo };
+  }).filter(model => model.isCurrent !== false);
+}
+
 export function extractBoard(html, dataKey) {
   const props = extractObjects(html, dataKey).find(p => typeof p[dataKey] === 'string' && p[dataKey].startsWith('$Q'));
   if (!props) throw new Error(`Missing board data: ${dataKey}`);
